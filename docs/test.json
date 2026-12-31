@@ -1,64 +1,64 @@
 {
  "questions": [
   {
-   "answer": "STOCKS",
-   "clue": "World: These technology ___ are trading in overbought territory at year-end",
+   "answer": "USA",
+   "clue": "Cricket: women's team set to miss home Olympics as cricket returns to Games after years",
    "options": [
-    "BABIES",
-    "VAANAM",
-    "STOCKS",
-    "ENTIRE"
+    "USA",
+    "DUE",
+    "PDP",
+    "LAB"
    ],
-   "source": "Europe\u2019s Political Outlook Is Troubling. Stocks Will Fare Better.",
+   "source": "USA join India and rest in LA 2028 cricket qualification",
+   "topic": "sports"
+  },
+  {
+   "answer": "STOP",
+   "clue": "Politics: If anyone can ___ BJP it is Samajik Parivartan Morcha AIMIM chief Owaisi ahead of UP",
+   "options": [
+    "LOSS",
+    "LEAD",
+    "STOP",
+    "IRGC"
+   ],
+   "source": "\"If anyone can stop BJP, it is Samajik Parivartan Morcha\": AIMIM chief Owaisi ahead of UP polls",
    "topic": "current_affairs"
   },
   {
-   "answer": "TRACKS",
-   "clue": "Celebrity: Bollywood ___ that ruled our playlist",
+   "answer": "OCTOBER",
+   "clue": "Tennis: Which big cricket events will India have their eyes on in India vs Pakistan at the World Cup",
    "options": [
-    "DEPUTY",
-    "BAKSHO",
-    "TRACKS",
-    "IRANDU"
+    "SONOTEK",
+    "THEATRE",
+    "PLAYERS",
+    "OCTOBER"
    ],
-   "source": "7 Bollywood Tracks That Ruled Our Playlist In 2026",
+   "source": "Which 6 big cricket events will India have their eyes on in 2027? | India vs Pakistan at the World Cup on October 10 | Inshorts",
+   "topic": "sports"
+  },
+  {
+   "answer": "LEAP",
+   "clue": "Law: A Few Box-Office Hits Many Flops Artists Make a ___ into",
+   "options": [
+    "GAZA",
+    "BASH",
+    "DUTY",
+    "LEAP"
+   ],
+   "source": "2026: A Few Box-Office Hits, Many Flops; Artists Make a Leap into Politics",
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "STURGES",
+   "clue": "Celebrity: Overhated amp Underrated A Secret Western Gem is John ___ Most Underrated",
+   "options": [
+    "ENGLAND",
+    "GEDAREF",
+    "STURGES",
+    "JUMANJI"
+   ],
+   "source": "Overhated &amp; Underrated: A Secret Western Gem is John Sturges Most Underrated Film",
    "topic": "entertainment"
-  },
-  {
-   "answer": "CRITICS",
-   "clue": "Music: The UK film ___ association UKFCA winners",
-   "options": [
-    "UNTAMED",
-    "LARGELY",
-    "OVERALL",
-    "CRITICS"
-   ],
-   "source": "The 2026 UK Film Critics Association (UKFCA) Winners",
-   "topic": "entertainment"
-  },
-  {
-   "answer": "EGYPT",
-   "clue": "Politics: India ___ sign MoU on judicial cooperation focus on technology",
-   "options": [
-    "SHEDS",
-    "EGYPT",
-    "FIGHT",
-    "HANYU"
-   ],
-   "source": "India, Egypt sign MoU on judicial cooperation, focus on technology and faster case disposal",
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "COVID",
-   "clue": "Law: Moderna secures bn reprieve in ___ vaccine patent dispute",
-   "options": [
-    "COVID",
-    "KOREA",
-    "DELHI",
-    "QUICK"
-   ],
-   "source": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
-   "topic": "current_affairs"
   }
  ]
 }
