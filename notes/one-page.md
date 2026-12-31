@@ -47,8 +47,8 @@ honest version is more useful than a log that only contains good days.
 
 ## What the creator learned
 
-Round 1 it aimed at 1-4 solved: it preferred rare, article-only words and kept
-little of the source sentence in the clue. The play results said the personas were
+The first version solved 1, 3 and 4 of 8: it preferred rare, article-only words
+and kept little of the source sentence in the clue. The play results said the personas were
 solving far fewer than it predicted, so it raised how often a name has to appear
 in headlines before a skimming reader keeps it, aimed the next puzzle higher, and
 kept more of the source sentence in each clue. By round 2 the same three personas
