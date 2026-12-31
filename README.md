@@ -63,10 +63,10 @@ prompts, code or settings are edited by hand between rounds.
 ## Results
 
 `improvement_log.md` holds the table. In short: the first version aimed too high
-and scored 2-3 of 8; after two rounds the personas were at 5-7, and the last two
-rounds fell back on the day with the thinnest news (52 sports headlines against
-100 on the rich days). The log prints the settings behind every round, so the
-movement can be read rather than taken on trust.
+and scored 1, 3 and 4 of 8; the round after it scored 6, 4 and 5, and rounds 3-5
+held at or just under the 5-6 target (6/6/5, 6/5/5, 5/6/4). The log prints the
+settings behind every round, so the movement can be read rather than taken on
+trust.
 
 ## Layout
 
