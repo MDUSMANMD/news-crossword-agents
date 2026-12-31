@@ -30,9 +30,12 @@ CONTACT = "dubdub-crossword-assignment/1.0 (mdusmanmd50@gmail.com)"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
 TOPIC_QUERIES = {
-    "sports": ["cricket", "football", "tennis", "hockey", "olympics"],
-    "entertainment": ["film", "music", "bollywood", "television"],
-    "current_affairs": ["politics", "business", "technology", "economy"],
+    "sports": ["cricket", "football", "tennis", "hockey", "olympics", "test match",
+               "world cup", "league", "badminton", "athletics"],
+    "entertainment": ["film", "music", "bollywood", "television", "box office",
+                      "web series", "album", "actor"],
+    "current_affairs": ["politics", "business", "technology", "economy", "parliament",
+                        "supreme court", "startup", "artificial intelligence"],
 }
 
 TOPIC_WORDS = {
