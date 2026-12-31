@@ -26,6 +26,16 @@ DEFAULT_STATE = {
 
 TOPICS = ["sports", "entertainment", "current_affairs"]
 
+# The three levels the page offers. Same creator, three settings: how much of the
+# story a clue keeps, how strongly it prefers headline words, and how often a name
+# has to appear before a skimming reader is expected to keep it. These are rules
+# and numbers, not a model.
+DIFFICULTY = {
+    "beginner": {"clue_keep": 0.95, "headline_weight": 0.6, "repeat_threshold": 2.0},
+    "mid": {"clue_keep": 0.72, "headline_weight": 0.45, "repeat_threshold": 2.25},
+    "expert": {"clue_keep": 0.5, "headline_weight": 0.3, "repeat_threshold": 2.5},
+}
+
 CRUFT = ("last updated", "published by", "photo by", "sign up", "read more", "subscribe",
          "advertisement", "all rights reserved", "follow us", "share this", "click here",
          "watch live", "download the app", "istlast", "updated:", "getty images", "reuters")
@@ -107,17 +117,69 @@ def build_pool(corpus):
     return pool
 
 
-def _clue_from_sentence(word, sentence, keep):
-    """The source sentence with the answer taken out, trimmed to taste.
+BLANK = "___"
+ACRONYM = re.compile(r"^[A-Z0-9]{2,6}$")
 
-    keep 0.95 keeps the whole sentence, which is the easiest clue to match back
-    to its story; a low keep cuts it down to the opening clause, which is much
-    harder to place.
+
+def _proper_tokens(story):
+    """Words the story itself capitalises mid-sentence: names, places, titles."""
+    proper = set()
+    for sentence in text.sentences(story):
+        toks = text.tokens(sentence)
+        lower = sum(1 for t in toks if t[:1].islower())
+        for pos, token in enumerate(toks):
+            if pos and token[:1].isupper() and (toks[pos - 1][:1].islower() or lower >= 2):
+                proper.add(token)
+    return proper
+
+
+def _sentence_case(phrase, proper):
+    """Read the clue as a sentence, not as a headline: keep names and acronyms,
+    drop the Title Case a headline puts on ordinary words."""
+    out = []
+    for pos, token in enumerate(phrase.split()):
+        core = token.strip(".,;:!?\"'()")
+        if pos == 0 or not core:
+            out.append(token)
+        elif ACRONYM.match(core) or core in proper or core.lower() in proper:
+            out.append(token)
+        elif core[:1].isupper():
+            out.append(token[:1].lower() + token[1:])
+        else:
+            out.append(token)
+    return " ".join(out)
+
+
+def _pick_hint(word, rec, rng):
+    """The category word in front of a clue: prefer one the story itself uses,
+    and never one that gives the answer away."""
+    options = [h for h in text.CATEGORY_HINT.get(rec["topic"], ["News"])
+               if word.lower() not in h.lower() and h.lower() not in word.lower()]
+    if not options:
+        return ""
+    story = " ".join([rec.get("sentence", "")]
+                     + [c["text"] for c in rec.get("sentences", [])[:3]]
+                     + [(rec.get("source") or {}).get("title", "")]).lower()
+    fitting = [h for h in options if h.lower() in story]
+    return rng.choice(fitting) if fitting else rng.choice(options)
+
+
+def _clue_from_sentence(word, sentence, keep):
+    """The story sentence with the answer taken out and a blank left where it was.
+
+    Returns (phrase, gap). keep 0.95 keeps the whole sentence, which is the
+    easiest clue to match back to its story; a low keep cuts it down to the
+    opening clause, which is harder to place.
     """
     tokens = text.tokens(sentence)
-    kept = [t for t in tokens if text.answer_form(t) != word]
+    hits = [i for i, token in enumerate(tokens) if text.answer_form(token) == word]
+    if not hits:
+        return "", None
+    hit_set = set(hits)
+    kept = [t for i, t in enumerate(tokens) if i not in hit_set]
     if len(kept) < 4:
-        return ""
+        return "", None
+    gap = len([i for i in range(hits[0]) if i not in hit_set])
     limit = max(4, int(round(keep * len(kept))))
     cut = kept[:limit]
     if limit < len(kept):
@@ -125,11 +187,32 @@ def _clue_from_sentence(word, sentence, keep):
             if cut[i].endswith(",") or cut[i].lower() in {"and", "but", "as", "while", "after"}:
                 cut = cut[:i]
                 break
-    while cut and cut[-1].lower() in {"and", "or", "but", "as", "of", "in", "on", "for", "to", "the", "a", "with", "from"}:
+    while cut and cut[-1].lower() in {"and", "or", "but", "as", "of", "in", "on", "for", "to",
+                                      "the", "a", "with", "from"}:
         cut.pop()
     if len(cut) < 4:
+        return "", None
+    return " ".join(cut), (gap if gap <= len(cut) else None)
+
+
+def _finish_clue(word, phrase, hint, proper, gap=None, enforce_length=True):
+    """Put the blank in, read the clue as a sentence, and refuse it if it gives
+    the answer away."""
+    parts = phrase.split()
+    if gap is not None and 0 <= gap <= len(parts):
+        parts = parts[:gap] + [BLANK] + parts[gap:]
+    phrase = " ".join(parts).strip(" ,;:-")
+    phrase = re.sub(r"\s+([,.;:])", r"\1", phrase)
+    phrase = _sentence_case(phrase, proper)
+    if not phrase or not (phrase[0].isalnum() or phrase.startswith(BLANK)):
         return ""
-    return " ".join(cut)
+    clue = f"{hint}: {phrase}" if hint else phrase
+    stripped = "".join(ch for ch in clue.lower() if ch.isalpha())
+    if word.lower() in stripped:
+        return ""
+    if enforce_length and len([p for p in clue.split() if p != BLANK]) < 4:
+        return ""
+    return clue
 
 
 def _contains(word, sentence):
@@ -158,11 +241,17 @@ def _subject_clue(word, cand):
 
 def make_clue(word, rec, keep, hint, rng):
     """A clue that points at the answer without ever containing it."""
+    story = " ".join([rec.get("sentence", "")]
+                     + [c["text"] for c in rec.get("sentences", [])[:4]]
+                     + [(rec.get("source") or {}).get("title", "")])
+    proper = _proper_tokens(story)
     for cand in rec.get("sentences", []):
         if cand["subject"] and _contains(word, cand["text"]):
             phrase = _subject_clue(word, cand)
             if phrase:
-                return f"{hint}: {phrase}"
+                clue = _finish_clue(word, phrase, hint, proper, enforce_length=False)
+                if clue:
+                    return clue
     sources = [cand["text"] for cand in rec.get("sentences", [])
                if _contains(word, cand["text"]) and _contains(word, " ".join(text.tokens(cand["text"])[1:]))]
     if rec.get("source", {}).get("title") and _contains(word, rec["source"]["title"]):
@@ -170,30 +259,30 @@ def make_clue(word, rec, keep, hint, rng):
     for sentence in sources:
         if len(text.tokens(sentence)) < 5:
             continue
-        phrase = _clue_from_sentence(word, sentence, keep)
+        phrase, gap = _clue_from_sentence(word, sentence, keep)
         if not phrase:
             continue
-        phrase = " ".join(phrase.split()).strip(" ,;:-")
-        phrase = re.sub(r"\s+([,.;:])", r"\1", phrase)
-        if not phrase or not phrase[0].isalnum():
-            continue
-        clue = f"{hint}: {phrase}" if hint else phrase
-        stripped = "".join(ch for ch in clue.lower() if ch.isalpha())
-        if word.lower() in stripped:
-            continue
-        if len(clue.split()) < 4:
-            continue
-        return clue
+        clue = _finish_clue(word, phrase, hint, proper, gap)
+        if clue:
+            return clue
     return ""
 
 
 class Creator:
-    def __init__(self, state_path="state/creator_state.json"):
+    def __init__(self, state_path="state/creator_state.json", difficulty=None):
         self.state_path = state_path
         self.state = json.loads(json.dumps(DEFAULT_STATE))
         if os.path.exists(state_path):
             with open(state_path, encoding="utf-8") as fh:
                 self.state.update(json.load(fh))
+        self.difficulty = difficulty
+        if difficulty:
+            if difficulty not in DIFFICULTY:
+                raise ValueError(f"unknown difficulty {difficulty!r}")
+            preset = DIFFICULTY[difficulty]
+            self.state["headline_weight"] = preset["headline_weight"]
+            self.state["repeat_threshold"] = preset["repeat_threshold"]
+            self.state["clue_keep"] = {t: preset["clue_keep"] for t in TOPICS}
 
     def save(self):
         os.makedirs(os.path.dirname(self.state_path) or ".", exist_ok=True)
