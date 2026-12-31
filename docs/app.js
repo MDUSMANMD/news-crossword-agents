@@ -31,6 +31,11 @@ const state = {
 };
 
 const $ = (sel) => document.querySelector(sel);
+
+/* Feeds carry HTML entities; the page should not show them. */
+const clean = (text) => String(text || "")
+  .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+  .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, " ");
 const key = (r, c) => r + "," + c;
 
 /* ---------------------------------------------------------------- screens */
@@ -169,11 +174,11 @@ function buildClues() {
       link.href = w.source.url;
       link.target = "_blank";
       link.rel = "noreferrer noopener";
-      link.textContent = w.source.title;
+      link.textContent = clean(w.source.title);
       source.appendChild(label);
       source.appendChild(link);
       item.innerHTML = '<span class="clue-num">' + w.id.replace(/[AD]$/, "") + '</span>'
-        + '<span class="clue-body"><span class="clue-text">' + w.clue + '</span></span>';
+        + '<span class="clue-body"><span class="clue-text">' + clean(w.clue) + '</span></span>';
       item.querySelector(".clue-body").appendChild(source);
       item.addEventListener("click", (event) => {
         if (event.target.closest(".clue-source")) return;
@@ -452,7 +457,7 @@ function renderSources() {
     a.href = w.source.url;
     a.target = "_blank";
     a.rel = "noreferrer noopener";
-    a.textContent = w.answer + " — " + w.source.title;
+    a.textContent = w.answer + " — " + clean(w.source.title);
     li.appendChild(a);
     host.appendChild(li);
   });
@@ -498,7 +503,8 @@ function finishPuzzle() {
 function renderDone(entry) {
   const profile = Profile.get();
   $("#done-title").textContent = "You filled the grid.";
-  $("#done-eyebrow").textContent = LEVEL_LABEL[state.level] + " puzzle, " + entry.news_date;
+  const when = new Date(entry.news_date + "T00:00:00").toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" });
+  $("#done-eyebrow").textContent = LEVEL_LABEL[state.level] + " puzzle, " + when;
   const stats = [
     ["Time", mmss(entry.duration_ms)],
     ["Words solved", entry.solved + " of " + entry.total],
