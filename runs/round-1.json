@@ -1,0 +1,237 @@
+{
+ "puzzle_id": "round-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "#########",
+  "#########",
+  "#####JOHN",
+  "####A###A",
+  "#N#HAFTAR",
+  "#E##U#A#O",
+  "#H##NAMED",
+  "#R##G#I#A",
+  "DURGA#L##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "JOHN",
+   "clue": "Music: Ternus Says Some of His Best Ideas Come From Biking",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u201cAnti-religious, anti-nationalistic, anti-conventional, anti-capitalistic. But because it is sugarcoated, it is accepted\u201d: The song John Lennon called \u201cthe best I've ever written\u201d \u2013 and Yoko Ono\u2019s uncredited contribution",
+    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNaExwYlR1b3M1SXVZMnd1NjhMTF9vTDVMY3NzYi03djhYM3FKSW5YUXBINmdSZzZoWFNGZEJ6djBucWdtWWFGZVV4U2cxRWI1VFJqcWctQjVaczU1WlduYnR2cnp6Q2VTeG9LVTE4ajRsc3ktS0VDdXBaVjFUdFBkaDc4eXZ5M0VROEppNXhOVVFMT2VYa0pSODFvb2xjLXMxWHdvWUNUQW91T1NacmZXZnUyX2hlSXlJV01wSktobHJOaW9aSWNkUThlcER5ZndCWXBUd0FoRkZ3dzdWTlNGNWY3YjE4Y1daMzJRX3Q0Tll5ZXFjUjRvcHdNVTY3U1JDaVpMcVBOTFNFV0NDYmFCZEpZSG04S3RLenRTdVB6X2lSZTNHQmw5WThZd2FWY0tyYzdoYm5GaGw4ZjdGTTY3MUViWUxYcFJ6U1hfVVVIeGs4VERqdHF6b01uQXJ0ek96MHJ2OVdac0JqMU9XaFU2RlJPSmVmTVk?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "NARODA",
+   "clue": "Sport: Year-Old Memnagar Man Killed",
+   "topic": "sports",
+   "source": {
+    "title": "34-Year-Old Memnagar Man Killed as Dumper Hits Activa After Cricket Match in Naroda",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUVlkQUZCVEl3T0N3Q0hvWVlmNmlHZTdKSXNWVU1kOTVYLXZHVWxnQ1B3ZjV2bkUtNWZGUlFPZk5RazZPckZKNjlPcTE1NUtxWDZxemYyU0dYZ09QOVJYLXIzQVdVMXJSQWl0ejhQUmlvRVczcTFaY25CcXViSEd4TUxmMDc4ZW81VFg1MUNBYUxmRnNrZmFUMmcyNUpaUUJocmhJYlg5T3hGU2VtamU2ODNjNGVJLXg3aW9EenFxVmVHbXo0TDVQbHIybmNkR25ObzJCSG04QnFLVkE3d0U0?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "AAUNGA",
+   "clue": "Music: Year ender from dhurandhar to main vaapas ___ bollywood",
+   "topic": "entertainment",
+   "source": {
+    "title": "Year Ender 2026: From Dhurandhar 2 To Main Vaapas Aaunga, 9 Bollywood Albums That Ruled Music Charts And Pl",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbTlzcGRVNXlCVnhPY3VhTzdaWGFVVGtRNEFBOHZ6aGFLR2c3aDZsSFZRR0xqeGpZSGhmcDNiZjAxV3hBRk1WR1A0MUFldXBwbUxWX21CaG11TjQyTjlRbkw0WFFFbXV3d1VkQWdfLXRUcHhKcy1ROS1rQWljRFprRlBtY2lrTkZ4eW5DQngtLVhtX1E1cHAwVWtZYWxmSDE2ei1oYkl2dk1qV1pKYWw4WVg1RkRLcmRSNEVBRnlTZmhPWnpBbXU3d3libFI3R3B4b2lHZXBRR3hiWXd3dlpOczY4RGZlZGdJZ19CMndmRlFKMnROQ2VoRW43SXZQTm9KOVc00gGIAkFVX3lxTE9GTXp4ci1PRjI1SmJhT0VYakN5UFpwYlhVQm9Hc2dHZlZBTzFWdHZDaVFETFpfMVhoR2NUbkhtWE96WHZ5Nmw0R2ZkUFNyb0loRUl3bE0xV3dZRy1hRDI2NlJ4UzltMDVkYmx2YWpuUldkSk5OTkg4dTNpSXJyWm83UTJtTzlQY0lSaUx3UlJJanQzWlVkMllqdVVQOGZpdlgwY2xuYk55TFFZY2o3NVBQWHA5dWNOSEpsaEJJWHhMcnVqZG0tWlM5UlZ2QUNUV0ZmN3A3eGVhblRQVWYxbTlkZ0drd2NET2liNWRENm0wQk1vZlVUVXIwV01EM05kcE9fQk1iWnpOWg?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "answer": "NEHRU",
+   "clue": "World: Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at Nehru Memorial College Golden Jubilee celebrations in Karnataka",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiV1JZWGtUQkdhbldCNHVoWEl1T3JmbmFvZkNxR3hmbmxocHVRazVnTjlvWFNaVDY3WGdqbXItWWl6SlFraHVDMkhTUGg2bG9lcG1xMXdFQXhGR29GUG9JbWkzaXREcThk?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "answer": "HAFTAR",
+   "clue": "Law: Saddam ___ Takes Command of Libya\u2019s LNA Inheriting",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Saddam Haftar Takes Command of Libya\u2019s LNA, Inheriting Complex Military and Political Landscape",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSDFfZ0lKMk8wcEtqWVJQTHk5NXhjZUViOG9vbEFzd2czRGxVdzJpZUlEUFVyQndBcElwOU0tLTNTT3MzaFpjYzVDRkIzMVBmN3d5WlUyZHgtODA4WE0zclhkTVFLNE1wVTlYeU1XOWpoMUM5MWhPTlJmWTVPUi1XSGtXUC1KOE5DWjZGaDN2eGR3NFhucm52RFNSVEkwWFhZTWZwQVA4WW9ZM1o3THJveDJoRjBBMllUd0xIQ2NOejdCeUN3OHBNQ0lqUWlhQQ?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "answer": "TAMIL",
+   "clue": "Olympics: Hockey India reaches agreement with Accord Group",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey India reaches agreement with Accord Group to clear Tamil Nadu franchise\u2019s outstanding salaries before HIL 2026-27",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0pmclVwc0RmYnUtcE14eUJSWWE1LThDZS1HQmJfb2pxNnFjYzJwU0lTRi1OUVV3TG9oS01rREFuUTdKRkV3SkVwSDl2bXQ5X1VyeEZ5eUtxdGVkOXc5MWxfSWRXMnIwQV95RTY1eWl5RE1hVndxelJGZGJBRHFETTYtY3hUVGpKX0hzTWExei1hWFRfdXd3ZEdDSkxxZTVURHlLUkdZZ21sYzIxUU1vZW5MRkNOVEZZdzFZWTJrYnJETVMxNHJwb2Fia9IB0gFBVV95cUxQalZZLU5XLUNpRkJfeE1rTVNyTkc4QVJQemFMc19tZ0x4S0dsWW01Ny1lSEtuTEdkdXhNY0pEY25kUXlFRkd6c0ktMnU0NHVzZWxzVWFZUlJtc3dZTTVPd1FncVRrRDJCXzhDSERYcnZ2T3JVQk5KSmxHOGpYUzk2WVFWMktyb2ZCOEhVM1FkYnVuSTExOTNDd2l3c1BydE5YX0xpNkN3V2VSempYWlVmYVN1MVRObE01ZFhsVHZLX3A1U1RmUHUyVnhpS1V5VEpjSEE?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "NAMED",
+   "clue": "Olympics: Film critics have ___ the best movies",
+   "topic": "sports",
+   "source": {
+    "title": "Daria Saville Named for United Cup Nine Months After Giving Birth",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTy1sX3JfYWQwcjZ0dGE0eENvVWVreDJkYjEtMERMMUZmM0U3ci0zTlVDVlJrR3g5VnN1YlVxU1FhcGFURDg2Y3BIUGVQclpLeWNCT1BCbW5ldnFfajVreGNUZkliX1dhYjNWMHZnNF94NUZXdU5Lc3hiZ3ByelJ4UjVvYm90TkRjRnVkbEtTSGh1cnFIU3Bubjh0RkU4Rnh4dEtDNTZBVFh0alZBVVgwS3hOcVZNME5hZmNuVzNvZ2RMUXBULVhjOFp4WVB4NFZ1OXQ3Q1FKbEc?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "DURGA",
+   "clue": "Music: King Box Office Collection Day SRK's Film Beats Dhurandhar",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018King\u2019: Shah Rukh Khan\u2019s film to remove controversial Durga Puja scene after legal row; Amita Sachdeva ha",
+    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQOUN4QWhabHZxbERpbXVZVEZUblUtcy13d1NKY2dkSF9Ba2ZzbTNhcndxdW4yUFE2MnVVSmN2SFJMTlJlV0ZkRGFYdklRRWZMYzc3VVVaTlRoWE5iNVNydjNadVprVjAyNWtoOFJ2Qmg5djBDUEJFSkM5THpMdGp1SndvdVU4NUhSNzRCbDdCVFBEeG94Um5Ga1hlemJPdThVVzgySFpZSEQ4aGFVOU9xNGxNQ1NFaGJqa0EyTmgxNXdCVWs4dmUzSFZjZk4zanR4ZGFWYjFNTzNEWUF5OU1oWlhjSVJMa3ZaR3VWenZkRG5xREtMOWMtSG9lN0dyV1ZPbVpoQS0yel9HaHNPWmJLY19PRGRnRG1sQ1pCTUNrVnVFYkVja1lDZDFCWEJkTVJuLTdmNzZGb9IBvAJBVV95cUxPVW5YNlFFOGpEV05FV2laLUVSbjhRaHRWT2tDNkhJLVhGU0FwYTNLS2lmMHFQU3RMWUhFcDVJNWtKMG1vdjVGd0xab09xZThMUHhLeXVQRENBNk1pLXJHZFJtUHVkaVJYWHNGWWJBNlFVQ3pBYzVoaDluMm1qTm1wdTZSMVk1UjBsLUw1b1B0YlM2ZU8yX01aT1RyX0RXbTJGSnZQb0p3TDJlZTlwcjhZMkdHRGxDbGc0OFFnazVKWWlMSENuMmpOWTNyLUh1cXU5NWt3bUJnbUNiMDJTdWwxTE9DdlIySV9aajg2b2kySS1qWHYwOV9jNllwd0tWeXJMVHB4TjNjZmFwNm9hRWFLWkllcGxyTjVWZWhsbHZQWXhNYlcyNzBaaElXNFd6TmxxUlpZSERleTZnOV9T?oc=5",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "DUMPER"
+    },
+    {
+     "word": "6D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "3D",
+     "guess": "ALBUMS"
+    },
+    {
+     "word": "8A",
+     "guess": "ACTOR"
+    },
+    {
+     "word": "4D",
+     "guess": "URGES"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "3D",
+     "guess": "AAUNGA"
+    },
+    {
+     "word": "8A",
+     "guess": "DURGA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "NEHRU"
+    },
+    {
+     "word": "6D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "3D",
+     "guess": "ALBUMS"
+    },
+    {
+     "word": "5A",
+     "guess": "HAFTAR"
+    },
+    {
+     "word": "8A",
+     "guess": "DURGA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ],
+ "expected": {
+  "sports": 5.0,
+  "entertainment": 5.0,
+  "current_affairs": 6.0
+ }
+}
