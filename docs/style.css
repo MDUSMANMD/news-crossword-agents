@@ -641,6 +641,8 @@ body.intro-open { overflow: hidden; }
 .clue-body { display: flex; flex-direction: column; gap: 4px; }
 .clue-toggle {
   grid-column: 2;
+  opacity: 0;
+  transition: opacity 160ms ease;
   justify-self: start;
   font-family: var(--sans);
   font-size: 10px;
@@ -656,3 +658,5 @@ body.intro-open { overflow: hidden; }
 .clue-source a:hover { color: var(--accent); }
 .clue-source-label { color: #6f6a63; }
 .clue.show-source .clue-source { display: block; }
+
+.clue:hover .clue-toggle, .clue.active .clue-toggle, .clue.show-source .clue-toggle { opacity: 1; }
