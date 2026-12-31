@@ -1,0 +1,129 @@
+{
+ "puzzle_id": "round-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "#########",
+  "SPACE####",
+  "###H#T##L",
+  "#ADIDAS#A",
+  "#G#N#T##R",
+  "#A#A#I##R",
+  "#S##HARRY",
+  "#S###N###",
+  "JIOSTAR##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "SPACE",
+   "clue": "Business: Economy To Reach Billion In A Decade Says Jitendra Singh",
+   "topic": "current_affairs",
+   "source": {
+    "title": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91U3FOM3RnaTBoT1dmMU5rMVBZRzByS3ZlbEZybW5hU1FUdHNMTnBkc0xPUV9zOGMwTmFOSzhtZDJCWG9QMTdFZ2ZfWm14SFFnZnJhcWNNR3RENW9kQW5LQWxYWUtNOW1CS0dTM05femlDZlRYZF9HSWhkYw?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "answer": "CHINA",
+   "clue": "Album: New Dune film to be released",
+   "topic": "entertainment",
+   "source": {
+    "title": "New Dune film to be released in China despite cancellation of premiere",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRUFlSVZ5em5OdV93TU5pSkpKNmx0M2hZOHNpQzJFOFd5bzVIUGxrUlg5TzJfc004VFR0RkhDdGpDYTlEOVNCS1RXejlxZzhzZmpUczlncXlZdDg?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "TATIANA",
+   "clue": "Tennis: Yuzuru Hanyu Mao Asada Alexei Yagudin",
+   "topic": "sports",
+   "source": {
+    "title": "Yuzuru Hanyu, Mao Asada, Alexei Yagudin and other Olympic medallists pay tribute to late coach Tatiana Tarasova",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUExRSmphTnZyallYeXJNY1dHRWZsSVBCSlpFMEtvcENPR3UxSFFFU2UwZzJ6SDR3Uk1GUGxlU2d2SXNCamJGZzFQTU5aT1dKQXduUnFkak5SazJuZXExNkpIYVpLOGpVdG5LR1pwRWFJU01tVWNldEVHcVlzR2ZhOF9kSFl6N1BUQkR1cHJNcGhOSVNzMzRsRnE3U0NoVHdNVkl1SmFGZlg0ZUhhdmJWZDFzazlUZGloc0lhWUxIVkF1d1hJRkxV?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "LARRY",
+   "clue": "Album: Year in Music Strolling into with June\u2019s",
+   "topic": "entertainment",
+   "source": {
+    "title": "Year in Music: Strolling into 2027 with Larry June\u2019s \u2018A Morning Walk\u2019",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTm5EVFBQTncxRWlmVTRnQlpTZEV0cFJldGw4em9KS1hXbmZFcXRLUXFJbmJ5X09TVnpfaWlVUVlpMzVwbWFwSDZ3OGdKNmxCUlkzY0tpYm1DRUZIM3NwdW4zWHR6RGp1NjBMckFCbUhoRTVXTHphb0NOOVNoUDktalNfVzFBVmRVOV9aZ1lLTjdaa3hnbkkxUWJn?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "ADIDAS",
+   "clue": "Cricket: Jakub Men k joins Jessica Pegula in swapping",
+   "topic": "sports",
+   "source": {
+    "title": "Jakub Men\u0161\u00edk joins Jessica Pegula in swapping Adidas for Asics on the tennis court",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVFCMUhSbl9jSUpIVHBHRWtFdV9tXzNCUG1JV1BHQXdPeHVZLXBmNXlVajF2S3hQUWFPOWtTSHB1VF9QbTBJUF82TXlCQ044a2xTUGJvTjFVS0VUZGlBd2tSWDdacHJkLXRuX0Z6Zmg1Z3p4TVlaMDZZMEVxV1ZfYzBSb2I0WTFTcnAxa011ZDA4TENmSjJVdjROMVZlMW8?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "AGASSI",
+   "clue": "Sport: Andre and Steffi Graf business ventures How tennis legends",
+   "topic": "sports",
+   "source": {
+    "title": "Andre Agassi and Steffi Graf business ventures: How tennis legends built their wealth through investments",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOb2RFbVRFN2tTOUxFbk9wQ2RKTnhPdzZnRFV0NDFmVEZ2LTl4R3FTbGk1bmZiSWpuT1dmcGMySzZUUV8tSUFhV19aUEFrRktWanV3VGFMXzJKc0s3TDgtVVJvV1RyRGpHRF81N2lTcFduRXVIeWVRTE9ybk9KRm5GUWltZGxXQ1JCUkZPOFZTcDVoMm8tc0lWcFNiTDlLTzJqTk9uN2dRTnhTejVnY1lNdGR5a0ZUbERkRXcwNjgtWGNZWVZsdmw1ZmVJSHlFX3RlVTZLODJBeVlpa1pxN0JZZE1aRUNUb1ppTlUtYTU3MEtZYk4xX2lyb2txa3VKZUNZbXdFNXlvbHNEcTh1Ums2RmNjbi1iSmlmbUNCZmZicWhKZy1xOU9BbURjM00wM2JvcTg2aTRtcE91bU01enhrcmgxa3Zad9IBywJBVV95cUxOU1VZclBfbWZHU3I2dDJFN3dwcXQybS1NZjZBdGYwTE5USHJicHUyR0RQbEg2MFY5bGpLaGcyVlQ3TEN6ZlVtaERacDh2RjFxRFhKMXprOEt0OVhjWi1YQk1LaXBIRi1XdXNpbHhFbU52YXNfR29ybTZCbDNYUkxBM2toa1llWE9kVlBjNl9wSm5OQ3Jjd3dwSzhqQkpPZGt3UVl6Q2NBM2hMQ1hNUy1GYjIzcDZCRHh6dEw1MXBSdFdkOWtyY0pvX2FGM2w0YkFzOHVHbU5YTEMwUjA4R0tzX2NZUS1EN1hCZTVVcGg3TFdOUk1wd0c0V0FWN0tNcVdDTVVxZ0NackcwdThSQWNJZzRUendsamVYQ2RSbHc0cHpPVjdOckNZbW4wYjFncXNJN0xKem5zNDNKWDNEOVVMaTF0bmxKZ0t0MEo4?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "HARRY",
+   "clue": "Music: Potter series breaks records in India with crore viewers in three days becomes",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Potter series breaks records in India with 1.2 crore viewers in three days, becomes JioHotstar's biggest international show opener | Web Series",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNNzZBWjJ1QnpWT3hPVUU2eE15MTBXZE5QMHZnaVFFYlZNb0lXZkk0SUVDSTNXXzVNR1A5bzhiZzE2d2YySlhJcVh3eTc1NjVfR3R1TjM4TkZucHI4UGFhWEVoZzQ3MWhOWjZ5TWRpbzFLTV9xS2g1ZmE4eDFWVXo1cFJIbHdDUnF6d0U1RmF1SEkwLTlyLUJiaDBRWWw3YmdPbTNqRVBiNWhXZmg0am1HeU94b2lCaWVJZWtMWHJjYUNLcjdVRUtKaTR4UHFpYzV5WVBLSmRDcGU4N2IxZWllWXNiUVZaZGZmYzFIM24tWE5PZ3ItNDZEcXhXUF9pVWxzVUdkdDlsUlk2WEV4b2x0MVJwMW9QTW5jQW8tU0Vhcy1CTTQ1SkQ3UjVfeG1CMjBTOFBxVNIBugJBVV95cUxOMkRkZ2tuWktCcWJKSDJsUFEyUUpRRnpoSnl4NUlnM1JwZVg1ZXhEcnBLUTJWaEtaSDRVaGJjbE9XY1RYOEJoX3AzYWQ5dF9sMGtvRDhYSnBudndvSUM0R1JzaEVWbDdSa2RNTHU4MVdqRF9jdmdfemV4OUsySFZ6LWU3V0c2ZU9BOHFTSW9pR2pCaDhJbEMzZllpbG04bDdjZDNlRWJ2ZHpyd2NPTmRHQmR4dlNLVk9qNzB3a2N2T2M0N2pWQ1hvX19pWks1Njc4LTZxRGpjeW1ESGVRUWRmcGFwRkU5Tk0wUUNqeGFjZ1ZGNVdxdzFPWEhvcGJTUmVEMFl2QzZ6T1V5NVFxeWt5eGdiUlhKamU0eEQwY1dwb0tnTk53dlFDTWFYNFlLczc0LWgzTXdCWWQzQQ?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "JIOSTAR",
+   "clue": "Film: introduces brand rewards during live",
+   "topic": "entertainment",
+   "source": {
+    "title": "JioStar introduces brand rewards during live cricket telecasts",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNG1pckV5S3dGcGhlaWhSUVM2U3N0ZTdobWFwQTN0V09CdlFNSWFwVUM1a3FENU5waTFfUkJmbGdDYk10c0M2QXZLWDhoOWNQdlUtMDY4QXJ0bW1iMjBwUGRjRlBvMURZS05xd3lyTk9aY281TmIxSGNoUWJJSUVwR0hMbEFyR3NGa3RBUmFENWozdTF0SlV0SWRsZlh4VE5QNE9RQzI3RDNYOU52RncyU1ZZWWtWWlY0bHfSAboBQVVfeXFMTTRtaXJFeUt3RnBoZWloUlFTNlNzdGU3aG1hcEEzdFdPQnZRTUlhcFVDNWtxRDVOcGkxX1JCZmxnQ2JNdHNDNkF2S1g4aDljUHZVLTA2OEFydG1tYjIwcFBkY0ZQbzFEWUtOcXd5ck5PWmNvNU5iMUhjaFFiSUlFcEdITGxBckdzRmt0QVJhRDVqM3UxdEpVdElkbGZYeFROUDRPUUMyN0QzWDlOdkZ3MlNWWVlrVlpWNGx3?oc=5",
+    "published_date": "2026-12-30"
+   }
+  }
+ ]
+}
