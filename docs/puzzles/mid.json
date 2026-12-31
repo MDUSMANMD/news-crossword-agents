@@ -1,0 +1,260 @@
+{
+ "difficulty": {
+  "clue_keep": 0.72,
+  "headline_weight": 0.45,
+  "repeat_threshold": 2.25
+ },
+ "expected": {
+  "current_affairs": 5.0,
+  "entertainment": 4.0,
+  "sports": 5.0
+ },
+ "generated_by": "tools/make_levels.py",
+ "grid": [
+  "#########",
+  "#ESTER###",
+  "#N####M##",
+  "#G##M#A##",
+  "#LABOUR#C",
+  "#A##B#C#H",
+  "ENGLISH#I",
+  "#D##L###N",
+  "####EETHA"
+ ],
+ "level": "mid",
+ "news_date": "2026-12-29",
+ "plays": [
+  {
+   "attempts": [
+    {
+     "guess": "ESTER",
+     "word": "1A"
+    },
+    {
+     "guess": "MARCH",
+     "word": "2D"
+    },
+    {
+     "guess": "CHINA",
+     "word": "5D"
+    },
+    {
+     "guess": "ENGLAND",
+     "word": "1D"
+    },
+    {
+     "guess": "ENGLISH",
+     "word": "6A"
+    },
+    {
+     "guess": "",
+     "word": "3D"
+    },
+    {
+     "guess": "",
+     "word": "4A"
+    },
+    {
+     "guess": "",
+     "word": "7A"
+    }
+   ],
+   "gave_up": true,
+   "persona": "sports_fan",
+   "words_solved": 5
+  },
+  {
+   "attempts": [
+    {
+     "guess": "CHINA",
+     "word": "5D"
+    },
+    {
+     "guess": "ENGLAND",
+     "word": "1D"
+    },
+    {
+     "guess": "ENGLISH",
+     "word": "6A"
+    },
+    {
+     "guess": "EETHA",
+     "word": "7A"
+    },
+    {
+     "guess": "",
+     "word": "2D"
+    },
+    {
+     "guess": "",
+     "word": "1A"
+    },
+    {
+     "guess": "",
+     "word": "3D"
+    },
+    {
+     "guess": "",
+     "word": "4A"
+    }
+   ],
+   "gave_up": true,
+   "persona": "entertainment_fan",
+   "words_solved": 4
+  },
+  {
+   "attempts": [
+    {
+     "guess": "MOBILE",
+     "word": "3D"
+    },
+    {
+     "guess": "CHINA",
+     "word": "5D"
+    },
+    {
+     "guess": "ENGLAND",
+     "word": "1D"
+    },
+    {
+     "guess": "LABOUR",
+     "word": "4A"
+    },
+    {
+     "guess": "ENGLISH",
+     "word": "6A"
+    },
+    {
+     "guess": "",
+     "word": "1A"
+    },
+    {
+     "guess": "",
+     "word": "2D"
+    },
+    {
+     "guess": "",
+     "word": "7A"
+    }
+   ],
+   "gave_up": false,
+   "persona": "current_affairs_fan",
+   "words_solved": 5
+  }
+ ],
+ "puzzle_id": "level-mid",
+ "words": [
+  {
+   "answer": "ESTER",
+   "clue": "Olympics: Meet football star Kylian Mbapp s girlfriend",
+   "col": 2,
+   "direction": "across",
+   "id": "1A",
+   "row": 2,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "Meet football star Kylian Mbapp\u00e9\u2019s girlfriend, actress Ester Exp\u00f3sito",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnUyODhPUUh4S01veUpVeE9udU0xaXE1ZUFNZm04OHo2T2c4Yk5CX1hrNWxrRV9lV010S0tVU1A2aWZZNTJHUU56dEw0UTlKTjBDYnBVWndLMGZ3TVpodDU2eDAybVFqODBZazV3MGNwLUgzSk5xLUFKclRJMmFXZ19PSmVzOEN5ZEtScTFGeEx0bFFnbFdsYTFES2JvbmFfR2NwLTNIenZUOHNkclVMUTZtbm9NUkdNMVpDTEt6bHNmNDliLTI0Z3kwcHJSX0htMldwQ3BYNDUxMl9ZbjVYYVk3RUs1alJiOW1pTjhRcHpGZ1BKWkozMkdn0gH6AUFVX3lxTE9rVGQ2Y1dhNHV6S09ybVpVcjBQT3g4UnJvR3FGVFNaNVZNUHdnZFY3bjZpdkNWTk9BbDVzMGF2TnVpa3ZpZ0xrZGxISEp0V0JHblFKU20taXk3Rjdwc1RUQ0JrcWQ0azVHeWZBd2p3OS1oNHZkenZoLVZHSVRGRUZRdHo5dnJOOS1lMXhtY19uSXA3QUNDYTZ5ZDhndkJwNTM2U1prbjltUVRuNFI1cjVRX2J2b2JyRHJ6UTZMSUNfR3ExaTlMMktiSVp5OHlxYUNSOGhNdmRfaTJsV3lsSjd0ZE9aU1pYR0tROVNncWZMY25qc1VNeGNHUHc?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "ENGLAND",
+   "clue": "Sport: Controversy hits ___ cricket well-Known figure could face charges",
+   "col": 2,
+   "direction": "down",
+   "id": "1D",
+   "row": 2,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "Controversy Hits England Cricket, \"Well-Known Figure\" Could Face Charges Of Sexual Assault, Spiking: Report",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDI0ZUg5TGRBT2dRU1J3UHRZV0RFRjZ6ZlpkNHRMQTM2NFBRMks1ekN5R3Utb2owaUlqSGF2V2VTajNTVDVGTWlhcEhEUnhkMjB3dEJVLVRETlJQNnhib1RlYkhBcnpWakNrVTNTYTNzbTg0WFVPeDl5X0VGamU1VXBqSHp5NW5WWVVqd2JHbm9zSkNzeTVfdE8wUWRDc256OHpNUUhsU0JhLWdoYXVoU0VWbEkzVnNqYjM0QjZ0Tzg1QS0ybVI1RFZEMFE1VGRPRUJWUGl3czN3Zms?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "MARCH",
+   "clue": "Tennis: India\u2019s tennis calendar Five ATP Challengers among international events",
+   "col": 7,
+   "direction": "down",
+   "id": "2D",
+   "row": 3,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "India\u2019s 2027 tennis calendar: Five ATP Challengers among 18 international events from January to March",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmlUa0RiQmN0X0RITzkta3F2ZnZyMzFRdE9lOS1TLTRWZTktaHVGTkZPNFJBQmJTWEZOZXJ1blZ2ZEgxSVVYSWdHc0R2YndCYmZnRzNLdUstN0xIbW43aU1hR1lERUktd2E0LTg4dlM2d0FpQTc0RFhKLXVuTDlxdGhlWkNSd2dMWDFzSnVROHN5dmhDUWtfNUR1ck9sUXBUMDNMamt3?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "MOBILE",
+   "clue": "Politics: PLI paradox ___ phone success masks wider",
+   "col": 5,
+   "direction": "down",
+   "id": "3D",
+   "row": 4,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "PLI paradox: Mobile phone success masks wider manufacturing shortfalls",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcVllSGVzeTd3LUdQLXRJSmZ2Uk9oVHROZXM4czM5WEY1VlpyY1ludTdEQXpXRXBsbE1XZjRlamVmZmJ5WWFkT1lkcXE1NUZzMXd5c09ZVkFwdUY2X05KYWR3SjNSN1lYMnZZdWVsMThnaDFGNThsWFIzNkljdEhZYWJEdjlCU0U5ZEo0Mk4wbXhTN1VaWHpuTEpHX29OMnl5NFV0SFVnamxhaFY4amktOFppRHNLcS14Q1dnMVNvYlphMG9NR1dsUVJ2MFlsNFg0djVj0gHYAUFVX3lxTE9pTUs0bVBicmdQUUF5VWxfWHYtMzVaU2h4bHozWjNfZTkydmRwSGwtNkFnWGptbkhCSVdxdDJmS2ZQVUJ5RG9jbVFwUW5DS3VUTDZ5LUFxWUdoclFldVVVZ2ZGaWw1dXFVYjM5cjVaOW92WGpvc1p2TVdPOFVtLVAzeEZBMVM5NFRtU3hKRzFEZHNQdGJEckRkWXpJX2lycWcwSHJhNmdmQmtPREdaR3h2TU1zdzJtU2J0TlE1VXF0Y0JpSTR6eDFkRkpSdkVxMEZUX1YtdGlZSA?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "LABOUR",
+   "clue": "Tech: reforms gather pace but job creation worker concerns remain",
+   "col": 2,
+   "direction": "across",
+   "id": "4A",
+   "row": 5,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "Labour reforms gather pace but job creation, worker concerns remain",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDBaLWN0TlR3WHFYWGdVS09hZFM4akpsZHg1NjVVUlFXQ21OTzVXOFplaDNrNlROdUp4N085MWNFczdobDdDaHNLdC1xaTVkWWtBek5Gem15azJKdUtDbkFncS1HSEUtU0l6TV9GX0dPNzlPV0VTU0NSckNlRTVfaFRMTGh1MUNEWFFLdDNuSjBsaUIwMVhmM05vVGlvRVA2RjF3NW91T0FySkFIVy1Tei1OZ1d2aHYtdTFmT3J6dGlZaENpNjFWVUlWZXlsd9IB0wFBVV95cUxNY01ONjF0TGVmZUxwYkFhTkdoeWt5WkxVMGJCdVJYRENvMmd0MlJJQ2hod0lBSS1kMGJ3MkFUUExUZzdwUzBLV1lTeVJnbVVPem9aT3pJSnVHdE1HVEV0VWlmNF82RFh2NzN0bHROb3M3LUxFN2xJbll5WGMzR01FRGtCVmN5SnJxNlp2Y2xfQzVqQ1VMUGliRUNOTzhZeWdnX0lieG9hNWpRWnFzT0E5Szl3bFV2cjVpWThuRHBKV21DYjZSZHFmLWlwa1hZcm82SUE4?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "CHINA",
+   "clue": "Law: Industrial inputs capital goods dominate India\u2019s imports",
+   "col": 9,
+   "direction": "down",
+   "id": "5D",
+   "row": 5,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "Industrial inputs, capital goods dominate India\u2019s imports from China as economy grows: Govt",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbmZhaGxCbG5oTVlYdDh2NWo2bVpHbnlfNllKZmo5c0lLR1hzQTczUHR0a1lrSVRKVmNtNEcyNjcyaWFKNlVQaUM5ZWYzM1dDT0xWcUJ0dkwtdkk3OUNaSzNhaS1LT3NxUWxBU0Jia21RdTVyUURmLXJvR2VUUDdzeFBJY3d3YzZxOS1EaEhPR1RsbDFTMnB1bERVMllvODJCSk12QmZYaEhMaUYxbUlFazlDbE5CbElmLUQyOVdSVk5Gb2diY0VrWlpSTk5NemctWnBETFNJc3hTdlRXSEt6Q3U1cExGRXYy0gHvAUFVX3lxTFAtN2VGSl90LWowMks0aldpTXQ1cGtkNU9rVnRxZk5YX2RuVlhNWmF6NWlFaVBGNFFmX1A3VTNLMHI0NDdJQkVjT05oTXdmbUpELURWTlBJNlNsZkp4T2lRWTdRaEh2dEZjaU5HRkItTnRzSFpEbzJEVjRnNDVvTXBGdGNqbWlEeVotd1FZT1N3ZVlxYXhkcVQyRWVYc2ZqNmw1RS1lRXhpdk9McVBlT3RZdmNhXzhOZHU1aWdLSW9DNGVySFk4Y1dGZzNpbVZSNFAtcGdNSkhMRmZJT3ExT2VrTkxEXzJHbHo2enp3dU9N?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "ENGLISH",
+   "clue": "Hockey: cricket figure could face sexual assault and spiking charges",
+   "col": 1,
+   "direction": "across",
+   "id": "6A",
+   "row": 7,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbmFSdm1JcUhQMXB3TTQyRFhqanNXUk90QnJGZnBYOERMcTh6UjJvYXdDZXlaaE9ZMFU5bW1vOVcxOU8zNWlQUnlnUUI5YTJmaHRhSmJPVkFKQ1VOeVFjZm9VamN3b2M?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Celebrity: Incredible' padmini kolhapure reviews niece shraddha kapoor's ___",
+   "col": 5,
+   "direction": "across",
+   "id": "7A",
+   "row": 9,
+   "source": {
+    "published_date": "2026-12-29",
+    "title": "'Incredible': Padmini Kolhapure Reviews Niece Shraddha Kapoor's Eetha, Gives It 5 Stars",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTmszNGxzd3BPV0ZpZzg5X1JoYlJQdjNoTTh3UVFBbmNSMUV3RW8zMlpaYlNmaERESFVXZ2kzU0FNRUdSSXZBODJyWFJZd0N3TERZdDVhdnRXOVkwQ0x0cUJxakFuRVlsNUZwdGt0ZXNscEFqaVk2S0NpRjZjTG9udXhIM3RQTzNzcVpCQUFZZGZZWFhDbm9CZE5mem81cnd5akkxeWh3WjJfZ3oyUzNHckJJeTJDYjMwUERUWUltS0N2UnNF0gHMAUFVX3lxTE54NEVoYzFVZ0dMbW9OYjMxTjB6eGpiMjhQZ3Uyb0FnQ2plRnZJU1JxOVVwM3d4aHF3MkVWaUN0VG9KTTBGRGh3N0UzZTBvZ0UxZERJbHJwNnNYSWFZWmNubWQzNVNFUGQ1RWJ1QmJKNWtCZUhoakh5ZTZnRk1ndFF0OUJ0cm55TUdDd2ZOcjV4czUwRkx5MHFnRlUxd3Z6UUlWbkZTLWd3MEpQTHNkdzJ3YnNFcl9pOUdOWDFHU3M0NndvUjF3clRhMnZndQ?oc=5"
+   },
+   "topic": "entertainment"
+  }
+ ]
+}
