@@ -5,13 +5,16 @@ Written for the 30-minute call. Everything here matches the code in this repo.
 ## Run it (2 minutes)
 
 ```bash
-python run_loop.py        # 5 rounds, ~1 min, needs internet for the news
+rm -rf state runs improvement_log.json improvement_log.md   # start from nothing
+python run_loop.py --dates 2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30
 python run_final.py       # the 3 puzzles you send
 python check_puzzle.py puzzles/final-*.json    # the employer's checker, all PASS
 python tools/make_levels.py                    # the three puzzles the web page serves
 ```
 
-The first command prints one line per round:
+The days' news is already cached in the repo, so this runs offline in about a
+second and reproduces the committed log exactly. The first command prints one
+line per round:
 
 ```
 round 1 2026-12-26: sports_fan=1, entertainment_fan=3, current_affairs_fan=4
