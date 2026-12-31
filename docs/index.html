@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The day in eight words — a news crossword</title>
+<meta name="description" content="A nine by nine crossword built from one day of news, by a creator agent that learns from how three readers play it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div>
+      <p class="kicker">News crossword</p>
+      <h1>The day in eight words</h1>
+      <p class="date" id="date">—</p>
+    </div>
+    <div class="meter">
+      <div class="clock" id="clock" aria-label="time on the clock">00:00</div>
+    </div>
+  </header>
+
+  <main class="board">
+    <div class="grid-pane">
+      <div class="grid" id="grid" role="grid" aria-label="crossword grid"></div>
+      <div class="solved-banner" id="banner" role="status" aria-live="polite"></div>
+      <div class="toolbar">
+        <button class="act" id="check" type="button">Check letters</button>
+        <button class="act" id="reveal" type="button">Reveal word</button>
+        <button class="act" id="clear" type="button">Clear</button>
+      </div>
+    </div>
+    <aside class="clues" id="clues" aria-label="clues"></aside>
+  </main>
+
+  <footer class="foot">
+    <p>Eight words, nine by nine, all of them from one day's news. Every clue carries the story it came from:</p>
+    <ul id="sources"></ul>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
