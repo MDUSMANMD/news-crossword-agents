@@ -5,54 +5,58 @@
   "repeat_threshold": 2.5
  },
  "expected": {
-  "current_affairs": 4.0,
+  "current_affairs": 5.0,
   "entertainment": 6.0,
-  "sports": 6.0
+  "sports": 5.0
  },
  "generated_by": "tools/make_levels.py --day",
  "grid": [
-  "##M#####T",
-  "CHINA###R",
-  "##R#####A",
-  "##A#E#A#I",
-  "##JOURNAL",
-  "####R#D#E",
-  "###HORROR",
-  "####P#E##",
-  "#VIDEO###"
+  "##S######",
+  "##TAUPIN#",
+  "U#E##R###",
+  "N#ARIEF##",
+  "I#D##M##N",
+  "OLYMPIC#I",
+  "N####E##P",
+  "####TRUMP",
+  "########A"
  ],
  "level": "expert",
- "news_date": "2026-12-30",
+ "news_date": "2026-12-31",
  "plays": [
   {
    "attempts": [
     {
-     "guess": "CHINA",
-     "word": "3A"
+     "guess": "PREMIER",
+     "word": "3D"
     },
     {
-     "guess": "MIRAJ",
-     "word": "1D"
-    },
-    {
-     "guess": "ANDRE",
-     "word": "5D"
-    },
-    {
-     "guess": "JOURNAL",
-     "word": "6A"
-    },
-    {
-     "guess": "",
-     "word": "2D"
-    },
-    {
-     "guess": "",
+     "guess": "UNION",
      "word": "4D"
     },
     {
-     "guess": "",
+     "guess": "SPURS",
+     "word": "6D"
+    },
+    {
+     "guess": "TRUMP",
+     "word": "8A"
+    },
+    {
+     "guess": "OLYMPIC",
      "word": "7A"
+    },
+    {
+     "guess": "",
+     "word": "1D"
+    },
+    {
+     "guess": "",
+     "word": "2A"
+    },
+    {
+     "guess": "",
+     "word": "5A"
     }
    ],
    "gave_up": true,
@@ -62,54 +66,62 @@
   {
    "attempts": [
     {
-     "guess": "CHINA",
-     "word": "3A"
+     "guess": "PREMIER",
+     "word": "3D"
     },
     {
-     "guess": "HORROR",
-     "word": "7A"
-    },
-    {
-     "guess": "TRAILER",
-     "word": "2D"
-    },
-    {
-     "guess": "JOURNAL",
-     "word": "6A"
-    },
-    {
-     "guess": "",
-     "word": "1D"
-    },
-    {
-     "guess": "",
+     "guess": "UNION",
      "word": "4D"
     },
     {
-     "guess": "",
-     "word": "5D"
+     "guess": "TRUMP",
+     "word": "8A"
+    },
+    {
+     "guess": "STEADY",
+     "word": "1D"
+    },
+    {
+     "guess": "TAUPIN",
+     "word": "2A"
+    },
+    {
+     "guess": "OLYMPIC",
+     "word": "7A"
     },
     {
      "guess": "",
-     "word": "8A"
+     "word": "5A"
+    },
+    {
+     "guess": "",
+     "word": "6D"
     }
    ],
-   "gave_up": true,
+   "gave_up": false,
    "persona": "entertainment_fan",
-   "words_solved": 4
+   "words_solved": 6
   },
   {
    "attempts": [
     {
-     "guess": "CHINA",
-     "word": "3A"
+     "guess": "PREMIER",
+     "word": "3D"
     },
     {
-     "guess": "JOURNAL",
-     "word": "6A"
+     "guess": "UNION",
+     "word": "4D"
     },
     {
-     "guess": "RISING",
+     "guess": "TRUMP",
+     "word": "8A"
+    },
+    {
+     "guess": "ARIEF",
+     "word": "5A"
+    },
+    {
+     "guess": "OLYMPIC",
      "word": "7A"
     },
     {
@@ -118,139 +130,131 @@
     },
     {
      "guess": "",
-     "word": "2D"
+     "word": "2A"
     },
     {
      "guess": "",
-     "word": "4D"
-    },
-    {
-     "guess": "",
-     "word": "5D"
-    },
-    {
-     "guess": "",
-     "word": "8A"
+     "word": "6D"
     }
    ],
-   "gave_up": true,
+   "gave_up": false,
    "persona": "current_affairs_fan",
-   "words_solved": 2
+   "words_solved": 5
   }
  ],
  "puzzle_id": "level-expert",
  "words": [
   {
-   "answer": "MIRAJ",
-   "clue": "Hockey: ___ International Cricket Stadium Udaipur",
+   "answer": "STEADY",
+   "clue": "Film: Dada box office collection day nandamuri",
    "col": 3,
    "direction": "down",
    "id": "1D",
    "row": 1,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "Miraj International Cricket Stadium, Udaipur details, matches, stats",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUNsNTJ5dWNoa2o4MTdvLVhPVjVfM1MxSURuaDNjeHRnZzJQZjBQR1pPTTUyakRJUUhZUWRqenNNUzJwbDRjNVpQTk1LeUMzQmlFUXg1ZjlZRlMtZzdpX0VLN3p3MkRzb0t6a3g0MEJJVFhOa3lpTEw2SndYR005eHFrSmxUMHUxblk4dDZuR2VqQlVOaHJCaXktclB6OTcycHJsNG1xbS0wMVJsOV9PWHhSa0FaYU1saWRV?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "TRAILER",
-   "clue": "Album: Feludar goyendagiri baksho rawhoshyo ___",
-   "col": 9,
-   "direction": "down",
-   "id": "2D",
-   "row": 1,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "Feludar Goyendagiri: Baksho Rawhoshyo Trailer\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
-    "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOdWFNMEhNZlg2c3prdDdJMG5jd2JkQlpVUkpwaTYwWWFhMUZyX0pjV2Q1VnhvVE5xWW1rb0NvUGdrOC1YZ2JXeWhFZHZpbTNpaEdvZXBaUlZGMUtHNjNtX1FyRzhLRFh4Y3hPY2FqQ2k0RlF6bm1STFp4ME13bWJXWmJRbnZ4RHJuVmhwQUJJN2ZsYzdMYlhBc2FDZm9Zb2wxSjYxR1ZkMV9EdWFDaEFXM0doVzU5ZkVpdU9vMzFOWWt2XzhPZldRdnd3RHN4NTZTTElkLTBBWmFtRmYwTVVPbXVDM1M2d0ViM3prcVRNOVBpc2pnMUlyU0FXSU8xbXNvWFRneGxXb0FUenhpM1RleXhVdUZ6WmU3YloySU9jTmw4eXM1VE5RVmRxMXdOX19MSlg1bG9qQ0xaRGdBZzAteTB5dzRBdVY1OFZMUzFleEhlUWo0T1lFWHFsR1JFRVoyNnpLY1I0Sk5LaGFqVl9pTUVpUGxuTUVoTkU00gGAA0FVX3lxTE5TX0tvU19PTld5NzVTSWlIUUo0RzZadm9CSE9UdkRPX0JReHp5ekdsZHhHQ29fSWNreTB3V1M0YmZSY04zWWlHbFpvUHpUV1dfNkNIczRFamxfc0QxbVYwSTJnT2J0YUZ4bzRVdFotZEhyQ0JLTVhjRlJ4aU5qdlRtSks5WHU5TGVvYXVEbEMtQjR6d1FBQ0lJTWZHQUJ3ODJSY0ZWMmlCYlpKNnlBdjdZbWxkMEsxVUtSSjBJTW1ubFpJZWVubVRZRkNxSnVJZ3VManJFa3NOeGM4ZHlrclVfbTd0ME44dzVIdzBqY2JhZV9nb2ZHbEx5Tkg0ZS16RTlha3FaZUp4N0xzVjdEYXdhY2VHWF9aQzdDeUtuRlpZelMxUmpaOE9jZ1dQYnRUeTR3Y1ZJMV9DMFNqam91ZF8yOW5VZGd4aUZWZUF1UHpLenluOF9kZzE5SGZidUJtSVFnYVVuZlczY1BSb0FfTWg1WHJtMEI1akN4XzlyNTEtSg?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Dada Box Office Collection Day 8: Nandamuri Balakrishna Film Holds Steady, Crosses Rs 30 Crore Gross",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaENPR0JjQVloYWxsVUE5bGV3YlhtcEpSclZVUUdyRjl4V3VtSzE0NFU4VFZHbGpsekZvQ2sxbHdRLUhDT1VFRkVGZFVPNjdId2Y1SlZkb1hRcWRhb3VQMWdiaEpnZFJSdk95NkxwRFpnX3pmS21LVGlwd2h1YmR4c1laZ2ZRMTVoUkdkWElpa0NBLS1aSS1MY082U1RQdTl4dlk5YnNSZGVqWEZRcjhoNnl2NVdzS0tpcnFjZGRUNi1qZ2xKUGJ2NUFhTUdHaHljRXJfMnhYUGxVZ292MGx1Z0RB?oc=5"
    },
    "topic": "entertainment"
   },
   {
-   "answer": "CHINA",
-   "clue": "Music: New Dune film to be released",
-   "col": 1,
-   "direction": "across",
-   "id": "3A",
-   "row": 2,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "New Dune film to be released in China despite cancellation of premiere",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRUFlSVZ5em5OdV93TU5pSkpKNmx0M2hZOHNpQzJFOFd5bzVIUGxrUlg5TzJfc004VFR0RkhDdGpDYTlEOVNCS1RXejlxZzhzZmpUczlncXlZdDg?oc=5"
-   },
-   "topic": "entertainment"
-  },
-  {
-   "answer": "EUROPE",
-   "clue": "Tennis: seeks to turn its waste into resources the circular economy as an industrial opportunity",
-   "col": 5,
-   "direction": "down",
-   "id": "4D",
-   "row": 4,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "Photo gallery: Life in Europe for UND hockey players",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJ3enJQa3djVGNPOFZNRHZCcW9QTnFYblY5eEV3NEVIX1h5bGs2d0RycGtWV2d4b25FWlVHSXNIYlllUkVMVzdRZlZtMTFjc1pzVlZfVFd1cXRSeS1JX1N6VkdnRmxqTkhDcWk1NWZwSGpaXy1UeUw0aUU2TGdHanJRWUIxb3hjT29jd2xwbTUzcXIybVRRSl9MVlFua2xSM3FNUQ?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "ANDRE",
-   "clue": "Tennis: ___ Agassi and Steffi Graf business ventures How",
-   "col": 7,
-   "direction": "down",
-   "id": "5D",
-   "row": 4,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "Andre Agassi and Steffi Graf business ventures: How tennis legends built their wealth through investments",
-    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOb2RFbVRFN2tTOUxFbk9wQ2RKTnhPdzZnRFV0NDFmVEZ2LTl4R3FTbGk1bmZiSWpuT1dmcGMySzZUUV8tSUFhV19aUEFrRktWanV3VGFMXzJKc0s3TDgtVVJvV1RyRGpHRF81N2lTcFduRXVIeWVRTE9ybk9KRm5GUWltZGxXQ1JCUkZPOFZTcDVoMm8tc0lWcFNiTDlLTzJqTk9uN2dRTnhTejVnY1lNdGR5a0ZUbERkRXcwNjgtWGNZWVZsdmw1ZmVJSHlFX3RlVTZLODJBeVlpa1pxN0JZZE1aRUNUb1ppTlUtYTU3MEtZYk4xX2lyb2txa3VKZUNZbXdFNXlvbHNEcTh1Ums2RmNjbi1iSmlmbUNCZmZicWhKZy1xOU9BbURjM00wM2JvcTg2aTRtcE91bU01enhrcmgxa3Zad9IBywJBVV95cUxOU1VZclBfbWZHU3I2dDJFN3dwcXQybS1NZjZBdGYwTE5USHJicHUyR0RQbEg2MFY5bGpLaGcyVlQ3TEN6ZlVtaERacDh2RjFxRFhKMXprOEt0OVhjWi1YQk1LaXBIRi1XdXNpbHhFbU52YXNfR29ybTZCbDNYUkxBM2toa1llWE9kVlBjNl9wSm5OQ3Jjd3dwSzhqQkpPZGt3UVl6Q2NBM2hMQ1hNUy1GYjIzcDZCRHh6dEw1MXBSdFdkOWtyY0pvX2FGM2w0YkFzOHVHbU5YTEMwUjA4R0tzX2NZUS1EN1hCZTVVcGg3TFdOUk1wd0c0V0FWN0tNcVdDTVVxZ0NackcwdThSQWNJZzRUendsamVYQ2RSbHc0cHpPVjdOckNZbW4wYjFncXNJN0xKem5zNDNKWDNEOVVMaTF0bmxKZ0t0MEo4?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "JOURNAL",
-   "clue": "Cricket: Tennis ___ December and January",
+   "answer": "TAUPIN",
+   "clue": "Celebrity: How to Watch CNN Films\u2019 BERNIE ___ LIFE MUSIC",
    "col": 3,
    "direction": "across",
-   "id": "6A",
-   "row": 5,
+   "id": "2A",
+   "row": 2,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "\ud83c\udfbe Tennis Journal: December and January",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oUzAtczFnT1lTQ2xJS3NWbWFPYTFrM0VoTTM4bXFUeEF3MWpsSU9uVnJEMFhRTWJTZDAtWFpIUkt3TmlUWVMzUkllLXliRGk1N2N6XzhPT2tiMERDb3doQkFtXzJmMmNqRWNN?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "HORROR",
-   "clue": "Celebrity: Entertainment in ___ hits Hollywood flops",
-   "col": 4,
-   "direction": "across",
-   "id": "7A",
-   "row": 7,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "Entertainment in 2026: Horror hits, Hollywood flops and Britain\u2019s rising music stars",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVU56UTVvZjFvV0dibkp2VGVMLXBlcC01WHFvVVNJX25aQ1pDQUd1X2xuSWF6SDNKYlVla3dscmRHMDZ1ZWhVcGtERDZ5bk0zM3Jma0ZZNWdZOHZ0U2FaeENLWTZFcjV2WjBzTXBydXZuUVV5MzVRaF9Wc1hYVFdlbHc1T0k1U2ZwRDVOamZ6b0JfZkNkT2c2QVFEcldXQ3NMWm1GeW05MlU1OENiUk1oQmZQZXNVeGJYUnpyUGVjYkZWb3owQmJJSHE3NA?oc=5"
+    "published_date": "2026-12-31",
+    "title": "How to Watch CNN Films\u2019 BERNIE TAUPIN: LIFE, MUSIC, ELTON &amp; ME on New Year\u2019s Day",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWnlvbjcza1dKMko0Um1oNy1iM0t5bTQ0bFB1Z3VtU19uS2tNUnRSelVnaFo4ZUlLLXc4MF80Wng4OUNaUFQ2azZENm41Q056ZUdyQnFlNi1iVW9kQ01sR0hheUtuYmJmbVZITnRubTB4dkphUFlLUEUxdnRia2I4cl9pREVnbVcwaldwTDJ2X0VXVlVuTldLOEY5cEU3bTQ0YnZsY09YcGN3LVN1dktmejFmMjhFS0JCWEZFQnh5c3RyUGZHS3p3OUxJWng?oc=5"
    },
    "topic": "entertainment"
   },
   {
-   "answer": "VIDEO",
-   "clue": "Tennis: India entering a new era of identity Politics",
-   "col": 2,
-   "direction": "across",
-   "id": "8A",
-   "row": 9,
+   "answer": "PREMIER",
+   "clue": "Hockey: Sky Sports football Christmas quiz Test your knowledge",
+   "col": 6,
+   "direction": "down",
+   "id": "3D",
+   "row": 2,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "Rappler. . Alex Eala: The tennis star serving history for Philippine sports 2026 has been nothing short of a momentous year for Alex Eala. This year alone, the world No. 15 achieved a series of historic milestones that put Philippine tennis on the map even further. In this year-end video recap, Rappler looks back on the moments that shaped her best season yet and previews what\u2019s in store for the 21-year-old Filipina tennis sensation.",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWi1udElDVHVjMVVRVGRPUWtxRFNHb3NraUZpMWx4a0x1LXE0YzFWRUhBTVpBdXNyZDNvaktQajVVMEdWX1F6UkJXQ3FoTGdKemZSM3JtSDNhUGtBNjh5bGgtQWtnclFDWW1uODFHWm9paXhlOGZhMFA2QS1wNEE3Z0ZTS1duMHBJVldCcnZ0MTdhSTZLWTB6VTJZYV84MXlJVFNNa2pkZ0ZUQ3FDV2FTZUtuay02cmp5aFMyVXp2LTc5RTJLSmw1UTZrTjRwaTVWb1N4OXlhTnNKTldM?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Sky Sports football Christmas quiz: Test your knowledge on Premier League, transfers, World Cup and more from 2026",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbElpcDFLQ3BtSDZyeHFsTnFqZXNtbWo0ZGM5WExldUdVelkzOXVaUUlfYVNNU0hMNU9NUXliWkhOU01IMG5BMVBaU1ZHSXl4STh1QWFEdUIxeFAweGlDWHZTU0w2MzFYbDFxUGFUYldmVXk0THh1ZTlkSExwZmNUWS1CTHdTbWpVWnhrRlNFUEtwOG11X1pBRkkzdzhwUDNNTkpmSkpzclFaSG82T0ZkMFVkVnpwcW5OVzg0WmFrZUFFY1ZXT2xwbUVJYWtnenpEWkQyNVRCeUgwdmdEWmFSQ3g0LWF6M2FSLWo2QUdncUhrQQ?oc=5"
    },
    "topic": "sports"
+  },
+  {
+   "answer": "UNION",
+   "clue": "Economy: Our nation has set new benchmarks for progress ___ Minister Shivraj",
+   "col": 1,
+   "direction": "down",
+   "id": "4D",
+   "row": 3,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "\u201cOur nation has set new benchmarks for progress\u201d: Union Minister Shivraj Chouhan hails PM Modi's leadership as 2026 draws to a close",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUjFkbUIzQjV1VjJqdUJlOXcyRjBOMU13MnJtbUd1WWNpdHBjYW13M2h6dkNVZTlCbWFYN180aG5WTGVsQVFvUFdzVmZxWHFpNXQxa1FNMHNSTDVJT3FZR0lPWjdZb1pLNUNUNFl1ZE5vbGxGY1ptM0JjSFJUeWMtOXZHNko4LVFFcUEwaE1YUGNVNkc2RE1qUG5ocndTQmE5d05iX3hsR1IyQ3VHaDJPMGNIaW1oTTZkMW5QQXQ4WUFnVGxaXzBLQTdIdmhSOHlDdDJmOGVoN0pWeHI3clRDeUNlSS1Jc09JZVRPUGl2T1VRS3g3dFFWZ3czU243SGIzMWo5TXlfbW9heGxZN1V4ZVA2VzBHT2N5TlhtZzBLN044dVE?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "ARIEF",
+   "clue": "Politics: The protest came days after Bangladesh Bank BB spokesperson ___ Hossain Khan",
+   "col": 3,
+   "direction": "across",
+   "id": "5A",
+   "row": 4,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first cl",
+    "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "NIPPA",
+   "clue": "Tennis: Premier League predictions Chris Sutton v",
+   "col": 9,
+   "direction": "down",
+   "id": "6D",
+   "row": 5,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Premier League predictions: Chris Sutton v singer-songwriter &amp; Spurs fan Nippa - &amp; AI",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uaWpSbW8xZDNGTFVsR3BySTloRVY3MGc4YjVXaXFXNEdIQUJVUEtmMmlZMzk2V2JtaU00M1pzX1FwOEx2WWFtTHdJSm5SYzJGT3R3RDVsaGYtbnJjUlJrczFidERHTmlY?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "OLYMPIC",
+   "clue": "Hockey: ___ Games USA among five teams confirmed",
+   "col": 1,
+   "direction": "across",
+   "id": "7A",
+   "row": 6,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Olympic Games: USA among five teams confirmed for LA28 men\u2019s cricket event",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmFZMy1VLUNjbzdnVWo5RWRERndEVzJEZTNhaUc2cXJEWmNqUDIwZVhweDQ2NFQ1ZWNMNVZEOGRmY25OTHg5SkhlZktvYkpuNk04NFFkbmlSZ1V6MG1DcXJfZFhYQnpubXNlcTZhc2VaVWd0NkxxZWh2MVJLYWtMTjVFWDEwOVNxeU9DOVhMNHpoZ3pvMUxNWVE4cEFKNmxpVnVpN1p5SHZwYlBIM2NncllGN1Z2aWh6Mll6WUplZEZVVWpm?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "TRUMP",
+   "clue": "Economy: How much worse can it get",
+   "col": 5,
+   "direction": "across",
+   "id": "8A",
+   "row": 8,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxHOWZsQWl0S3J1SzVjck84SWd2QUdWRGVBb0tTdlhPa1FwX3ZweWZBLXYySWdxSjFjWW5YSU1LeGhfemE1dHc3T3llYml3N25OTUU2V0RueGVDdHNqTW9yWHgtMlp5b2QtMnZYaXNCNmlCcWVWOUs1d2JaT28yWFFhZHhWV3dVaGV5Rkt3akZpeGUzbVZTUldQNDJ6ZFVfS1ZvcVFIWQ?oc=5"
+   },
+   "topic": "current_affairs"
   }
  ]
 }
