@@ -5,54 +5,54 @@
   "repeat_threshold": 2.0
  },
  "expected": {
-  "current_affairs": 6.0,
-  "entertainment": 6.0,
-  "sports": 4.0
+  "current_affairs": 5.0,
+  "entertainment": 4.0,
+  "sports": 5.0
  },
  "generated_by": "tools/make_levels.py --day",
  "grid": [
-  "##S######",
-  "##TRACKS#",
-  "E#O##R###",
-  "G#COVID##",
-  "Y#K##T##S",
-  "POSTEID#W",
-  "T####C##I",
-  "####ASICS",
-  "########S"
+  "#########",
+  "U########",
+  "STOP#####",
+  "A#C###L##",
+  "#STURGES#",
+  "##O#O#A##",
+  "##B#OPPN#",
+  "#TEST####",
+  "##R######"
  ],
  "level": "beginner",
- "news_date": "2026-12-30",
+ "news_date": "2026-12-31",
  "plays": [
   {
    "attempts": [
     {
-     "guess": "ASICS",
+     "guess": "TEST",
      "word": "8A"
     },
     {
-     "guess": "STOCKS",
+     "guess": "USA",
      "word": "1D"
     },
     {
-     "guess": "TRACKS",
+     "guess": "STOP",
      "word": "2A"
     },
     {
-     "guess": "SWISS",
-     "word": "6D"
-    },
-    {
-     "guess": "",
-     "word": "4D"
-    },
-    {
-     "guess": "",
+     "guess": "OCTOBER",
      "word": "3D"
+    },
+    {
+     "guess": "NARI",
+     "word": "7A"
     },
     {
      "guess": "",
      "word": "5A"
+    },
+    {
+     "guess": "",
+     "word": "6D"
     }
    ],
    "gave_up": true,
@@ -62,28 +62,28 @@
   {
    "attempts": [
     {
-     "guess": "POSTEID",
-     "word": "7A"
-    },
-    {
-     "guess": "ASICS",
+     "guess": "TEST",
      "word": "8A"
     },
     {
-     "guess": "STOCKS",
+     "guess": "USA",
      "word": "1D"
     },
     {
-     "guess": "TRACKS",
+     "guess": "STOP",
      "word": "2A"
     },
     {
-     "guess": "CRITICS",
-     "word": "3D"
+     "guess": "STURGES",
+     "word": "5A"
     },
     {
-     "guess": "SWISS",
-     "word": "6D"
+     "guess": "NARI",
+     "word": "7A"
+    },
+    {
+     "guess": "",
+     "word": "3D"
     },
     {
      "guess": "",
@@ -91,38 +91,38 @@
     },
     {
      "guess": "",
-     "word": "5A"
+     "word": "6D"
     }
    ],
-   "gave_up": false,
+   "gave_up": true,
    "persona": "entertainment_fan",
-   "words_solved": 6
+   "words_solved": 4
   },
   {
    "attempts": [
     {
-     "guess": "COVID",
-     "word": "5A"
-    },
-    {
-     "guess": "ASICS",
-     "word": "8A"
-    },
-    {
-     "guess": "STOCKS",
-     "word": "1D"
-    },
-    {
-     "guess": "TRACKS",
-     "word": "2A"
-    },
-    {
-     "guess": "EGYPT",
+     "guess": "LEAP",
      "word": "4D"
     },
     {
-     "guess": "SWISS",
-     "word": "6D"
+     "guess": "TEST",
+     "word": "8A"
+    },
+    {
+     "guess": "USA",
+     "word": "1D"
+    },
+    {
+     "guess": "STOP",
+     "word": "2A"
+    },
+    {
+     "guess": "OPPN",
+     "word": "7A"
+    },
+    {
+     "guess": "",
+     "word": "5A"
     },
     {
      "guess": "",
@@ -130,125 +130,125 @@
     },
     {
      "guess": "",
-     "word": "7A"
+     "word": "6D"
     }
    ],
    "gave_up": false,
    "persona": "current_affairs_fan",
-   "words_solved": 6
+   "words_solved": 5
   }
  ],
  "puzzle_id": "level-beginner",
  "words": [
   {
-   "answer": "STOCKS",
-   "clue": "World: These technology ___ are trading in overbought territory at year-end",
-   "col": 3,
-   "direction": "down",
-   "id": "1D",
-   "row": 1,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "Europe\u2019s Political Outlook Is Troubling. Stocks Will Fare Better.",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXp6dk1Idy0xUFJoUV9ZY0RxSG90NFVrMVhfcmFPT21qT0ZRMjh6U3pWMVEtMXpFR09NQ0pJYUNaYnJqRmo5Ykt6akI1bl8zZG9xdmlWN3ZIcWYyYmdvWWZxYnRBa3ZVRkp1aTNRT25DU3g5RnNiUmROV0VYR3FPQg?oc=5"
-   },
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "TRACKS",
-   "clue": "Celebrity: Bollywood ___ that ruled our playlist",
-   "col": 3,
-   "direction": "across",
-   "id": "2A",
-   "row": 2,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "7 Bollywood Tracks That Ruled Our Playlist In 2026",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXdVNFRQblp0Xy1zTFJWQm1mWXM3N2YtbEc1TU5hOWZzRkE0N2VURDNDY29YZUJUeVdyVlAxOW1rbDZHMXo1SmNxZWRZbklidDZVdzRPNlRXUFB4REpYR1l4eXcyTW12Y1RCRHpZTFBoeDB5aHROaVpuSXJkMkFVS1NTUWxjdDlMbndOTHVSbUppNWpWVUp2OEVRckwzbmZXaFlobmRlOXZxVy1ZRVBnNWo0RFZTcXVqak4xRWxkVdIBxAFBVV95cUxNbmFHeF8xdlhlU01veHE1S19KUkhHeGFUY0JXQ2RtUERZZDRCLUFQSkU2UEpmQXY3bTd1RGJZZHJDSlNzcF9JT194a0NrTmhDd2x4anhOeW1Wd0pqcF9QTVVpcDhxNjg3TDU0RnV5WjJzNVJ4VXhTQU4yOVlPeW1kQkRfbTYzaWlDbTY2amJYZjBEQ0k4c2FUMFp5N2luY0s5U3N6NUhucjZERF8ycEdIWXg3OHNfOG1GU0tZTTFQcE1qZ1U5?oc=5"
-   },
-   "topic": "entertainment"
-  },
-  {
-   "answer": "CRITICS",
-   "clue": "Music: The UK film ___ association UKFCA winners",
-   "col": 6,
-   "direction": "down",
-   "id": "3D",
-   "row": 2,
-   "source": {
-    "published_date": "2026-12-30",
-    "title": "The 2026 UK Film Critics Association (UKFCA) Winners",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkdyMWlBSmJTeHRCRVczY043Si13SFZ3TmxPbzIxZGJaNXdJeXZjejRsRXhCUDg4V1lyYXZiOC1mUDFlMFAtQS1MYkRiSDljYmd3d3ltVVVMS2xITE05NnNNUE5PQllyX0JUT3VLMVVCRzREVVFPT0wwLTRBSzRhdHU5akpJUQ?oc=5"
-   },
-   "topic": "entertainment"
-  },
-  {
-   "answer": "EGYPT",
-   "clue": "Politics: India ___ sign MoU on judicial cooperation focus on technology",
+   "answer": "USA",
+   "clue": "Cricket: women's team set to miss home Olympics as cricket returns to Games after years",
    "col": 1,
    "direction": "down",
-   "id": "4D",
+   "id": "1D",
+   "row": 2,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "USA join India and rest in LA 2028 cricket qualification",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYTN6SldtejVBb0pQNnlWWEFnYXA0aWdDc014SFFkc0dEZjAxdmk3R21ZNVdpQjBRNUxTTnlUYVRfaU5aNmtEU1NhNFZOR0ZPWDMzVDB6NHdiZWs4VDJsaHh0SVQxRkZpUmVSRzdLYkx3d0oweVZiSnhxSEV1Z3Jna0I4WS1PckZnN1g0MmlELXlicHR4aUhKM1ZKWUxTcDFEeWJTUjRfZFBhUTBmMWfSAbsBQVVfeXFMTjA3NVRYRDFoMm9NcU5INE8xNmE1V3pWWGcwbmlrbVRIcXB1U1ViYXdmVWR4TFJCekVJZ2w5eVkxeUwwdGRLRy1fVTNPTjBPWlEwMHBUS04xWUt5WDA1NTh1MG9wWFo4V1lodTFaajN3VnVENy1SZEZfSkpmQkRrczFMRlp2amM2RHFIZWlkSVNZRjltNmJGRmdLbkNmQTJWeGF0MkZNZlBhWlRyMGN5RVVKV0FlY1JJQlc4UQ?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "STOP",
+   "clue": "Politics: If anyone can ___ BJP it is Samajik Parivartan Morcha AIMIM chief Owaisi ahead of UP",
+   "col": 1,
+   "direction": "across",
+   "id": "2A",
    "row": 3,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "India, Egypt sign MoU on judicial cooperation, focus on technology and faster case disposal",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOS1rUXpfSkx3MkxSV0QzMUhVSlBJN3hBdTdtRHBrN3B6eXQ3eXVVNUExb2ZrSS1HMG5ORV9Makc0Rl9KM3lJZWxmOTByVmhxX2R0dS1USWlwQ1lPaHNWYVJtcGw4QXJQX3JFMkdlaU5vOURVVl9JSUp2aS1FWHM3UjZVX3lhNFNrbjJyWWthOExiTl9Zc2dyZmtzRUU2clpZc3k2RE1Xb2Q0YlE3OWw5UjRjWFllZE0xdXozSnBTVE9BNjZWUGMtSUxVNmtxMk1V0gHWAUFVX3lxTE9uUnlaYUo1bTgzZ1FBbmhBRkkxeWRKa011NEw2Nmo3d09sYjRLQ3dBOE1NRXAyd2RCY3kwOWI0RnUwaTZBeVdRZXZuMHZ6NlRabV9PbkZFWmFRdkJBd0NFS0xFZVlyVmszMlA1QUxLWDJTZUE4QUZwM1RGLU1mSFFTZ2FWSDNlTnJaWHZLbFM1UGJsckRsaGRUY3pYaWFrVml0MWtQd0s3bWZkcEVpbFQyS3VXelpqeDV0VDdFTGJfTDhOTkxGWTVFeUpsU0V5Ri1KRUkzVkE?oc=5"
+    "published_date": "2026-12-31",
+    "title": "\"If anyone can stop BJP, it is Samajik Parivartan Morcha\": AIMIM chief Owaisi ahead of UP polls",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZkcwbzZxQldhUTJHYWlveC1yakpMSjI5SHZ3M1ozRWhOcFpvb0JVRXRaN1pvbUdsbE9zVlFSLWI4SDVrcm5yZVhQUWZfTDhhek5sc3BJa056c0tUZkJFazRpMFV1TmVyNEpmUENxNGlkNHZzX19IOTMycG5CZXpxS3pEXzJaNkFpbnQ4UUM4SWJab1RUTkh2MEZZVXd1VTZ4SklkNlJ5OF9OVmNWMS0td3lCRHJzbWR3N2NlNGt1RDV1cEc2MkgxemRaWHRkVEFYeXdkWm05cERmdl9MR3h4ZTk3SUVTaUU?oc=5"
    },
    "topic": "current_affairs"
   },
   {
-   "answer": "COVID",
-   "clue": "Law: Moderna secures bn reprieve in ___ vaccine patent dispute",
+   "answer": "OCTOBER",
+   "clue": "Tennis: Which big cricket events will India have their eyes on in India vs Pakistan at the World Cup",
    "col": 3,
-   "direction": "across",
-   "id": "5A",
+   "direction": "down",
+   "id": "3D",
+   "row": 3,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Which 6 big cricket events will India have their eyes on in 2027? | India vs Pakistan at the World Cup on October 10 | Inshorts",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWZJaG5abG5DeDZXTHdTNUR6LTBLVm1DUEZ2MGR3RUpFbTVNQkMxbmNvd2pGZkNLVjU4anktd1ZUMVBOWk5od1VCQlBLd192Yl9ONTc5ZE9Ld243bDJHdi1majhQbE1MUE1GVzNnQndUNDVJdGp1UXZhd0taYXV2cUY5N3ZpYnY4OHlfUzc2RmkyQ1ZFVWthM2RlZ1YtWktQNmtCZjdoY0VQV2FI0gGyAUFVX3lxTE9mdGthbmU0TXdEanFsbzdmb0VYeWJyY204NFdIemVPRzJuLW51RGVkUFVrT3RmbmppM3FUYUZiQ2FOdDJFMzNIMXRzSjdTNEY3eXhtLTRrR3g4MmthVmE4T3JKblYwM1RSMHJRcVdaZjdKd0ZqTlIxdUdleDdMdFh3LWkzN2VmRUlPQmd1UHo2X0hJdzFmY1JGb2RxM3o2c1RUc3pMQXZqZy02RmpsX1FNa0E?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "LEAP",
+   "clue": "Law: A Few Box-Office Hits Many Flops Artists Make a ___ into",
+   "col": 7,
+   "direction": "down",
+   "id": "4D",
    "row": 4,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjUwSG5sTzlGWm9kVDVrb3VRZEEzVGlVYUJzbjYzVW9RM0RQUE1NalRSREtHU1hPOUYyM2F0UFhjZjZnMVJnSHRMYmtPdDF1TzdoaExLYnRLYlY3QTE1eThhSDJmR0pKU1RGMjkwYkVkMXRHSFBvb21CaF9YOVZxSVd6Z19tcGlab1JUbnlMemw0eEJ6YzNoeXlZYTJmUmdLclozQmIxa05BeVNBOUhN?oc=5"
+    "published_date": "2026-12-31",
+    "title": "2026: A Few Box-Office Hits, Many Flops; Artists Make a Leap into Politics",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZWp4QmZCWGVGVmJVYlQtZzJjYUpuYTFkTFRJOXhxUGRud3dObmk3WGJDelVXYjl0RVhETlJxeFg5WDBuVzhvSWxnRkNRbWVJaVR4R3ZKV3ppTG9kM0h2Y0dvMHFkT2swRFpGck1lU2xueURZT1pXQ0d3Q3NPYlFsbkJtQ2NlZUtRZFAyR1ozaTI5bGxnOUt4VWs1al8tVUZ4R0tReTFOS0dHd3ZOaXNCSVNJWHRXRDdVNC0wZUV4dmYtYWFGU2VmeHBhVjk?oc=5"
    },
    "topic": "current_affairs"
   },
   {
-   "answer": "SWISS",
-   "clue": "Film: Ductape faded flowers digital CD vinyl album ___ dark nights",
-   "col": 9,
+   "answer": "STURGES",
+   "clue": "Celebrity: Overhated amp Underrated A Secret Western Gem is John ___ Most Underrated",
+   "col": 2,
+   "direction": "across",
+   "id": "5A",
+   "row": 5,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Overhated &amp; Underrated: A Secret Western Gem is John Sturges Most Underrated Film",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zZkFtTUh0b3RHRXVjSDFiVmlWVkdhN0VJOG1mWW1HNmFsQ1dwcmo4dVZZRHZXMVc3bWlRRWpGQnczUXlfZVo0c2lhbmJhaXcwM25jYnhRRVQxZ2ZTQzR1U3Myd0YxNzhZWmR3VkxOSFM?oc=5"
+   },
+   "topic": "entertainment"
+  },
+  {
+   "answer": "ROOT",
+   "clue": "Sport: No Indians included as Cricket Australia picks best Test XI of ft joe ___ Temba",
+   "col": 5,
    "direction": "down",
    "id": "6D",
    "row": 5,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "Ductape \u2013 Faded Flowers (Digital/CD/Vinyl Album \u2013 Swiss Dark Nights)",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwUjBIMjZqOUxfajhTQmRCMkFBdW4zeG9oSEt4d3BHS25KYV81NVJ5M3A5WEptRm9iMGZTeDdFUklubVB6OXlHV2VzYk54LUQtV0RoN1FjUEZSZkMyeHVMUkRwVmlkQQ?oc=5"
+    "published_date": "2026-12-31",
+    "title": "No Indians included as Cricket Australia picks best Test XI of 2026 ft. Joe Root, Temba Bavuma",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zYjNEZU5sV3BKMWNmSmMwY01XQi1JamVDSE91TmltMHpfa1hCeUw5MHVqbDdqc2I0N1RFQXZpakw1bUpBcWhrcHVqZjcyTjlnTEZWbXE5NWk5bE40aXJvUU9OSlNtdFlhZ3hYREZ0Wkh0b2NySk52dHp4X2o?oc=5"
    },
-   "topic": "entertainment"
+   "topic": "sports"
   },
   {
-   "answer": "POSTEID",
-   "clue": "Music: Sherine Working on New Album Set for ___ al-Fitr Release",
-   "col": 1,
+   "answer": "OPPN",
+   "clue": "Law: Delimitation panel sparks political storm ___ cries foul over BJP govt\u2019s picks questions",
+   "col": 5,
    "direction": "across",
    "id": "7A",
-   "row": 6,
+   "row": 7,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "Sherine Working on New Album, Set for Post-Eid al-Fitr Release",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXF5NmpuX3NxOEtWUVBlRnhHNFg0bTBzQW5vdEVzNl9Ra29PQzNhNWNUQzhhbW9hT1JZUzI3SmhDd1pld1B0Z0pmRnFnTElvcS0yc3o4Yklaa0RIQ0NPSEVuWDQteFVWQVdOYXgwLTQyaG0xczlURG15cG5uSGpxWHJ4ZVY?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Delimitation panel sparks political storm. Oppn cries foul over BJP govt\u2019s picks, questions credibility",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlhsTUk5X0hobEwzT2tyQ242bVBQZnBzM3hlTG95N052TE5MTFI1RVJKS2VqY2FqenVaMTlRVVNFTndpTm5Jc1FHLVhybEgxZ0p2UmhWTXp1YU9RcGJlRjM4QTRGSlgxWHpkRHk1MjNiWmZMR20zS1lCTVRUbEVLUU5XV3htdUY1bFBzbGk0MGNFZ3BMVEZLSDdXdDRUVFBlRUhGNUZZd1NOWVBDdHBsX0RtMFBBNDcyRXc1ZjNEbG9Tb3FZRVozVVRRYjJaekRZWUVrMdIB2gFBVV95cUxQdjhIODBLOVdXR21MRlFicnFiSU96YVBacmdNSXRjcU1raEIwX2NlWkVHNVpOcDFBWFhhQWFYRDFBYmFXNFE4TUtEY3g3eHlINHRiZW9DVXdMYU9QMVVsTGRERy1hNXNDZ2taZVhBZlozclN5OS1qbjFPUWI5alZjUTJ0eHdfbnF2UWFXU3lWbklUX0JHMXViTHhrMXpmOFFmWDVFY2JyZ2NPbTZ3b3F0TjVDaktzRmhNUlRUYkZrclBmVVlZR1JBQVlwdk1WTmppcWs0U2d5OTUwUQ?oc=5"
    },
-   "topic": "entertainment"
+   "topic": "current_affairs"
   },
   {
-   "answer": "ASICS",
-   "clue": "Cricket: Jakub Men k joins Jessica Pegula in swapping Adidas for ___ on the tennis",
-   "col": 5,
+   "answer": "TEST",
+   "clue": "Olympics: The Bumrah questions staring at India before every ___ series Cricket",
+   "col": 2,
    "direction": "across",
    "id": "8A",
    "row": 8,
    "source": {
-    "published_date": "2026-12-30",
-    "title": "Jakub Men\u0161\u00edk joins Jessica Pegula in swapping Adidas for Asics on the tennis court",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVFCMUhSbl9jSUpIVHBHRWtFdV9tXzNCUG1JV1BHQXdPeHVZLXBmNXlVajF2S3hQUWFPOWtTSHB1VF9QbTBJUF82TXlCQ044a2xTUGJvTjFVS0VUZGlBd2tSWDdacHJkLXRuX0Z6Zmg1Z3p4TVlaMDZZMEVxV1ZfYzBSb2I0WTFTcnAxa011ZDA4TENmSjJVdjROMVZlMW8?oc=5"
+    "published_date": "2026-12-31",
+    "title": "The Bumrah questions staring at India before every Test series | Cricket",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHE2dklQemM4SlNMUjlHX0twQ1JBVzNQR3NCU0k4NG81ZGNmZEZMU2RNS2gwX3J0ckxOclFmbEE5blFQV0xWSUdlRFZFT21McXdQU1lrNHpfR1BCbGthdTN3NXBrSi04YThpM3FzdDVyZjFaYW9GNDhSVUVwTVhyMTIzekR2RW5oMWZvRFB2THdWVU9BMXp2dVhaQ0lNbWlDblB0NGJzek1tWHFYV1NLSHV0T2tVR0ROVE5pclhCMNIBxAFBVV95cUxPaUREMmlnbHlndnVRMDJ5OE5oZTR1cHZQODAtUFpmSmJINE5pNkpPbmlmZEQ4U0JxV2hRZWMtelNyZ2tiLVdaYnpWc0xhdTZIYldmLTNfUm1aOXdDNjlpLWVwcmlDN3QzS0JPZ05MbGUxaWJMd19pclNuUkZpRmwwMnNNMHdIYWxlUlRoTm1FckVZVlY1MUhQTHVYU3hWcUNEM00waFdBV2JTWTYzYjlZODhsZTdOdHNWd2NscG5xN1lYdlZ3?oc=5"
    },
    "topic": "sports"
   }
