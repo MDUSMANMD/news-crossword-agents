@@ -1,0 +1,253 @@
+{
+ "puzzle_id": "round-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "#########",
+  "M#######C",
+  "SINGH###O",
+  "M##O##J#L",
+  "E##SEXUAL",
+  "S##A##N#E",
+  "##PUTTING",
+  "######O#E",
+  "##ACTOR##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "MSMES",
+   "clue": "Business: ___ lifeline of Indian economy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MSMEs lifeline of Indian economy: Karnataka Governor",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaXU1WXdPVUxDQVBkNm9FTHBUcGFsYlpIQnVvMng2UG1CSG56bndES0ZybUVRcDFkNDB4QTRhWTJQRDFmdVJxUGtlQThDeEUwbzRBbjlkM0M2RmtFTFY0Q2kxcVFxbzdjVnY4VVpiamk0dmJ6UzhRdTE5ckI4b3VnZ3RhZTZiT19TVmJROXk0Q3hmVXgwdE5uWEN3Q2Z0d2hRaGxoRGh4MkN5c3RCdEtKT3FReTZDZGIwcG9FVk9tX0VEZzh6cVZfbHZTS3LSAdMBQVVfeXFMTXduUDZFcUFCcHJRRE8zWURMbkN2aDNjaHJ4dDN3WnA1X2s3bWRjWFFEWEZ6YVlxbkZ2Y3F4NWJDYXRhQmpBR3ZtX1VrcDRBengzMHZoYzlWV0U4cE01cEZDQkZnSU01MDhseXhGZkVsblNvMnJPcjBiVWIzLU8wUXo3MnU0ZlBScURqRHlkdGV4SVVwemxLRTl2cFZiSTNlTDRmS3RCaHBtVXVibnFuanU2Y25lWEpWZ0lDcnFQVmw4Y2VKRWk3ZU5Xc0RsTVZKUUNTUQ?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "COLLEGE",
+   "clue": "Tennis: football teams on a bye in expanded CFP are",
+   "topic": "sports",
+   "source": {
+    "title": "The College Football Playoff Team Backed by Private Equity",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTHBLYlJHdlphMG1uTlBId1F0MzNtUndud0x0ZXdvZE5CX3BxX2Q5eXc1V0pXZGZMa3o3WnRUbnh5eTg5YlRSQW1qN2hmN1RGNkhiLTdHYTJlaGJVZmNQZ1dacUctRkpEdkJLTFAzaWRieFZPbjJfVnFXY3NrZHc5ZHR0UQ?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "SINGH",
+   "clue": "Tennis: They had dreams to pursue' Yuvraj ___ mourns six young",
+   "topic": "sports",
+   "source": {
+    "title": "'They had dreams to pursue': Yuvraj Singh mourns six young cricketers killed in Andhra road accident",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYTRLbHk4WUh6NzlPSnJ1cDRnY0s2OEpKaGZWOGprN0stWFUtR1d4VEt6d3FqcWd6TXU3SmZJemt2S1dKcDc3ejNhSmRYcG1VbDhrcGYtclU4MEo3cGJUcGdIYkJCMVJ6akQ4ZUFBV2c3NG1kSl96SVVQTHlDMlZZelppMUpNZVJHMl9OMkg1RmdIeC1UaHpZSlR6WGkzbGZLRDZqa1g1cXRwQkpZY3BRUFJ3X2Y0b05CWEk4OEt5YnA0c1haQktCTG5xWkdWcTh1cFd3YWg0OTBLSUZlcjBpTUNtZW9meWswYi12QVRSR0hsWTNVb0xZZk1wNmRENHM4YkNaSVhiSWljczg?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "GOSAU",
+   "clue": "Sport: Mikaela Shiffrin wins slalom in ___ for th World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Mikaela Shiffrin wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclIyTE11OE5GUFk2WUJFU1dsMC1uYVB5cHAtcWRkc1hGbGdBa0hlbnV3aEUta21JZjFSV3g5UHBHQWM5ek9HLUc5Nk1BMmhHX3ZYc2FkYnotY2k2ZGhMRUVFcUVtYnB1c0gtc2xJeEdzN2xPX1hxU21MV0Y5ZG9oTW5zV2ptR3lVMWtIaEhR?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "JUNIOR",
+   "clue": "Football: LIVESTREAMs FREE Canada vs Norway U",
+   "topic": "sports",
+   "source": {
+    "title": "~![LIVESTREAMs]!FREE!] Canada vs Norway U20: World Junior Hockey Championship Coverage",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEVRc2hnTXZDOFpRTXI3V2hsQ05BUmxPdXZYVVRiakRNbW5BZENmWF9OQWlJSXNOUVFDVW9pRmRyMDJ1UlBWRno2aUNXbHJpczYtMUp3S2R0RmpsZ0Z2b0JIZkRQUkdOSHliM0xWRjJ1MlE5R1NzTGI2UUUwRTdYVWk3YkRCQU9WeE50SmpNYjI?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "answer": "SEXUAL",
+   "clue": "Football: Controversy Hits England Cricket Well-Known Figure Could Face",
+   "topic": "sports",
+   "source": {
+    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbmFSdm1JcUhQMXB3TTQyRFhqanNXUk90QnJGZnBYOERMcTh6UjJvYXdDZXlaaE9ZMFU5bW1vOVcxOU8zNWlQUnlnUUI5YTJmaHRhSmJPVkFKQ1VOeVFjZm9VamN3b2M?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "answer": "PUTTING",
+   "clue": "Film: I\u2019m so happy the harry potter show is ___ respect",
+   "topic": "entertainment",
+   "source": {
+    "title": "I\u2019m So Happy The Harry Potter Show Is Putting Respect On Two Underused Characters From The Movies",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNk05ODEyUlhOTnhTVG1MTlBOLURjZjJOVlFIMUt6ZFl1TEJESDFIN0k2ODVSMWlNUmozSEVoOUVwWkl6Y0cyZ3hHUzI0MnROSEtOeUhDYzFVdWxBYlhCbVI0dm5uTkdIX3ZEUXBUZ1hqLTBlWWFDa095X1o3NVpwekl6cVZORUIyNktLa2k0Z0tQLXFfR05aZTFkZEYxV1h0V01pMXpsd1kyUXhwby03SWphNV9ta2FKLTBQWU53QVVWUHlhVENZ?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "ACTOR",
+   "clue": "Film: Cannot disconnect myself from the film' king ___ amreen bhui",
+   "topic": "entertainment",
+   "source": {
+    "title": "'Cannot Disconnect Myself From The Film': King Actor Amreen Bhui Reacts To Burqa Scene Controversy",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE5XWGxTYlBLeF91OVBhazZfOERzMzA5T3lfS0pHRHFmWklzcFEyVDRGSXVkdEg1dkE2WGQzV2RDSHJpeDV6bUhScWNGQ25rMW55RExzUXNlTnQzc0RRdlhjUFJpUDNQR2hxMGE4ODNiXzhpM1ZVa29HdHd3MFdYb18xeGFTc2t2R2FzR1lkM21SN3pRbVNqR1dYNHRLRGI0eWV3YTgxNGlvUmstY1NOY1dhYjZXR2V2Q2o0LXBEeTdBcnF4N0NJVWdseEZlVnJxR0lkOGZ30gHeAUFVX3lxTFBIN3FpVlBhcHlCWjJOdklNM1llUmNRazVwTHNZU2RrcDhacWhmeDJ0ZVZGV3pWT1pBVFBoVkZuS1NVMlIydkc3MW50aUw3MHNRNHlvU0FEX3FJUWM3ZTVDdzJrbDlNNWtwbEFZY3ViSzd3MWdBMUNzUnR0anVuRFN3dC1DZzE3OUkyamRvUlFxMTd0N0luSnZieVJWMGQ4Yjk0d0pHamV2QkRtMEd2YXI0SlpDUnY3cmdOOVNjRUp2bGp5cVd2Mm5lenJNRGlLYzVjdVZablY1eVR3cFJzUQ?oc=5",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "GOSAU"
+    },
+    {
+     "word": "2D",
+     "guess": "COLLEGE"
+    },
+    {
+     "word": "3A",
+     "guess": "SINGH"
+    },
+    {
+     "word": "5D",
+     "guess": "JUNIOR"
+    },
+    {
+     "word": "6A",
+     "guess": "SEXUAL"
+    },
+    {
+     "word": "8A",
+     "guess": "ACTOR"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "COLLEGE"
+    },
+    {
+     "word": "3A",
+     "guess": "SINGH"
+    },
+    {
+     "word": "5D",
+     "guess": "HOCKEY"
+    },
+    {
+     "word": "6A",
+     "guess": "SEXUAL"
+    },
+    {
+     "word": "7A",
+     "guess": "PUTTING"
+    },
+    {
+     "word": "8A",
+     "guess": "ACTOR"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MSMES"
+    },
+    {
+     "word": "2D",
+     "guess": "COLLEGE"
+    },
+    {
+     "word": "3A",
+     "guess": "SINGH"
+    },
+    {
+     "word": "5D",
+     "guess": "HOCKEY"
+    },
+    {
+     "word": "6A",
+     "guess": "SEXUAL"
+    },
+    {
+     "word": "8A",
+     "guess": "ACTOR"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ],
+ "expected": {
+  "sports": 6.0,
+  "entertainment": 5.0,
+  "current_affairs": 5.0
+ }
+}
