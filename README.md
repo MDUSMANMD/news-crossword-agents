@@ -17,6 +17,7 @@ python run_loop.py                 # five rounds, each on a different day's news
 python run_final.py                # three puzzles on days the creator has not seen
 python check_puzzle.py puzzles/final-*.json
 python tools/make_levels.py        # rebuild the three puzzles the web page serves
+python tools/make_levels.py --day 2026-12-31   # all three levels from one day's news
 ```
 
 To reproduce the five rounds in this repo exactly, start from an empty state (the
@@ -61,6 +62,14 @@ Everything is cached under `data/news/<date>.json`, and the pulls for every day
 this repo has run are committed, so a clone repeats the runs offline, word for
 word, without touching the network. Every answer in a puzzle carries the headline and
 the URL it came from, and the page lists them under the grid.
+
+## Every day
+
+`.github/workflows/daily.yml` runs at 06:00 IST. It pulls the previous day's
+news from the papers' feeds, rebuilds the three level puzzles, checks every one
+with the assignment's own `check_puzzle.py`, and commits the news pull and the
+puzzles only if something changed. A day too thin to build three clean puzzles
+fails the job and changes nothing, so the page keeps the last good puzzle.
 
 ## How it works
 
