@@ -1,64 +1,64 @@
 {
  "questions": [
   {
-   "answer": "ADANI",
-   "clue": "World: Reliance vs Tata vs ___ Group How India's biggest business houses performed",
+   "answer": "USA",
+   "clue": "Cricket: women's team set to miss home Olympics as cricket returns to Games after years",
    "options": [
-    "MONEY",
-    "LEARN",
-    "SHARE",
-    "ADANI"
+    "USA",
+    "DUE",
+    "PDP",
+    "LAB"
    ],
-   "source": "Reliance vs Tata vs Adani Group: How India's biggest business houses performed in 2026",
+   "source": "USA join India and rest in LA 2028 cricket qualification",
+   "topic": "sports"
+  },
+  {
+   "answer": "STOP",
+   "clue": "Politics: If anyone can ___ BJP it is Samajik Parivartan Morcha AIMIM chief Owaisi ahead of UP",
+   "options": [
+    "LOSS",
+    "LEAD",
+    "STOP",
+    "IRGC"
+   ],
+   "source": "\"If anyone can stop BJP, it is Samajik Parivartan Morcha\": AIMIM chief Owaisi ahead of UP polls",
    "topic": "current_affairs"
   },
   {
-   "answer": "DRIVE",
-   "clue": "Tennis: Chicago Bears premiere U K inspired Episode of Football ___",
+   "answer": "OCTOBER",
+   "clue": "Tennis: Which big cricket events will India have their eyes on in India vs Pakistan at the World Cup",
    "options": [
-    "DOORS",
-    "LINES",
-    "DEATH",
-    "DRIVE"
+    "SONOTEK",
+    "THEATRE",
+    "PLAYERS",
+    "OCTOBER"
    ],
-   "source": "Chicago Bears premiere U.K.-inspired Episode of 1920 Football Drive",
+   "source": "Which 6 big cricket events will India have their eyes on in 2027? | India vs Pakistan at the World Cup on October 10 | Inshorts",
    "topic": "sports"
   },
   {
-   "answer": "GUJARAT",
-   "clue": "Screen: ___ opens doors for the film industry through new tourism policy",
+   "answer": "LEAP",
+   "clue": "Law: A Few Box-Office Hits Many Flops Artists Make a ___ into",
    "options": [
-    "CONVERT",
-    "GUJARAT",
-    "ITALIAN",
-    "WERWULF"
+    "GAZA",
+    "BASH",
+    "DUTY",
+    "LEAP"
    ],
-   "source": "Gujarat opens doors for the film industry through new tourism policy",
+   "source": "2026: A Few Box-Office Hits, Many Flops; Artists Make a Leap into Politics",
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "STURGES",
+   "clue": "Celebrity: Overhated amp Underrated A Secret Western Gem is John ___ Most Underrated",
+   "options": [
+    "ENGLAND",
+    "GEDAREF",
+    "STURGES",
+    "JUMANJI"
+   ],
+   "source": "Overhated &amp; Underrated: A Secret Western Gem is John Sturges Most Underrated Film",
    "topic": "entertainment"
-  },
-  {
-   "answer": "UNITED",
-   "clue": "Olympics: A point for Palace as Arsenal plod on Rashford\u2019s rocket lifts ___ Football Weekly",
-   "options": [
-    "BENGAL",
-    "GOLDEN",
-    "UNITED",
-    "BOMBAY"
-   ],
-   "source": "A point for Palace as Arsenal plod on, Rashford\u2019s rocket lifts United | Football Weekly \u2013 video",
-   "topic": "sports"
-  },
-  {
-   "answer": "ENTERS",
-   "clue": "Tennis: Vespa ___ women\u2019s cricket with Mumbai Indians partnership ahead of season",
-   "options": [
-    "ENTERS",
-    "SHARDA",
-    "SQUADS",
-    "POSTER"
-   ],
-   "source": "Vespa enters women\u2019s cricket with Mumbai Indians partnership ahead of 2027 season",
-   "topic": "sports"
   }
  ]
 }
