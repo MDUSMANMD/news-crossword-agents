@@ -48,8 +48,9 @@ plain HTTPS:
   story with the article it cites; the cited article is fetched for its text
   where the publisher allows it.
 
-Everything is cached under `data/news/<date>.json`, so a run repeats exactly
-without touching the network. Every answer in a puzzle carries the headline and
+Everything is cached under `data/news/<date>.json`, and the pulls for every day
+this repo has run are committed, so a clone repeats the runs offline, word for
+word, without touching the network. Every answer in a puzzle carries the headline and
 the URL it came from, and the page lists them under the grid.
 
 ## How it works
