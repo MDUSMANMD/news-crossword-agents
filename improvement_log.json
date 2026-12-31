@@ -5,62 +5,62 @@
   "puzzle_id": "round-1",
   "words": [
    {
-    "id": "1D",
-    "answer": "CLAUDE",
-    "topic": "current_affairs"
+    "id": "1A",
+    "answer": "JOHN",
+    "topic": "entertainment"
    },
    {
-    "id": "2A",
-    "answer": "LEAGUE",
+    "id": "2D",
+    "answer": "NARODA",
     "topic": "sports"
    },
    {
     "id": "3D",
-    "answer": "GERMANY",
-    "topic": "sports"
-   },
-   {
-    "id": "4D",
-    "answer": "APPLE",
+    "answer": "AAUNGA",
     "topic": "entertainment"
    },
    {
+    "id": "4D",
+    "answer": "NEHRU",
+    "topic": "current_affairs"
+   },
+   {
     "id": "5A",
-    "answer": "USERS",
+    "answer": "HAFTAR",
     "topic": "current_affairs"
    },
    {
     "id": "6D",
-    "answer": "DURGA",
-    "topic": "entertainment"
+    "answer": "TAMIL",
+    "topic": "sports"
    },
    {
     "id": "7A",
-    "answer": "LEERDAM",
+    "answer": "NAMED",
     "topic": "sports"
    },
    {
     "id": "8A",
-    "answer": "DYING",
-    "topic": "sports"
+    "answer": "DURGA",
+    "topic": "entertainment"
    }
   ],
   "plays": [
    {
     "persona": "sports_fan",
-    "words_solved": 2,
+    "words_solved": 1,
     "gave_up": true,
     "attempts": 5
    },
    {
     "persona": "entertainment_fan",
-    "words_solved": 2,
+    "words_solved": 3,
     "gave_up": true,
     "attempts": 7
    },
    {
     "persona": "current_affairs_fan",
-    "words_solved": 3,
+    "words_solved": 4,
     "gave_up": false,
     "attempts": 8
    }
@@ -71,18 +71,18 @@
    "current_affairs": 6.0
   },
   "what_changed": [
-   "sports_fan solved 2/8; eased its section (0 of 6 misses were body-only words, 3 were outside its topic)",
-   "entertainment_fan solved 2/8; eased its section (0 of 6 misses were body-only words, 5 were outside its topic)",
-   "current_affairs_fan solved 3/8; eased its section (0 of 5 misses were body-only words, 4 were outside its topic)",
-   "personas averaged 2.3; aiming the next puzzle +0.5 words higher",
-   "personas solved 3.0 fewer than predicted; raised how often a name has to appear in headlines before a skimming reader keeps it, to 2.25"
+   "sports_fan solved 1/8; eased its section (0 of 7 misses were body-only words, 5 were outside its topic)",
+   "entertainment_fan solved 3/8; eased its section (0 of 5 misses were body-only words, 4 were outside its topic)",
+   "current_affairs_fan solved 4/8; eased its section (0 of 4 misses were body-only words, 4 were outside its topic)",
+   "personas averaged 2.7; aiming the next puzzle +0.5 words higher",
+   "personas solved 2.7 fewer than predicted; raised how often a name has to appear in headlines before a skimming reader keeps it, to 2.25"
   ],
   "settings_before": {
    "headline_weight": 0.25,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -91,11 +91,11 @@
    }
   },
   "settings_after": {
-   "headline_weight": 0.37,
+   "headline_weight": 0.35,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -111,22 +111,22 @@
   "words": [
    {
     "id": "1D",
-    "answer": "FRANK",
-    "topic": "entertainment"
+    "answer": "SPORT",
+    "topic": "sports"
    },
    {
     "id": "2D",
-    "answer": "IRISH",
-    "topic": "current_affairs"
-   },
-   {
-    "id": "3A",
-    "answer": "ACTOR",
+    "answer": "ALIVE",
     "topic": "entertainment"
    },
    {
+    "id": "3A",
+    "answer": "TRUMP",
+    "topic": "current_affairs"
+   },
+   {
     "id": "4A",
-    "answer": "EVENTS",
+    "answer": "ZVEREV",
     "topic": "sports"
    },
    {
@@ -159,33 +159,34 @@
    },
    {
     "persona": "entertainment_fan",
-    "words_solved": 5,
+    "words_solved": 4,
     "gave_up": false,
     "attempts": 8
    },
    {
     "persona": "current_affairs_fan",
-    "words_solved": 7,
+    "words_solved": 5,
     "gave_up": false,
     "attempts": 8
    }
   ],
   "expected": {
    "sports": 6.0,
-   "entertainment": 6.0,
-   "current_affairs": 6.0
+   "entertainment": 7.0,
+   "current_affairs": 5.0
   },
   "what_changed": [
    "sports_fan solved 6/8, inside the target band; left its section alone",
-   "entertainment_fan solved 5/8, inside the target band; left its section alone",
-   "current_affairs_fan solved 7/8; tightened its section"
+   "entertainment_fan solved 4/8; eased its section (0 of 4 misses were body-only words, 2 were outside its topic)",
+   "current_affairs_fan solved 5/8, inside the target band; left its section alone",
+   "personas solved 1.0 fewer than predicted; raised how often a name has to appear in headlines before a skimming reader keeps it, to 2.5"
   ],
   "settings_before": {
-   "headline_weight": 0.37,
+   "headline_weight": 0.35,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -194,11 +195,11 @@
    }
   },
   "settings_after": {
-   "headline_weight": 0.35,
+   "headline_weight": 0.37,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -213,51 +214,51 @@
   "puzzle_id": "round-3",
   "words": [
    {
-    "id": "1A",
+    "id": "1D",
     "answer": "KING",
     "topic": "entertainment"
    },
    {
-    "id": "1D",
-    "answer": "KHAN",
+    "id": "2A",
+    "answer": "MUSIC",
     "topic": "entertainment"
    },
    {
-    "id": "2D",
-    "answer": "GANESH",
-    "topic": "entertainment"
-   },
-   {
-    "id": "3A",
-    "answer": "NOVAK",
+    "id": "3D",
+    "answer": "UNITED",
     "topic": "sports"
    },
    {
-    "id": "4D",
-    "answer": "OPENAI",
+    "id": "4A",
+    "answer": "MUSCAT",
     "topic": "entertainment"
    },
    {
     "id": "5D",
-    "answer": "ESSAR",
+    "answer": "CLASH",
+    "topic": "sports"
+   },
+   {
+    "id": "6D",
+    "answer": "IRAN",
     "topic": "current_affairs"
    },
    {
-    "id": "6A",
-    "answer": "SCENE",
-    "topic": "entertainment"
+    "id": "7A",
+    "answer": "ANDHRA",
+    "topic": "sports"
    },
    {
-    "id": "7A",
-    "answer": "LAKHIA",
-    "topic": "entertainment"
+    "id": "8A",
+    "answer": "KOHLI",
+    "topic": "sports"
    }
   ],
   "plays": [
    {
     "persona": "sports_fan",
-    "words_solved": 5,
-    "gave_up": true,
+    "words_solved": 6,
+    "gave_up": false,
     "attempts": 8
    },
    {
@@ -274,21 +275,21 @@
    }
   ],
   "expected": {
-   "sports": 5.0,
-   "entertainment": 6.0,
-   "current_affairs": 5.0
+   "sports": 7.0,
+   "entertainment": 5.0,
+   "current_affairs": 4.0
   },
   "what_changed": [
-   "sports_fan solved 5/8, inside the target band; left its section alone",
+   "sports_fan solved 6/8, inside the target band; left its section alone",
    "entertainment_fan solved 6/8, inside the target band; left its section alone",
    "current_affairs_fan solved 5/8, inside the target band; left its section alone"
   ],
   "settings_before": {
-   "headline_weight": 0.35,
+   "headline_weight": 0.37,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -297,11 +298,11 @@
    }
   },
   "settings_after": {
-   "headline_weight": 0.35,
+   "headline_weight": 0.37,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -316,83 +317,82 @@
   "puzzle_id": "round-4",
   "words": [
    {
-    "id": "1A",
-    "answer": "JOHN",
-    "topic": "sports"
-   },
-   {
     "id": "1D",
-    "answer": "JIO",
+    "answer": "MSMES",
     "topic": "current_affairs"
    },
    {
     "id": "2D",
-    "answer": "NADU",
-    "topic": "current_affairs"
-   },
-   {
-    "id": "3D",
-    "answer": "UPDATES",
+    "answer": "COLLEGE",
     "topic": "sports"
    },
    {
-    "id": "4A",
-    "answer": "ROUNDUP",
-    "topic": "entertainment"
+    "id": "3A",
+    "answer": "SINGH",
+    "topic": "sports"
    },
    {
     "id": "4D",
-    "answer": "RUKH",
-    "topic": "entertainment"
+    "answer": "GOSAU",
+    "topic": "sports"
    },
    {
     "id": "5D",
-    "answer": "USAR",
-    "topic": "current_affairs"
+    "answer": "JUNIOR",
+    "topic": "sports"
    },
    {
     "id": "6A",
-    "answer": "DHAR",
+    "answer": "SEXUAL",
+    "topic": "sports"
+   },
+   {
+    "id": "7A",
+    "answer": "PUTTING",
+    "topic": "entertainment"
+   },
+   {
+    "id": "8A",
+    "answer": "ACTOR",
     "topic": "entertainment"
    }
   ],
   "plays": [
    {
     "persona": "sports_fan",
-    "words_solved": 4,
-    "gave_up": true,
-    "attempts": 7
-   },
-   {
-    "persona": "entertainment_fan",
     "words_solved": 6,
     "gave_up": false,
     "attempts": 8
    },
    {
+    "persona": "entertainment_fan",
+    "words_solved": 5,
+    "gave_up": false,
+    "attempts": 8
+   },
+   {
     "persona": "current_affairs_fan",
-    "words_solved": 4,
+    "words_solved": 5,
     "gave_up": false,
     "attempts": 8
    }
   ],
   "expected": {
-   "sports": 4.0,
+   "sports": 6.0,
    "entertainment": 5.0,
    "current_affairs": 5.0
   },
   "what_changed": [
-   "sports_fan solved 4/8; eased its section (0 of 4 misses were body-only words, 4 were outside its topic)",
-   "entertainment_fan solved 6/8, inside the target band; left its section alone",
-   "current_affairs_fan solved 4/8; eased its section (0 of 4 misses were body-only words, 4 were outside its topic)",
-   "personas averaged 4.7; aiming the next puzzle +1.0 words higher"
+   "sports_fan solved 6/8, inside the target band; left its section alone",
+   "entertainment_fan solved 5/8, inside the target band; left its section alone",
+   "current_affairs_fan solved 5/8, inside the target band; left its section alone"
   ],
   "settings_before": {
-   "headline_weight": 0.35,
+   "headline_weight": 0.37,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -401,11 +401,11 @@
    }
   },
   "settings_after": {
-   "headline_weight": 0.39,
+   "headline_weight": 0.37,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -421,83 +421,81 @@
   "words": [
    {
     "id": "1A",
-    "answer": "TEAMS",
-    "topic": "entertainment"
-   },
-   {
-    "id": "1D",
-    "answer": "TERMS",
+    "answer": "SPACE",
     "topic": "current_affairs"
    },
    {
     "id": "2D",
+    "answer": "CHINA",
+    "topic": "entertainment"
+   },
+   {
+    "id": "3D",
+    "answer": "TATIANA",
+    "topic": "sports"
+   },
+   {
+    "id": "4D",
+    "answer": "LARRY",
+    "topic": "entertainment"
+   },
+   {
+    "id": "5A",
     "answer": "ADIDAS",
     "topic": "sports"
    },
    {
-    "id": "3D",
-    "answer": "STAGE",
-    "topic": "entertainment"
-   },
-   {
-    "id": "4A",
-    "answer": "FREIDA",
-    "topic": "entertainment"
-   },
-   {
     "id": "5D",
-    "answer": "SIX",
+    "answer": "AGASSI",
     "topic": "sports"
    },
    {
     "id": "6A",
-    "answer": "GLI",
-    "topic": "sports"
+    "answer": "HARRY",
+    "topic": "entertainment"
    },
    {
     "id": "7A",
-    "answer": "SPACE",
-    "topic": "current_affairs"
+    "answer": "JIOSTAR",
+    "topic": "entertainment"
    }
   ],
   "plays": [
    {
     "persona": "sports_fan",
-    "words_solved": 2,
-    "gave_up": true,
-    "attempts": 6
+    "words_solved": 5,
+    "gave_up": false,
+    "attempts": 8
    },
    {
     "persona": "entertainment_fan",
-    "words_solved": 3,
-    "gave_up": true,
+    "words_solved": 6,
+    "gave_up": false,
     "attempts": 8
    },
    {
     "persona": "current_affairs_fan",
-    "words_solved": 3,
+    "words_solved": 4,
     "gave_up": false,
     "attempts": 8
    }
   ],
   "expected": {
-   "sports": 3.0,
-   "entertainment": 5.0,
+   "sports": 6.0,
+   "entertainment": 6.0,
    "current_affairs": 4.0
   },
   "what_changed": [
-   "sports_fan solved 2/8; eased its section (1 of 6 misses were body-only words, 5 were outside its topic)",
-   "entertainment_fan solved 3/8; eased its section (1 of 5 misses were body-only words, 4 were outside its topic)",
-   "current_affairs_fan solved 3/8; eased its section (0 of 5 misses were body-only words, 5 were outside its topic)",
-   "personas averaged 2.7; aiming the next puzzle +1.5 words higher",
-   "personas solved 1.3 fewer than predicted; raised how often a name has to appear in headlines before a skimming reader keeps it, to 2.5"
+   "sports_fan solved 5/8, inside the target band; left its section alone",
+   "entertainment_fan solved 6/8, inside the target band; left its section alone",
+   "current_affairs_fan solved 4/8; eased its section (0 of 4 misses were body-only words, 4 were outside its topic)"
   ],
   "settings_before": {
-   "headline_weight": 0.39,
+   "headline_weight": 0.37,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
@@ -506,11 +504,11 @@
    }
   },
   "settings_after": {
-   "headline_weight": 0.51,
+   "headline_weight": 0.39,
    "clue_keep": {
-    "sports": 0.725,
-    "entertainment": 0.69,
-    "current_affairs": 0.685
+    "sports": 0.62,
+    "entertainment": 0.655,
+    "current_affairs": 0.62
    },
    "topic_quota": {
     "sports": 3,
