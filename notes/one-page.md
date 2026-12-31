@@ -2,14 +2,15 @@
 
 ## Key choices
 
-**Two free sources, both keyed by date.** Google News search results restricted
-to a single day give real headlines with publishers and dates. The Wikipedia
-current-events page for the same day gives one clean sentence per story and the
-news article it cites, which is fetched for its text where the publisher allows.
-I needed a source that can be asked for *any* past day, because the loop has to
-run on five different days and the final run on three days the creator has not
-seen. Publisher RSS feeds only carry the last day or two, so they could not do
-that job.
+**Free sources, all keyed by date.** The papers' own feeds (The Hindu, Hindustan
+Times, NDTV) give the day's stories as the day happens: that is the daily pull.
+They only carry the last day or so, so a second source reaches back to an exact
+past day: Google News search restricted to one day with the `after:`/`before:`
+operators. The Wikipedia current-events page for the same day adds one clean
+sentence per story and the article it cites, fetched for its text where the
+publisher allows. Every answer in a puzzle carries the headline and URL it came
+from, and the day's pull is cached under `data/news/<date>.json` so a run
+repeats without the network.
 
 **No model.** Every decision is ordinary Python: word extraction, a board
 filler that backtracks until the crossing letters agree, and a scoring function
@@ -27,6 +28,16 @@ the name.
 gets the board, the clue, the word length and the letters already filled in. After
 each guess it learns only right or wrong. Its knowledge comes from the day's news
 it was allowed to read.
+
+**A page a person can actually play.** `docs/` is a static page served by GitHub
+Pages: pick your sections, answer a five-clue test that sets your level
+(beginner, mid, expert), then play a puzzle built with that level's settings.
+Achievements, a progress bar and an adaptive step up or down are rules written in
+`docs/app.js`, not a model. The page records time per clue, wrong letters, hints,
+checks, clues abandoned and completion into a profile kept in `localStorage`
+(schema `news-crossword.player/1`), downloadable as JSON and readable by any
+other game on the same origin, so the same player record can drive another
+game's difficulty.
 
 ## What I rejected
 
