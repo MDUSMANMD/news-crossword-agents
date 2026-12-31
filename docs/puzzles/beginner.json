@@ -5,254 +5,250 @@
   "repeat_threshold": 2.0
  },
  "expected": {
-  "current_affairs": 6.0,
-  "entertainment": 6.0,
-  "sports": 6.0
+  "current_affairs": 5.0,
+  "entertainment": 4.0,
+  "sports": 5.0
  },
- "generated_by": "tools/make_levels.py",
+ "generated_by": "tools/make_levels.py --day",
  "grid": [
-  "####ADANI",
-  "###G#R###",
-  "###UNITED",
-  "###J#V#N#",
-  "G#PARENTS",
-  "R##R###E#",
-  "A##A###R#",
-  "SOUTH##S#",
-  "S########"
+  "#########",
+  "U########",
+  "STOP#####",
+  "A#C###L##",
+  "#STURGES#",
+  "##O#O#A##",
+  "##B#OPPN#",
+  "#TEST####",
+  "##R######"
  ],
  "level": "beginner",
- "news_date": "2026-12-28",
+ "news_date": "2026-12-31",
  "plays": [
   {
    "attempts": [
     {
-     "guess": "UNITED",
-     "word": "4A"
-    },
-    {
-     "guess": "SOUTH",
+     "guess": "TEST",
      "word": "8A"
     },
     {
-     "guess": "DRIVE",
-     "word": "2D"
+     "guess": "USA",
+     "word": "1D"
     },
     {
-     "guess": "GUJARAT",
+     "guess": "STOP",
+     "word": "2A"
+    },
+    {
+     "guess": "OCTOBER",
      "word": "3D"
     },
     {
-     "guess": "ENTERS",
-     "word": "5D"
-    },
-    {
-     "guess": "GRASS",
-     "word": "6D"
-    },
-    {
-     "guess": "",
-     "word": "1A"
-    },
-    {
-     "guess": "",
+     "guess": "NARI",
      "word": "7A"
+    },
+    {
+     "guess": "",
+     "word": "5A"
+    },
+    {
+     "guess": "",
+     "word": "6D"
     }
    ],
-   "gave_up": false,
+   "gave_up": true,
    "persona": "sports_fan",
-   "words_solved": 6
+   "words_solved": 4
   },
   {
    "attempts": [
     {
-     "guess": "UNITED",
-     "word": "4A"
-    },
-    {
-     "guess": "SOUTH",
+     "guess": "TEST",
      "word": "8A"
     },
     {
-     "guess": "GUJARAT",
-     "word": "3D"
+     "guess": "USA",
+     "word": "1D"
     },
     {
-     "guess": "ENTERS",
-     "word": "5D"
+     "guess": "STOP",
+     "word": "2A"
     },
     {
-     "guess": "GRASS",
-     "word": "6D"
+     "guess": "STURGES",
+     "word": "5A"
     },
     {
-     "guess": "PARENTS",
+     "guess": "NARI",
      "word": "7A"
     },
     {
      "guess": "",
-     "word": "1A"
+     "word": "3D"
     },
     {
      "guess": "",
-     "word": "2D"
+     "word": "4D"
+    },
+    {
+     "guess": "",
+     "word": "6D"
     }
    ],
-   "gave_up": false,
+   "gave_up": true,
    "persona": "entertainment_fan",
-   "words_solved": 6
+   "words_solved": 4
   },
   {
    "attempts": [
     {
-     "guess": "ADANI",
-     "word": "1A"
+     "guess": "LEAP",
+     "word": "4D"
     },
     {
-     "guess": "UNITED",
-     "word": "4A"
-    },
-    {
-     "guess": "SOUTH",
+     "guess": "TEST",
      "word": "8A"
     },
     {
-     "guess": "GUJARAT",
+     "guess": "USA",
+     "word": "1D"
+    },
+    {
+     "guess": "STOP",
+     "word": "2A"
+    },
+    {
+     "guess": "OPPN",
+     "word": "7A"
+    },
+    {
+     "guess": "",
+     "word": "5A"
+    },
+    {
+     "guess": "",
      "word": "3D"
     },
     {
-     "guess": "ENTERS",
-     "word": "5D"
-    },
-    {
-     "guess": "GRASS",
+     "guess": "",
      "word": "6D"
-    },
-    {
-     "guess": "",
-     "word": "2D"
-    },
-    {
-     "guess": "",
-     "word": "7A"
     }
    ],
    "gave_up": false,
    "persona": "current_affairs_fan",
-   "words_solved": 6
+   "words_solved": 5
   }
  ],
  "puzzle_id": "level-beginner",
  "words": [
   {
-   "answer": "ADANI",
-   "clue": "World: Reliance vs Tata vs ___ Group How India's biggest business houses performed",
-   "col": 5,
-   "direction": "across",
-   "id": "1A",
-   "row": 1,
+   "answer": "USA",
+   "clue": "Cricket: women's team set to miss home Olympics as cricket returns to Games after years",
+   "col": 1,
+   "direction": "down",
+   "id": "1D",
+   "row": 2,
    "source": {
-    "published_date": "2026-12-28",
-    "title": "Reliance vs Tata vs Adani Group: How India's biggest business houses performed in 2026",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdzMwNUx1NHctUnlxTFU0WnMxNjBfV2d1VU5ONDY2Rkl3SlVxRjVLQmZtelc3M1RvZUR3VmxzcXU2VERBek0tNjU3b2xFTnV0Ql9NVkFGcFduQzVfT0tSNU0zMjdfNzlXRTBWdE1aRzJ4Y0JadTA3elM5RzNkZk1WSG1MUFRlSWZVMkFXc0NSdy1JQkVmUVNhTFNhWHhhdHZoeVlSOXpiS0pLeHVYYm1EQTNwZ1pHM2RtSWRPRVRhb05WN0xTVmE0Y1FNY3BuYTRtaTRqODV6SnV3UTU0?oc=5"
+    "published_date": "2026-12-31",
+    "title": "USA join India and rest in LA 2028 cricket qualification",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYTN6SldtejVBb0pQNnlWWEFnYXA0aWdDc014SFFkc0dEZjAxdmk3R21ZNVdpQjBRNUxTTnlUYVRfaU5aNmtEU1NhNFZOR0ZPWDMzVDB6NHdiZWs4VDJsaHh0SVQxRkZpUmVSRzdLYkx3d0oweVZiSnhxSEV1Z3Jna0I4WS1PckZnN1g0MmlELXlicHR4aUhKM1ZKWUxTcDFEeWJTUjRfZFBhUTBmMWfSAbsBQVVfeXFMTjA3NVRYRDFoMm9NcU5INE8xNmE1V3pWWGcwbmlrbVRIcXB1U1ViYXdmVWR4TFJCekVJZ2w5eVkxeUwwdGRLRy1fVTNPTjBPWlEwMHBUS04xWUt5WDA1NTh1MG9wWFo4V1lodTFaajN3VnVENy1SZEZfSkpmQkRrczFMRlp2amM2RHFIZWlkSVNZRjltNmJGRmdLbkNmQTJWeGF0MkZNZlBhWlRyMGN5RVVKV0FlY1JJQlc4UQ?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "STOP",
+   "clue": "Politics: If anyone can ___ BJP it is Samajik Parivartan Morcha AIMIM chief Owaisi ahead of UP",
+   "col": 1,
+   "direction": "across",
+   "id": "2A",
+   "row": 3,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "\"If anyone can stop BJP, it is Samajik Parivartan Morcha\": AIMIM chief Owaisi ahead of UP polls",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZkcwbzZxQldhUTJHYWlveC1yakpMSjI5SHZ3M1ozRWhOcFpvb0JVRXRaN1pvbUdsbE9zVlFSLWI4SDVrcm5yZVhQUWZfTDhhek5sc3BJa056c0tUZkJFazRpMFV1TmVyNEpmUENxNGlkNHZzX19IOTMycG5CZXpxS3pEXzJaNkFpbnQ4UUM4SWJab1RUTkh2MEZZVXd1VTZ4SklkNlJ5OF9OVmNWMS0td3lCRHJzbWR3N2NlNGt1RDV1cEc2MkgxemRaWHRkVEFYeXdkWm05cERmdl9MR3h4ZTk3SUVTaUU?oc=5"
    },
    "topic": "current_affairs"
   },
   {
-   "answer": "DRIVE",
-   "clue": "Tennis: Chicago Bears premiere U K inspired Episode of Football ___",
-   "col": 6,
+   "answer": "OCTOBER",
+   "clue": "Tennis: Which big cricket events will India have their eyes on in India vs Pakistan at the World Cup",
+   "col": 3,
    "direction": "down",
-   "id": "2D",
-   "row": 1,
+   "id": "3D",
+   "row": 3,
    "source": {
-    "published_date": "2026-12-28",
-    "title": "Chicago Bears premiere U.K.-inspired Episode of 1920 Football Drive",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzdZd2xjX0xjQ2lnWDdBbDh6TkhPcjFFYWh6Si1xNEZfcjBGYmYyZFRDeVJQbG5nbUhURG9BNHphTERRREpRNDNPdlc5UFFWSWNuTzZ1SUo3eWJfdGlBaUlEbnlaeHY2bEtaZ2JUTVpLUlhDNTRKc25XbEZJeUZrU0Fyc2VGOFdWNURzaEJTd2pPOEwwYVRnN2FBdTVyVUx2QXc?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Which 6 big cricket events will India have their eyes on in 2027? | India vs Pakistan at the World Cup on October 10 | Inshorts",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWZJaG5abG5DeDZXTHdTNUR6LTBLVm1DUEZ2MGR3RUpFbTVNQkMxbmNvd2pGZkNLVjU4anktd1ZUMVBOWk5od1VCQlBLd192Yl9ONTc5ZE9Ld243bDJHdi1majhQbE1MUE1GVzNnQndUNDVJdGp1UXZhd0taYXV2cUY5N3ZpYnY4OHlfUzc2RmkyQ1ZFVWthM2RlZ1YtWktQNmtCZjdoY0VQV2FI0gGyAUFVX3lxTE9mdGthbmU0TXdEanFsbzdmb0VYeWJyY204NFdIemVPRzJuLW51RGVkUFVrT3RmbmppM3FUYUZiQ2FOdDJFMzNIMXRzSjdTNEY3eXhtLTRrR3g4MmthVmE4T3JKblYwM1RSMHJRcVdaZjdKd0ZqTlIxdUdleDdMdFh3LWkzN2VmRUlPQmd1UHo2X0hJdzFmY1JGb2RxM3o2c1RUc3pMQXZqZy02RmpsX1FNa0E?oc=5"
    },
    "topic": "sports"
   },
   {
-   "answer": "GUJARAT",
-   "clue": "Screen: ___ opens doors for the film industry through new tourism policy",
-   "col": 4,
+   "answer": "LEAP",
+   "clue": "Law: A Few Box-Office Hits Many Flops Artists Make a ___ into",
+   "col": 7,
    "direction": "down",
-   "id": "3D",
-   "row": 2,
+   "id": "4D",
+   "row": 4,
    "source": {
-    "published_date": "2026-12-28",
-    "title": "Gujarat opens doors for the film industry through new tourism policy",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGJGaDFseFBrM1Y3dGdlaklQQlV6ZDRFOVZoZXpfYjhQVk5GMW9XajJyMWFKcXhaNzdVTVRwUl91NFVSZmdrMWtldmRqUWJLUk9IcHpOdjVCZUJTUS1EVnQ4Nm9hZnBqdjgyUWt3WENjRWJRZlktRHVpdElBQmtVUkFzT3V6Ymh4YkUyZHRVUDlfMUxrdm9RcVVPVjh6TTk4OVFQaUFfcGpSWXF0YUdkem1iWVRPUlR3bFZ3eElJeWtfZ9IByAFBVV95cUxOWTFxeE0xQWpzdV9TVGxjTVM3eEpMbk9CMERxQXdFWFY3V0xabmJRWlJfSFBNNUNWc1FzUzVodUFWVmhGZ1JITS1qdXhuLWkyNlJETDBrRXk2Um82Y05yOG9UVDc1WTVCVW1SdjBzVHRrclExdGhjYUhUbnc1OXRVcmwyTGJnZzZQN2ZfcFNyeE5hakotUUZzdjRoMFpJeDdjRzg1c1BFYktCRlJRUGh5Z1VJQ051MXZJdGJnZ2tqbjRzTkcwa2g2dA?oc=5"
+    "published_date": "2026-12-31",
+    "title": "2026: A Few Box-Office Hits, Many Flops; Artists Make a Leap into Politics",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZWp4QmZCWGVGVmJVYlQtZzJjYUpuYTFkTFRJOXhxUGRud3dObmk3WGJDelVXYjl0RVhETlJxeFg5WDBuVzhvSWxnRkNRbWVJaVR4R3ZKV3ppTG9kM0h2Y0dvMHFkT2swRFpGck1lU2xueURZT1pXQ0d3Q3NPYlFsbkJtQ2NlZUtRZFAyR1ozaTI5bGxnOUt4VWs1al8tVUZ4R0tReTFOS0dHd3ZOaXNCSVNJWHRXRDdVNC0wZUV4dmYtYWFGU2VmeHBhVjk?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "STURGES",
+   "clue": "Celebrity: Overhated amp Underrated A Secret Western Gem is John ___ Most Underrated",
+   "col": 2,
+   "direction": "across",
+   "id": "5A",
+   "row": 5,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Overhated &amp; Underrated: A Secret Western Gem is John Sturges Most Underrated Film",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zZkFtTUh0b3RHRXVjSDFiVmlWVkdhN0VJOG1mWW1HNmFsQ1dwcmo4dVZZRHZXMVc3bWlRRWpGQnczUXlfZVo0c2lhbmJhaXcwM25jYnhRRVQxZ2ZTQzR1U3Myd0YxNzhZWmR3VkxOSFM?oc=5"
    },
    "topic": "entertainment"
   },
   {
-   "answer": "UNITED",
-   "clue": "Olympics: A point for Palace as Arsenal plod on Rashford\u2019s rocket lifts ___ Football Weekly",
-   "col": 4,
-   "direction": "across",
-   "id": "4A",
-   "row": 3,
-   "source": {
-    "published_date": "2026-12-28",
-    "title": "A point for Palace as Arsenal plod on, Rashford\u2019s rocket lifts United | Football Weekly \u2013 video",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc3lDVTEwUjV4TFU3Vy1xS2NvcU5wSVhyUlJ4R0tKcWxTMFB6anhtcmtNZHBJT29TclczSHQ5YU8tN0xqQTluZVJpTHdrNS13ZFpZdWVoWFJEbFd6cXkySUM0S21xMUtTRjAxZTJJbmV4QjlrcnRnbHl5dVVReXowVXZPdVNRMVF1cFFjYnh0R0g3SExHUG1jeU9SdThEY0hvdlNWckhic2NybmRXQlY1VWxBY2xjcTZHQUtoQWotS3pGdmdUUjluR0F1cUJKYVZjYUJzX1pjdGNZUHkx?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "ENTERS",
-   "clue": "Tennis: Vespa ___ women\u2019s cricket with Mumbai Indians partnership ahead of season",
-   "col": 8,
-   "direction": "down",
-   "id": "5D",
-   "row": 3,
-   "source": {
-    "published_date": "2026-12-28",
-    "title": "Vespa enters women\u2019s cricket with Mumbai Indians partnership ahead of 2027 season",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFh2WVJORml5VmJnck1wTE9iNVQtZDQyU2s4YVB1cUFJWkRFVWdPcnhBenZIS21SS3BIM21URWlMLWJfMHBfZmFWR09NeFp3SjdGQmd1Z0JhT19kb3pqbHJnVWZxbG9kUVZMMmctSWE5anBCQU5tTTROZGdaWFNKRDIzR1VEUllCZG1iSmcyV3VpUFdacWs4QW01QjBfRGVkUmdQbW5Wd0NuSHc?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "GRASS",
-   "clue": "Hockey: India to host international tennis events in first quarter of AITA to revive National ___ Court",
-   "col": 1,
+   "answer": "ROOT",
+   "clue": "Sport: No Indians included as Cricket Australia picks best Test XI of ft joe ___ Temba",
+   "col": 5,
    "direction": "down",
    "id": "6D",
    "row": 5,
    "source": {
-    "published_date": "2026-12-28",
-    "title": "India to host 18 international tennis events in first quarter of 2027; AITA to revive National Grass Court Championships",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGZsbXlJME9rd2lDbXZhQkxROXEzWTBlaHB3eXNsS1dNbkVHNjRLdGtfN19TRTEzN2RyYXo1T2hYTk4yQWZSQ3hTbkNRX2x3VlFFSk1UNTRrQUJwX1hTUEwxLWhlcFZocldLcVlqenQxWUZPWm1FMllYb0hzZzQxV2xHSW9oOVJGNnI4aXRycWY2blc4QVVvN0J0VkdZd09pZDV0X2taN3RpRmtVeDl3ZnJqd2Q1OGxiM0dETC1CUW96TUhWcUI2U2JLMm3SAdMBQVVfeXFMT3U1UXZFSGRiLWVGd2h1c1JveHVHeXNsT09od1hzeWJYY2F4NDVRUnFXZTRuM1Bnc2ctSjRVeGR5TU9lMGJscDRsa0ZWT1NPemQ4SzdMVTQyRU5WMFJrYmNhZHhXN09MaWpPNmRHSDRiR3V4bDFtUUpoaFNhX0RpcGFZaW1qWTI2UzZvOWVud3JtcjUxZnVhdk9CNGs3d3k2NExTbHd6dXE1NkppQVNYUWh6dlFaNEhBSU1oOXRUMHoyOUljTVFIWUZ3clpORHZQb09nOA?oc=5"
+    "published_date": "2026-12-31",
+    "title": "No Indians included as Cricket Australia picks best Test XI of 2026 ft. Joe Root, Temba Bavuma",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zYjNEZU5sV3BKMWNmSmMwY01XQi1JamVDSE91TmltMHpfa1hCeUw5MHVqbDdqc2I0N1RFQXZpakw1bUpBcWhrcHVqZjcyTjlnTEZWbXE5NWk5bE40aXJvUU9OSlNtdFlhZ3hYREZ0Wkh0b2NySk52dHp4X2o?oc=5"
    },
    "topic": "sports"
   },
   {
-   "answer": "PARENTS",
-   "clue": "Album: Punches shoves and perfect music sync ___ fight at delhi school sports day goes",
-   "col": 3,
+   "answer": "OPPN",
+   "clue": "Law: Delimitation panel sparks political storm ___ cries foul over BJP govt\u2019s picks questions",
+   "col": 5,
    "direction": "across",
    "id": "7A",
-   "row": 5,
+   "row": 7,
    "source": {
-    "published_date": "2026-12-28",
-    "title": "Punches, Shoves And Perfect Music Sync: Parents' Fight At Delhi School Sports Day Goes Viral",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUwxVjdOellNYmh6MGVxWHU0MmhPeGVoSkJYTEx1QkpDZUcxSm1RMHhRUzJlOURLX2k0UzQxb1kzYVhqc0RJZUlqWndTREdla0l5ZHhERl9zLWl0WVJRUklBTThiSFhmZzVrOFNBZTB1SVdGYnVCLUJfeFVicXhhMHJBVUdBWHVPY0MtYXhmd3BjOUdnZ3E3SFIwNERtcVNnTWtwdXRfcFJQOGZ3eE43dmxMTHZqMDg5ejhOX3NOSWdTN2FzcDZ6Y2dCYVBDdTDSAdcBQVVfeXFMUGp2TnBMMm5LZmdZUjZCUlZqMll6amN5ZXBSZTdLd0lPRXJLTnExRmtFY0p5S1dtVkFocjRoSWRvSUxjNDVOUzVldHlQNTFwZmRsN0p1eUxGRnlLTlFzSzlnN0NvOVprcG1tX05HdFp5STlpUktaQW1IZ2dLaXhIbTJIRVpiMnpObElOc3BRYk1LLWJoLXk4R0I5WllwN2VrQmoxQTFVY0RRVE45M0ZkdzZOSlhXNVBLYUl0eDhlVjY1cXY2NjR0MmZFNm5iS0t0OFpWbENFN0k?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Delimitation panel sparks political storm. Oppn cries foul over BJP govt\u2019s picks, questions credibility",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlhsTUk5X0hobEwzT2tyQ242bVBQZnBzM3hlTG95N052TE5MTFI1RVJKS2VqY2FqenVaMTlRVVNFTndpTm5Jc1FHLVhybEgxZ0p2UmhWTXp1YU9RcGJlRjM4QTRGSlgxWHpkRHk1MjNiWmZMR20zS1lCTVRUbEVLUU5XV3htdUY1bFBzbGk0MGNFZ3BMVEZLSDdXdDRUVFBlRUhGNUZZd1NOWVBDdHBsX0RtMFBBNDcyRXc1ZjNEbG9Tb3FZRVozVVRRYjJaekRZWUVrMdIB2gFBVV95cUxQdjhIODBLOVdXR21MRlFicnFiSU96YVBacmdNSXRjcU1raEIwX2NlWkVHNVpOcDFBWFhhQWFYRDFBYmFXNFE4TUtEY3g3eHlINHRiZW9DVXdMYU9QMVVsTGRERy1hNXNDZ2taZVhBZlozclN5OS1qbjFPUWI5alZjUTJ0eHdfbnF2UWFXU3lWbklUX0JHMXViTHhrMXpmOFFmWDVFY2JyZ2NPbTZ3b3F0TjVDaktzRmhNUlRUYkZrclBmVVlZR1JBQVlwdk1WTmppcWs0U2d5OTUwUQ?oc=5"
    },
-   "topic": "entertainment"
+   "topic": "current_affairs"
   },
   {
-   "answer": "SOUTH",
-   "clue": "Olympics: Sky Sports Cricket Podcast England face uphill battle",
-   "col": 1,
+   "answer": "TEST",
+   "clue": "Olympics: The Bumrah questions staring at India before every ___ series Cricket",
+   "col": 2,
    "direction": "across",
    "id": "8A",
    "row": 8,
    "source": {
-    "published_date": "2026-12-28",
-    "title": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUpWaFJ3NDYxR19OWlVVR0lnLU5GZE5MRzMwOTFSMl9pcEkxLURYWXBZS19RdDQ3MnV3SmF1RGNKN3RYbnFvWFNzUTUxYWVxWFBNcDJfX2xYU2gyMlAzOFRVSzJHNEw2dE1FVjVwNjRjY1dLY0xtbGhITTBGLV9FMXlHNlJnaHMyOC1SbEU5RUFvdDNzVGdKeEpPSU43RGg2NEx5d1VhUmdqN3E3NzUtTFJjd0tGalRNeDZVY3FJXzB2ZWlpQ1Nsc0tyVnl6OFEzR25Z?oc=5"
+    "published_date": "2026-12-31",
+    "title": "The Bumrah questions staring at India before every Test series | Cricket",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHE2dklQemM4SlNMUjlHX0twQ1JBVzNQR3NCU0k4NG81ZGNmZEZMU2RNS2gwX3J0ckxOclFmbEE5blFQV0xWSUdlRFZFT21McXdQU1lrNHpfR1BCbGthdTN3NXBrSi04YThpM3FzdDVyZjFaYW9GNDhSVUVwTVhyMTIzekR2RW5oMWZvRFB2THdWVU9BMXp2dVhaQ0lNbWlDblB0NGJzek1tWHFYV1NLSHV0T2tVR0ROVE5pclhCMNIBxAFBVV95cUxPaUREMmlnbHlndnVRMDJ5OE5oZTR1cHZQODAtUFpmSmJINE5pNkpPbmlmZEQ4U0JxV2hRZWMtelNyZ2tiLVdaYnpWc0xhdTZIYldmLTNfUm1aOXdDNjlpLWVwcmlDN3QzS0JPZ05MbGUxaWJMd19pclNuUkZpRmwwMnNNMHdIYWxlUlRoTm1FckVZVlY1MUhQTHVYU3hWcUNEM00waFdBV2JTWTYzYjlZODhsZTdOdHNWd2NscG5xN1lYdlZ3?oc=5"
    },
    "topic": "sports"
   }
