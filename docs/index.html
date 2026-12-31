@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The day in eight words — a news crossword</title>
-<meta name="description" content="A nine by nine crossword built from one day of news, by a creator agent that learns from how three readers play it.">
+<meta name="description" content="A nine by nine crossword built from one day of news by a creator agent, played by you with a level, achievements and a profile other games can read.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,29 +16,76 @@
       <p class="date" id="date">—</p>
     </div>
     <div class="meter">
+      <div class="level-chip" id="level-chip" hidden>
+        <span class="level-name" id="level-name">beginner</span>
+        <span class="level-note">level</span>
+      </div>
       <div class="clock" id="clock" aria-label="time on the clock">00:00</div>
     </div>
   </header>
 
-  <main class="board">
-    <div class="grid-pane">
-      <div class="grid" id="grid" role="grid" aria-label="crossword grid"></div>
-      <div class="solved-banner" id="banner" role="status" aria-live="polite"></div>
-      <div class="toolbar">
-        <button class="act" id="check" type="button">Check letters</button>
-        <button class="act" id="reveal" type="button">Reveal word</button>
-        <button class="act" id="clear" type="button">Clear</button>
+  <main id="app">
+    <section class="screen" id="screen-onboard" hidden>
+      <p class="eyebrow">Before the grid</p>
+      <h2>What do you read?</h2>
+      <p class="lede">Pick the sections you actually follow. The clue writer leans on them, and the test after this sets your level.</p>
+      <div class="interest-row" id="interests" role="group" aria-label="interests">
+        <button class="interest" type="button" data-topic="sports">Sport</button>
+        <button class="interest" type="button" data-topic="entertainment">Film and music</button>
+        <button class="interest" type="button" data-topic="current_affairs">Current affairs</button>
       </div>
-    </div>
-    <aside class="clues" id="clues" aria-label="clues"></aside>
+      <p class="hint" id="interest-hint">Pick at least one.</p>
+      <button class="primary" id="to-test" type="button" disabled>Take the five-clue test</button>
+      <p class="fineprint">The test is five clues from the day's news with four options each. It sets your level. Nothing is sent anywhere; everything stays in this browser until you export it.</p>
+    </section>
+
+    <section class="screen" id="screen-test" hidden>
+      <p class="eyebrow">Test <span id="test-count">1 of 5</span></p>
+      <h2 id="test-clue">—</h2>
+      <div class="options" id="test-options" role="group" aria-label="answers"></div>
+      <p class="fineprint" id="test-note">Pick the word the clue is pointing at.</p>
+    </section>
+
+    <section class="screen" id="screen-play" hidden>
+      <div class="board">
+        <div class="grid-pane">
+          <div class="grid" id="grid" role="grid" aria-label="crossword grid"></div>
+          <div class="solved-banner" id="banner" role="status" aria-live="polite"></div>
+          <div class="toolbar">
+            <button class="act" id="check" type="button">Check letters</button>
+            <button class="act" id="reveal" type="button">Reveal word</button>
+            <button class="act" id="clear" type="button">Clear</button>
+          </div>
+        </div>
+        <aside class="clues" id="clues" aria-label="clues"></aside>
+      </div>
+      <div class="progress" aria-hidden="true"><div class="progress-bar" id="progress"></div></div>
+    </section>
+
+    <section class="screen" id="screen-done" hidden>
+      <p class="eyebrow" id="done-eyebrow">Puzzle finished</p>
+      <h2 id="done-title">You filled the grid.</h2>
+      <div class="stats" id="done-stats"></div>
+      <div class="achievements" id="done-achievements"></div>
+      <div class="done-actions">
+        <button class="primary" id="next-level" type="button" hidden>Play the next level</button>
+        <button class="act" id="again" type="button">Play again</button>
+        <button class="act" id="export" type="button">Download my profile</button>
+      </div>
+      <p class="fineprint" id="done-note"></p>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </main>
 
   <footer class="foot">
     <p>Eight words, nine by nine, all of them from one day's news. Every clue carries the story it came from:</p>
     <ul id="sources"></ul>
+    <p class="fineprint">The level, the achievements and the progress bar are rules and numbers written in <code>app.js</code>. There is no model deciding them. The creator agent that writes the puzzles is in <code>crossword/</code>.</p>
   </footer>
 </div>
 <script src="intro.js"></script>
+<script src="profile.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
