@@ -83,7 +83,7 @@ def answer_form(token):
     up = t.upper()
     if up.lower() in STOPWORDS or up.lower() in GENERIC:
         return None
-    if up in {"THE", "AND", "FOR", "WITH"}:
+    if up in {"THE", "AND", "FOR", "WITH", "AMP", "NBSP", "QUOT", "LT", "GT"}:
         return None
     return up
 
