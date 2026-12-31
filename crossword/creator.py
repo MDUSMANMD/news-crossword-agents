@@ -195,12 +195,14 @@ def _clue_from_sentence(word, sentence, keep):
     return " ".join(cut), (gap if gap <= len(cut) else None)
 
 
-def _finish_clue(word, phrase, hint, proper, gap=None, enforce_length=True):
+def _finish_clue(word, phrase, hint, proper, gap=None, enforce_length=True, lead_blank=False):
     """Put the blank in, read the clue as a sentence, and refuse it if it gives
     the answer away."""
     parts = phrase.split()
     if gap is not None and 0 <= gap <= len(parts):
         parts = parts[:gap] + [BLANK] + parts[gap:]
+    elif lead_blank and parts:
+        parts = [BLANK] + parts
     phrase = " ".join(parts).strip(" ,;:-")
     phrase = re.sub(r"\s+([,.;:])", r"\1", phrase)
     phrase = _sentence_case(phrase, proper)
@@ -249,7 +251,7 @@ def make_clue(word, rec, keep, hint, rng):
         if cand["subject"] and _contains(word, cand["text"]):
             phrase = _subject_clue(word, cand)
             if phrase:
-                clue = _finish_clue(word, phrase, hint, proper, enforce_length=False)
+                clue = _finish_clue(word, phrase, hint, proper, enforce_length=False, lead_blank=True)
                 if clue:
                     return clue
     sources = [cand["text"] for cand in rec.get("sentences", [])
