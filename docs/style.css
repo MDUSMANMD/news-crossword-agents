@@ -636,3 +636,23 @@ body.intro-open { overflow: hidden; }
 }
 
 [hidden] { display: none !important; }
+
+.clue { cursor: pointer; align-items: start; }
+.clue-body { display: flex; flex-direction: column; gap: 4px; }
+.clue-toggle {
+  grid-column: 2;
+  justify-self: start;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6f6a63;
+  border-bottom: 1px dotted rgba(255, 255, 255, 0.22);
+  padding-bottom: 1px;
+}
+.clue-toggle:hover { color: var(--accent); }
+.clue-source { display: none; font-family: var(--sans); font-size: 12px; line-height: 1.45; color: #8d887f; }
+.clue-source a { color: #b9b2a6; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
+.clue-source a:hover { color: var(--accent); }
+.clue-source-label { color: #6f6a63; }
+.clue.show-source .clue-source { display: block; }
