@@ -5,85 +5,85 @@
   "repeat_threshold": 2.25
  },
  "expected": {
-  "current_affairs": 5.0,
-  "entertainment": 4.0,
-  "sports": 5.0
+  "current_affairs": 6.0,
+  "entertainment": 6.0,
+  "sports": 6.0
  },
- "generated_by": "tools/make_levels.py",
+ "generated_by": "tools/make_levels.py --day",
  "grid": [
   "#########",
-  "#ESTER###",
-  "#N####M##",
-  "#G##M#A##",
-  "#LABOUR#C",
-  "#A##B#C#H",
-  "ENGLISH#I",
-  "#D##L###N",
-  "####EETHA"
+  "SINGH####",
+  "###U#B##U",
+  "#FORMER#N",
+  "#R#E#L##I",
+  "#O#Z#A##O",
+  "#Z##ARJUN",
+  "#E###U###",
+  "ENGLISH##"
  ],
  "level": "mid",
- "news_date": "2026-12-29",
+ "news_date": "2026-12-31",
  "plays": [
   {
    "attempts": [
     {
-     "guess": "ESTER",
-     "word": "1A"
-    },
-    {
-     "guess": "MARCH",
+     "guess": "GUREZ",
      "word": "2D"
     },
     {
-     "guess": "CHINA",
-     "word": "5D"
-    },
-    {
-     "guess": "ENGLAND",
-     "word": "1D"
-    },
-    {
-     "guess": "ENGLISH",
-     "word": "6A"
-    },
-    {
-     "guess": "",
+     "guess": "BELARUS",
      "word": "3D"
     },
     {
-     "guess": "",
-     "word": "4A"
+     "guess": "UNION",
+     "word": "4D"
+    },
+    {
+     "guess": "REVIEW",
+     "word": "5D"
+    },
+    {
+     "guess": "ARJUN",
+     "word": "6A"
+    },
+    {
+     "guess": "ENGLISH",
+     "word": "7A"
     },
     {
      "guess": "",
-     "word": "7A"
+     "word": "1A"
+    },
+    {
+     "guess": "",
+     "word": "5A"
     }
    ],
-   "gave_up": true,
+   "gave_up": false,
    "persona": "sports_fan",
    "words_solved": 5
   },
   {
    "attempts": [
     {
-     "guess": "CHINA",
+     "guess": "GUREZ",
+     "word": "2D"
+    },
+    {
+     "guess": "BELARUS",
+     "word": "3D"
+    },
+    {
+     "guess": "UNION",
+     "word": "4D"
+    },
+    {
+     "guess": "FROZEN",
      "word": "5D"
     },
     {
-     "guess": "ENGLAND",
-     "word": "1D"
-    },
-    {
-     "guess": "ENGLISH",
+     "guess": "ARJUN",
      "word": "6A"
-    },
-    {
-     "guess": "EETHA",
-     "word": "7A"
-    },
-    {
-     "guess": "",
-     "word": "2D"
     },
     {
      "guess": "",
@@ -91,37 +91,37 @@
     },
     {
      "guess": "",
-     "word": "3D"
+     "word": "5A"
     },
     {
      "guess": "",
-     "word": "4A"
+     "word": "7A"
     }
    ],
-   "gave_up": true,
+   "gave_up": false,
    "persona": "entertainment_fan",
-   "words_solved": 4
+   "words_solved": 5
   },
   {
    "attempts": [
     {
-     "guess": "MOBILE",
+     "guess": "GUREZ",
+     "word": "2D"
+    },
+    {
+     "guess": "BELARUS",
      "word": "3D"
     },
     {
-     "guess": "CHINA",
-     "word": "5D"
+     "guess": "UNION",
+     "word": "4D"
     },
     {
-     "guess": "ENGLAND",
-     "word": "1D"
+     "guess": "FORMER",
+     "word": "5A"
     },
     {
-     "guess": "LABOUR",
-     "word": "4A"
-    },
-    {
-     "guess": "ENGLISH",
+     "guess": "ARJUN",
      "word": "6A"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
      "guess": "",
-     "word": "2D"
+     "word": "5D"
     },
     {
      "guess": "",
@@ -145,116 +145,116 @@
  "puzzle_id": "level-mid",
  "words": [
   {
-   "answer": "ESTER",
-   "clue": "Olympics: Meet football star Kylian Mbapp s girlfriend",
-   "col": 2,
+   "answer": "SINGH",
+   "clue": "Music: the federal minister of science and technology and earth sciences said the avalanche likely struck two or three days ago but was only reported on Thursday after villagers managed to connect to a network signal and seek help",
+   "col": 1,
    "direction": "across",
    "id": "1A",
    "row": 2,
    "source": {
-    "published_date": "2026-12-29",
-    "title": "Meet football star Kylian Mbapp\u00e9\u2019s girlfriend, actress Ester Exp\u00f3sito",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnUyODhPUUh4S01veUpVeE9udU0xaXE1ZUFNZm04OHo2T2c4Yk5CX1hrNWxrRV9lV010S0tVU1A2aWZZNTJHUU56dEw0UTlKTjBDYnBVWndLMGZ3TVpodDU2eDAybVFqODBZazV3MGNwLUgzSk5xLUFKclRJMmFXZ19PSmVzOEN5ZEtScTFGeEx0bFFnbFdsYTFES2JvbmFfR2NwLTNIenZUOHNkclVMUTZtbm9NUkdNMVpDTEt6bHNmNDliLTI0Z3kwcHJSX0htMldwQ3BYNDUxMl9ZbjVYYVk3RUs1alJiOW1pTjhRcHpGZ1BKWkozMkdn0gH6AUFVX3lxTE9rVGQ2Y1dhNHV6S09ybVpVcjBQT3g4UnJvR3FGVFNaNVZNUHdnZFY3bjZpdkNWTk9BbDVzMGF2TnVpa3ZpZ0xrZGxISEp0V0JHblFKU20taXk3Rjdwc1RUQ0JrcWQ0azVHeWZBd2p3OS1oNHZkenZoLVZHSVRGRUZRdHo5dnJOOS1lMXhtY19uSXA3QUNDYTZ5ZDhndkJwNTM2U1prbjltUVRuNFI1cjVRX2J2b2JyRHJ6UTZMSUNfR3ExaTlMMktiSVp5OHlxYUNSOGhNdmRfaTJsV3lsSjd0ZE9aU1pYR0tROVNncWZMY25qc1VNeGNHUHc?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Ranveer Singh and Aditya Dhar to Reunite After Dhurandhar; Film to Go On Floors in July 2027",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHo1RDQ1dEZqNnVjM3o3U0ZXVkJ3SDVDOW1COHlYTF94ODhaYjBxZEJRWWo3V1RoUDJSTHBRc2FoNjBySkJRTkpfWGR4amtBY3VXOFM1WWJtcndPN2o4dHhub254YmRMM01vc1BFVEVxLUZ5NjVJYWE4UW5xQkd1aEl2WkZrZ3N0TzZkZVhGTmJMeVVNdllXcEJob3NMZEIxUTdkalliTzNjdklzRDdZYUVJV2hWeE9hRll4Rw?oc=5"
    },
-   "topic": "sports"
+   "topic": "entertainment"
   },
   {
-   "answer": "ENGLAND",
-   "clue": "Sport: Controversy hits ___ cricket well-Known figure could face charges",
-   "col": 2,
-   "direction": "down",
-   "id": "1D",
-   "row": 2,
-   "source": {
-    "published_date": "2026-12-29",
-    "title": "Controversy Hits England Cricket, \"Well-Known Figure\" Could Face Charges Of Sexual Assault, Spiking: Report",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDI0ZUg5TGRBT2dRU1J3UHRZV0RFRjZ6ZlpkNHRMQTM2NFBRMks1ekN5R3Utb2owaUlqSGF2V2VTajNTVDVGTWlhcEhEUnhkMjB3dEJVLVRETlJQNnhib1RlYkhBcnpWakNrVTNTYTNzbTg0WFVPeDl5X0VGamU1VXBqSHp5NW5WWVVqd2JHbm9zSkNzeTVfdE8wUWRDc256OHpNUUhsU0JhLWdoYXVoU0VWbEkzVnNqYjM0QjZ0Tzg1QS0ybVI1RFZEMFE1VGRPRUJWUGl3czN3Zms?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "MARCH",
-   "clue": "Tennis: India\u2019s tennis calendar Five ATP Challengers among international events",
-   "col": 7,
+   "answer": "GUREZ",
+   "clue": "Politics: At least people are killed and dozens are reported missing",
+   "col": 4,
    "direction": "down",
    "id": "2D",
-   "row": 3,
+   "row": 2,
    "source": {
-    "published_date": "2026-12-29",
-    "title": "India\u2019s 2027 tennis calendar: Five ATP Challengers among 18 international events from January to March",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmlUa0RiQmN0X0RITzkta3F2ZnZyMzFRdE9lOS1TLTRWZTktaHVGTkZPNFJBQmJTWEZOZXJ1blZ2ZEgxSVVYSWdHc0R2YndCYmZnRzNLdUstN0xIbW43aU1hR1lERUktd2E0LTg4dlM2d0FpQTc0RFhKLXVuTDlxdGhlWkNSd2dMWDFzSnVROHN5dmhDUWtfNUR1ck9sUXBUMDNMamt3?oc=5"
+    "published_date": "2026-12-31",
+    "title": "J&amp;K Congress observes two-minute silence for Gurez avalanche victims; urges swift rescue, relief",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUFU1bEhBRmlNUnM3OHFWWFVnaUtKWEpiVFBZQjlNX1NtNG5uaWdRVjRQeS1kLVhCYmtWN1pOSy1NVzFLOWs5MnpDa0wtVk9HRTd5MWRLZ09NcHduaDhoUll5OWUtLThKSUd6V2JmN3FWR0t1NTBfSVlqdUhBd2YzLXBVMmJJOXpidXdPN1J4eWJFNXlreHp3TFJUbXlJTEl0dVRxLWNWMlZMT1RYeGZENjdoUVU0SlItaVpIZUxpQm5UMDA1NWNjWGZrTElvT2NpRWZURjR6QjJQZDR3T2NwYTNYcnBQX0xPVjhEZTJB?oc=5"
    },
-   "topic": "sports"
+   "topic": "current_affairs"
   },
   {
-   "answer": "MOBILE",
-   "clue": "Politics: PLI paradox ___ phone success masks wider",
-   "col": 5,
+   "answer": "BELARUS",
+   "clue": "Economy: Irregular crossing attempts from ___ into Latvia",
+   "col": 6,
    "direction": "down",
    "id": "3D",
-   "row": 4,
+   "row": 3,
    "source": {
-    "published_date": "2026-12-29",
-    "title": "PLI paradox: Mobile phone success masks wider manufacturing shortfalls",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcVllSGVzeTd3LUdQLXRJSmZ2Uk9oVHROZXM4czM5WEY1VlpyY1ludTdEQXpXRXBsbE1XZjRlamVmZmJ5WWFkT1lkcXE1NUZzMXd5c09ZVkFwdUY2X05KYWR3SjNSN1lYMnZZdWVsMThnaDFGNThsWFIzNkljdEhZYWJEdjlCU0U5ZEo0Mk4wbXhTN1VaWHpuTEpHX29OMnl5NFV0SFVnamxhaFY4amktOFppRHNLcS14Q1dnMVNvYlphMG9NR1dsUVJ2MFlsNFg0djVj0gHYAUFVX3lxTE9pTUs0bVBicmdQUUF5VWxfWHYtMzVaU2h4bHozWjNfZTkydmRwSGwtNkFnWGptbkhCSVdxdDJmS2ZQVUJ5RG9jbVFwUW5DS3VUTDZ5LUFxWUdoclFldVVVZ2ZGaWw1dXFVYjM5cjVaOW92WGpvc1p2TVdPOFVtLVAzeEZBMVM5NFRtU3hKRzFEZHNQdGJEckRkWXpJX2lycWcwSHJhNmdmQmtPREdaR3h2TU1zdzJtU2J0TlE1VXF0Y0JpSTR6eDFkRkpSdkVxMEZUX1YtdGlZSA?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Irregular crossing attempts from Belarus into Latvia hit 40-day high",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BcUpVQ3puZ1NMMTBuZ0w2Wmk4cTZCZ2tTQ2RVak9yNDJSSms1Ul83WXU4VnQ5ZW5hVUNjU2JrQlpiRUUzbzFTTjRuaE5Zdw?oc=5"
    },
    "topic": "current_affairs"
   },
   {
-   "answer": "LABOUR",
-   "clue": "Tech: reforms gather pace but job creation worker concerns remain",
-   "col": 2,
-   "direction": "across",
-   "id": "4A",
-   "row": 5,
-   "source": {
-    "published_date": "2026-12-29",
-    "title": "Labour reforms gather pace but job creation, worker concerns remain",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDBaLWN0TlR3WHFYWGdVS09hZFM4akpsZHg1NjVVUlFXQ21OTzVXOFplaDNrNlROdUp4N085MWNFczdobDdDaHNLdC1xaTVkWWtBek5Gem15azJKdUtDbkFncS1HSEUtU0l6TV9GX0dPNzlPV0VTU0NSckNlRTVfaFRMTGh1MUNEWFFLdDNuSjBsaUIwMVhmM05vVGlvRVA2RjF3NW91T0FySkFIVy1Tei1OZ1d2aHYtdTFmT3J6dGlZaENpNjFWVUlWZXlsd9IB0wFBVV95cUxNY01ONjF0TGVmZUxwYkFhTkdoeWt5WkxVMGJCdVJYRENvMmd0MlJJQ2hod0lBSS1kMGJ3MkFUUExUZzdwUzBLV1lTeVJnbVVPem9aT3pJSnVHdE1HVEV0VWlmNF82RFh2NzN0bHROb3M3LUxFN2xJbll5WGMzR01FRGtCVmN5SnJxNlp2Y2xfQzVqQ1VMUGliRUNOTzhZeWdnX0lieG9hNWpRWnFzT0E5Szl3bFV2cjVpWThuRHBKV21DYjZSZHFmLWlwa1hZcm82SUE4?oc=5"
-   },
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "CHINA",
-   "clue": "Law: Industrial inputs capital goods dominate India\u2019s imports",
+   "answer": "UNION",
+   "clue": "World: Our nation has set new benchmarks for progress ___ Minister Shivraj Chouhan hails PM Modi's",
    "col": 9,
    "direction": "down",
-   "id": "5D",
-   "row": 5,
+   "id": "4D",
+   "row": 3,
    "source": {
-    "published_date": "2026-12-29",
-    "title": "Industrial inputs, capital goods dominate India\u2019s imports from China as economy grows: Govt",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbmZhaGxCbG5oTVlYdDh2NWo2bVpHbnlfNllKZmo5c0lLR1hzQTczUHR0a1lrSVRKVmNtNEcyNjcyaWFKNlVQaUM5ZWYzM1dDT0xWcUJ0dkwtdkk3OUNaSzNhaS1LT3NxUWxBU0Jia21RdTVyUURmLXJvR2VUUDdzeFBJY3d3YzZxOS1EaEhPR1RsbDFTMnB1bERVMllvODJCSk12QmZYaEhMaUYxbUlFazlDbE5CbElmLUQyOVdSVk5Gb2diY0VrWlpSTk5NemctWnBETFNJc3hTdlRXSEt6Q3U1cExGRXYy0gHvAUFVX3lxTFAtN2VGSl90LWowMks0aldpTXQ1cGtkNU9rVnRxZk5YX2RuVlhNWmF6NWlFaVBGNFFmX1A3VTNLMHI0NDdJQkVjT05oTXdmbUpELURWTlBJNlNsZkp4T2lRWTdRaEh2dEZjaU5HRkItTnRzSFpEbzJEVjRnNDVvTXBGdGNqbWlEeVotd1FZT1N3ZVlxYXhkcVQyRWVYc2ZqNmw1RS1lRXhpdk9McVBlT3RZdmNhXzhOZHU1aWdLSW9DNGVySFk4Y1dGZzNpbVZSNFAtcGdNSkhMRmZJT3ExT2VrTkxEXzJHbHo2enp3dU9N?oc=5"
+    "published_date": "2026-12-31",
+    "title": "\u201cOur nation has set new benchmarks for progress\u201d: Union Minister Shivraj Chouhan hails PM Modi's leadership as 2026 draws to a close",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUjFkbUIzQjV1VjJqdUJlOXcyRjBOMU13MnJtbUd1WWNpdHBjYW13M2h6dkNVZTlCbWFYN180aG5WTGVsQVFvUFdzVmZxWHFpNXQxa1FNMHNSTDVJT3FZR0lPWjdZb1pLNUNUNFl1ZE5vbGxGY1ptM0JjSFJUeWMtOXZHNko4LVFFcUEwaE1YUGNVNkc2RE1qUG5ocndTQmE5d05iX3hsR1IyQ3VHaDJPMGNIaW1oTTZkMW5QQXQ4WUFnVGxaXzBLQTdIdmhSOHlDdDJmOGVoN0pWeHI3clRDeUNlSS1Jc09JZVRPUGl2T1VRS3g3dFFWZ3czU243SGIzMWo5TXlfbW9heGxZN1V4ZVA2VzBHT2N5TlhtZzBLN044dVE?oc=5"
    },
    "topic": "current_affairs"
   },
   {
-   "answer": "ENGLISH",
-   "clue": "Hockey: cricket figure could face sexual assault and spiking charges",
-   "col": 1,
+   "answer": "FORMER",
+   "clue": "Law: ___ judge Imtiyaz Lone and prominent political",
+   "col": 2,
+   "direction": "across",
+   "id": "5A",
+   "row": 4,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Former judge Imtiyaz Lone and prominent political and social leader Nilofar Sajad join Apni Party",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeFRKaWNBZG9vM25INll0UkdMNDdlMVlFQWIzNDJKZmgwMmNnWkpqUk1NWWVGVWhZTGcxN293M0lwRm8zZnQxOFY3VGtwTnBhMGN5bzdGSWJXemhsZ3JuM09wbTVhQm1LR1hqdEl4WDdOR0Z6eUdTSWF2SWlVQVc3VlBvRE9YZ3RWaDVBVWxQXzBDdUJLc2E4ZnhwMTVIRVR6OFB0UHVYdVJWMzcwR2hTYXhuZUMzelE1a2JITnJ3SQ?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "FROZEN",
+   "clue": "Album: CHIMNEY TOWN ___ in Time Anime",
+   "col": 2,
+   "direction": "down",
+   "id": "5D",
+   "row": 4,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVVTSFhvUVFsenZ0M0M2a3VHSTQ0WVRFX05fNmt5NXZra2xEVldsU2pFTEd6OGtKcjFIWGRWZXVzcnpQRW8zTVBSOWRpbVIwbkJqcTNFb01FeFdUNlNnWmJYX0FVUjhKZjZCX0dJUXhydmV4SV9RamVPSDVOTVJNV2FNamhwOVRtbmw4czBzdw?oc=5"
+   },
+   "topic": "entertainment"
+  },
+  {
+   "answer": "ARJUN",
+   "clue": "Film: and Atlee\u2019s Raaka\u2019 faces further delays film\u2019s shoot reportedly pushed to May amid VFX",
+   "col": 5,
    "direction": "across",
    "id": "6A",
    "row": 7,
    "source": {
-    "published_date": "2026-12-29",
-    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbmFSdm1JcUhQMXB3TTQyRFhqanNXUk90QnJGZnBYOERMcTh6UjJvYXdDZXlaaE9ZMFU5bW1vOVcxOU8zNWlQUnlnUUI5YTJmaHRhSmJPVkFKQ1VOeVFjZm9VamN3b2M?oc=5"
+    "published_date": "2026-12-31",
+    "title": "Allu Arjun and Atlee\u2019s \u2018Raaka\u2019 faces further delays; film\u2019s shoot reportedly pushed to May 2027 amid VFX",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOanBTSldYeThBT21oNnJodXVTV2dVUWVWSlJnTGE4REZNclJfM25jNmtrWXhzY1hodUFFWmJ5UjUxVGR6QkoyOWZwajl2aDZpUVh2TXN4bFhUMElKT0h5VDZsTEJNMHNSTHZNSThjRl9JaVZzaXhJX0pVYlhyNlN0Xzg4TWtBQy0tWVAzczRpdVk4VWNLcTNQWDVfZTJncmJyeGJ6QmFIR0l3QVhvU3N5bTE3cWw3T2Fnbjh1aFQzTHNzdHFiWmMtNU5yVTh5TXdiSkR5NEstXzBUcUFiaXdQcXVBVDRoTGl2TVF5emg3RDZBemphLThvQkhjVjhBeHJGOG5QUG9HV3pOdXllOVVmS1hMYjRRNlBiVVFJREtOdlJyaThYTzFieXpGSHJZUlHSAbQCQVVfeXFMUFhiZHNrTWwwSkE3LTBkSmpfYkJjVEdjSjJrN0hUellVQWw1QlY1UXkzMUVBUE1UOHdLb1paMEJvYUExRTRHb1lpZ2x0aExJREZwb0QwQWF3VnZLNHFKUjktT0x6MmFLT0hLSTQ4NmJjS2VBd0ZkSkFDRU9yN2RWanpvcUFrcGpQZHVjZXd3UXhsMDFZRko0MGlmZXNySk1BUTcwU1JnazR0a1F3X3ZVQzRMa3VjVEV3Qjl1dHlFbVFhOG95and2R3FFa0pGN2puWk5jd2R4NGlHUmlMdk9vWG8wU2piUFJTOWNhTzNfeEhEVHRmRDI1bUI4b0xMcGpCRy1HMHVsbGV2QXlSUTlKWHV2eWNPbUswVng5U0VsUHAzYVBFbFhiS29aNGQzbmZPOVVOUzA?oc=5"
    },
-   "topic": "sports"
+   "topic": "entertainment"
   },
   {
-   "answer": "EETHA",
-   "clue": "Celebrity: Incredible' padmini kolhapure reviews niece shraddha kapoor's ___",
-   "col": 5,
+   "answer": "ENGLISH",
+   "clue": "Football: cricket warned to expect major finance hit after slump in Indian media rights",
+   "col": 1,
    "direction": "across",
    "id": "7A",
    "row": 9,
    "source": {
-    "published_date": "2026-12-29",
-    "title": "'Incredible': Padmini Kolhapure Reviews Niece Shraddha Kapoor's Eetha, Gives It 5 Stars",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTmszNGxzd3BPV0ZpZzg5X1JoYlJQdjNoTTh3UVFBbmNSMUV3RW8zMlpaYlNmaERESFVXZ2kzU0FNRUdSSXZBODJyWFJZd0N3TERZdDVhdnRXOVkwQ0x0cUJxakFuRVlsNUZwdGt0ZXNscEFqaVk2S0NpRjZjTG9udXhIM3RQTzNzcVpCQUFZZGZZWFhDbm9CZE5mem81cnd5akkxeWh3WjJfZ3oyUzNHckJJeTJDYjMwUERUWUltS0N2UnNF0gHMAUFVX3lxTE54NEVoYzFVZ0dMbW9OYjMxTjB6eGpiMjhQZ3Uyb0FnQ2plRnZJU1JxOVVwM3d4aHF3MkVWaUN0VG9KTTBGRGh3N0UzZTBvZ0UxZERJbHJwNnNYSWFZWmNubWQzNVNFUGQ1RWJ1QmJKNWtCZUhoakh5ZTZnRk1ndFF0OUJ0cm55TUdDd2ZOcjV4czUwRkx5MHFnRlUxd3Z6UUlWbkZTLWd3MEpQTHNkdzJ3YnNFcl9pOUdOWDFHU3M0NndvUjF3clRhMnZndQ?oc=5"
+    "published_date": "2026-12-31",
+    "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3FsZGpTUjg5SU1Rd1hrUzlwYUJrM3lBMWFkaThlZXZ1NXUtUEgzbGpOU3RHTVBFRmhGWG4wU0IxUlpqazAxQjlSY2tIS0EtSTltT20xbzIxQ1lHM1c2NDUyTVdNaFdfcXVHOWxiR0RCeXV2bUhLSWtSR25pTzU3WHgxWnVYT1lBWDZ3TU1EcjB1YnlWdGg2MmNXUnY?oc=5"
    },
-   "topic": "entertainment"
+   "topic": "sports"
   }
  ]
 }
