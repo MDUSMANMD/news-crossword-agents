@@ -1,20 +1,59 @@
+/* The page: onboarding, the five-clue test, the puzzle, tracking, achievements.
+ *
+ * Everything that decides a level or unlocks an achievement is a rule and a
+ * score written in this file. No model is involved here; the creator agent that
+ * writes the puzzles lives in ../crossword/.
+ */
 const SIZE = 9;
+const LEVELS = ["beginner", "mid", "expert"];
+const LEVEL_LABEL = { beginner: "Beginner", mid: "Mid", expert: "Expert" };
+const NEXT_LEVEL = { beginner: "mid", mid: "expert", expert: null };
+const PREV_LEVEL = { beginner: null, mid: "beginner", expert: "mid" };
+const Profile = window.NewsCrosswordProfile;
+
 const state = {
+  level: null,
   puzzle: null,
   words: [],
   byId: {},
   cellWords: {},
+  cells: [],
   selected: null,
   direction: "across",
-  started: 0,
   ticker: null,
   finished: false,
-  revealed: false,
+  track: null,
+  interests: new Set(),
+  test: [],
+  testIndex: 0,
+  testScore: 0,
+  testAnswers: [],
 };
 
 const $ = (sel) => document.querySelector(sel);
+const key = (r, c) => r + "," + c;
 
-function key(r, c) { return r + "," + c; }
+/* ---------------------------------------------------------------- screens */
+
+function show(id) {
+  document.querySelectorAll(".screen").forEach((el) => { el.hidden = el.id !== id; });
+  document.body.dataset.screen = id;
+  const meter = document.querySelector(".meter");
+  if (meter) meter.hidden = id === "screen-onboard" || id === "screen-test";
+  const foot = document.querySelector(".foot");
+  if (foot) foot.hidden = id === "screen-onboard" || id === "screen-test";
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function toast(message) {
+  const el = $("#toast");
+  el.textContent = message;
+  el.classList.add("on");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("on"), 3200);
+}
+
+/* ---------------------------------------------------------------- puzzle helpers */
 
 function cellsFor(word) {
   const out = [];
@@ -43,6 +82,25 @@ function numberCells() {
   return numbers;
 }
 
+function prepareWords(puzzle) {
+  state.puzzle = puzzle;
+  state.words = puzzle.words.map((w) => Object.assign({}, w, { cells: cellsFor(w) }));
+  state.byId = {};
+  state.cellWords = {};
+  state.words.forEach((w) => {
+    state.byId[w.id] = w;
+    w.cells.forEach(([r, c]) => {
+      const k = key(r, c);
+      (state.cellWords[k] = state.cellWords[k] || []).push(w.id);
+    });
+  });
+  return state.words;
+}
+
+function answerLetter(r, c) {
+  return state.puzzle.grid[r][c];
+}
+
 function buildGrid() {
   const grid = state.puzzle.grid;
   const numbers = numberCells();
@@ -68,7 +126,6 @@ function buildGrid() {
         input.autocomplete = "off";
         input.autocapitalize = "characters";
         input.spellcheck = false;
-        input.inputMode = "text";
         input.setAttribute("aria-label", "row " + (r + 1) + " column " + (c + 1));
         input.addEventListener("keydown", onKeyDown);
         input.addEventListener("input", onInput);
@@ -79,298 +136,530 @@ function buildGrid() {
       state.cells.push(cell);
     }
   }
+  buildClues();
 }
 
-function cellAt(r, c) {
-  return state.cells[r * SIZE + c];
-}
+function cellAt(r, c) { return state.cells[r * SIZE + c]; }
 
 function wordAt(r, c, dir) {
   const ids = state.cellWords[key(r, c)] || [];
   return ids.map((id) => state.byId[id]).find((w) => w && w.direction === dir) || null;
 }
 
-function selectWord(word, opts = {}) {
+function buildClues() {
+  const host = $("#clues");
+  host.innerHTML = "";
+  ["across", "down"].forEach((dir) => {
+    const group = state.words.filter((w) => w.direction === dir).sort((a, b) => a.row - b.row || a.col - b.col);
+    const title = document.createElement("h3");
+    title.textContent = dir === "across" ? "Across" : "Down";
+    host.appendChild(title);
+    group.forEach((w) => {
+      const item = document.createElement("button");
+      item.type = "button";
+      item.className = "clue";
+      item.dataset.id = w.id;
+      item.innerHTML = '<span class="clue-num">' + w.id.replace(/[AD]$/, "") + '</span><span class="clue-text">' + w.clue + "</span>";
+      item.addEventListener("click", () => selectWord(w, { scroll: true }));
+      host.appendChild(item);
+    });
+  });
+}
+
+function selectWord(word, opts) {
+  opts = opts || {};
   if (!word) return;
   state.selected = word.id;
   state.direction = word.direction;
-  document.querySelectorAll(".clue").forEach((el) => {
-    el.classList.toggle("active", el.dataset.id === word.id);
-  });
+  if (state.track && !state.track.active_since[word.id]) {
+    state.track.active_since[word.id] = Date.now();
+  }
+  document.querySelectorAll(".clue").forEach((el) => el.classList.toggle("active", el.dataset.id === word.id));
   document.querySelectorAll(".cell").forEach((cell) => cell.classList.remove("active", "inword"));
   word.cells.forEach(([r, c]) => {
     const cell = cellAt(r, c);
     if (cell) cell.classList.add("inword");
   });
-  word.cells.forEach(([r, c]) => {
-    const cell = cellAt(r, c);
-    if (cell) cell.classList.add("active");
-  });
   if (!opts.silent) {
-    const target = word.cells.find(([r, c]) => !cellAt(r, c).querySelector("input").value) || word.cells[0];
-    const input = cellAt(target[0], target[1]).querySelector("input");
-    input.focus({ preventScroll: true });
+    const filled = word.cells.filter(([r, c]) => cellAt(r, c).querySelector("input").value);
+    const target = word.cells.find(([r, c]) => !cellAt(r, c).querySelector("input").value) || word.cells[word.cells.length - 1];
+    const [r, c] = target;
+    const cell = cellAt(r, c);
+    if (cell) {
+      cell.classList.add("active");
+      const input = cell.querySelector("input");
+      input.focus({ preventScroll: true });
+    }
     if (opts.scroll) {
       const rect = $("#grid").getBoundingClientRect();
       if (rect.top < 0 || rect.bottom > window.innerHeight) {
         $("#grid").scrollIntoView({ behavior: "smooth", block: "center" });
       }
     }
+    void filled;
+  } else {
+    word.cells.forEach(([r, c]) => { const cell = cellAt(r, c); if (cell) cell.classList.add("active"); });
   }
+}
+
+function focusCell(r, c) {
+  const cell = cellAt(r, c);
+  if (!cell) return;
+  const input = cell.querySelector("input");
+  if (input) input.focus({ preventScroll: true });
+}
+
+function moveWithinWord(delta) {
+  const word = state.byId[state.selected];
+  if (!word) return;
+  const active = document.activeElement;
+  const cell = active && active.closest ? active.closest(".cell") : null;
+  const index = cell ? word.cells.findIndex(([r, c]) => cellAt(r, c) === cell) : 0;
+  const next = word.cells[Math.max(0, Math.min(word.cells.length - 1, index + delta))];
+  if (next) focusCell(next[0], next[1]);
+}
+
+function moveToCell(dr, dc) {
+  const active = document.activeElement;
+  const cell = active && active.closest ? active.closest(".cell") : null;
+  if (!cell) return;
+  const r = Number(cell.dataset.r) + dr;
+  const c = Number(cell.dataset.c) + dc;
+  if (r < 0 || c < 0 || r >= SIZE || c >= SIZE) return;
+  if (state.puzzle.grid[r][c] === "#") return;
+  const word = wordAt(r, c, state.direction) || wordAt(r, c, state.direction === "across" ? "down" : "across");
+  if (word) selectWord(word, { silent: true });
+  focusCell(r, c);
 }
 
 function onFocus(event) {
-  const cell = event.target.parentElement;
-  const r = +cell.dataset.r, c = +cell.dataset.c;
-  const current = state.byId[state.selected];
-  if (current && current.cells.some(([rr, cc]) => rr === r && cc === c)) return;
-  const word = wordAt(r, c, state.direction) || wordAt(r, c, state.direction === "across" ? "down" : "across");
-  if (word) selectWord(word, { silent: true });
-  startClock();
-}
-
-function move(dr, dc) {
-  const input = document.activeElement;
-  if (!input || input.tagName !== "INPUT") return;
-  const cell = input.parentElement;
-  let r = +cell.dataset.r + dr, c = +cell.dataset.c + dc;
-  while (r >= 0 && r < SIZE && c >= 0 && c < SIZE) {
-    const next = cellAt(r, c);
-    const field = next && next.querySelector("input");
-    if (field) { field.focus(); return; }
-    r += dr; c += dc;
-  }
+  const cell = event.target.closest(".cell");
+  if (!cell) return;
+  const r = Number(cell.dataset.r), c = Number(cell.dataset.c);
+  let word = wordAt(r, c, state.direction) || wordAt(r, c, state.direction === "across" ? "down" : "across");
+  if (!word) return;
+  selectWord(word, { silent: true });
+  cell.classList.add("active");
 }
 
 function onKeyDown(event) {
   const input = event.target;
-  const cell = input.parentElement;
-  const r = +cell.dataset.r, c = +cell.dataset.c;
-  if (event.key === "Backspace") {
-    event.preventDefault();
-    if (input.value) {
-      input.value = "";
-      input.classList.remove("letter-in");
-    } else {
-      const current = state.byId[state.selected];
-      const index = current ? current.cells.findIndex(([rr, cc]) => rr === r && cc === c) : -1;
-      if (index > 0) {
-        const [pr, pc] = current.cells[index - 1];
-        const prev = cellAt(pr, pc).querySelector("input");
-        prev.value = "";
-        prev.focus();
-      }
-    }
-    updateClueStates();
-    return;
-  }
-  if (event.key === "ArrowRight") { event.preventDefault(); move(0, 1); return; }
-  if (event.key === "ArrowLeft") { event.preventDefault(); move(0, -1); return; }
-  if (event.key === "ArrowDown") {
-    event.preventDefault();
-    const down = wordAt(r, c, "down");
-    if (down && state.direction === "across" && !input.value) { selectWord(down); return; }
-    move(1, 0); return;
-  }
-  if (event.key === "ArrowUp") {
-    event.preventDefault();
-    const across = wordAt(r, c, "across");
-    if (across && state.direction === "down" && !input.value) { selectWord(across); return; }
-    move(-1, 0); return;
-  }
-  if (event.key === "Tab") {
-    event.preventDefault();
-    const list = state.words;
-    const i = list.findIndex((w) => w.id === state.selected);
-    selectWord(list[(i + (event.shiftKey ? list.length - 1 : 1)) % list.length], { scroll: true });
-    return;
-  }
-  if (event.key === " ") {
+  const cell = input.closest(".cell");
+  if (!cell) return;
+  const r = Number(cell.dataset.r), c = Number(cell.dataset.c);
+  if (event.key === "ArrowRight") { event.preventDefault(); moveToCell(0, 1); }
+  else if (event.key === "ArrowLeft") { event.preventDefault(); moveToCell(0, -1); }
+  else if (event.key === "ArrowDown") { event.preventDefault(); moveToCell(1, 0); }
+  else if (event.key === "ArrowUp") { event.preventDefault(); moveToCell(-1, 0); }
+  else if (event.key === " ") {
     event.preventDefault();
     const other = wordAt(r, c, state.direction === "across" ? "down" : "across");
-    if (other) selectWord(other);
+    if (other) { selectWord(other, { silent: true }); focusCell(r, c); }
+  } else if (event.key === "Backspace") {
+    if (!input.value) { event.preventDefault(); moveWithinWord(-1); }
+  } else if (event.key === "Enter") {
+    event.preventDefault();
+    moveToCell(1, 0);
+  } else if (/^[a-zA-Z]$/.test(event.key)) {
+    event.preventDefault();
+    input.value = event.key.toUpperCase();
+    recordLetter(r, c, event.key.toUpperCase());
+    afterLetter(r, c);
   }
 }
 
 function onInput(event) {
   const input = event.target;
-  const value = (input.value || "").replace(/[^a-zA-Z]/g, "").slice(-1).toUpperCase();
-  input.value = value;
-  input.classList.remove("letter-in");
-  if (value) {
-    void input.offsetWidth;
-    input.classList.add("letter-in");
-    const cell = input.parentElement;
-    const word = state.byId[state.selected];
-    const index = word.cells.findIndex(([r, c]) => r === +cell.dataset.r && c === +cell.dataset.c);
-    const next = word.cells.slice(index + 1).find(([r, c]) => !cellAt(r, c).querySelector("input").value);
-    if (next) cellAt(next[0], next[1]).querySelector("input").focus();
+  const cell = input.closest(".cell");
+  if (!cell) return;
+  const r = Number(cell.dataset.r), c = Number(cell.dataset.c);
+  const letter = (input.value || "").slice(-1).toUpperCase();
+  input.value = letter;
+  if (letter) {
+    recordLetter(r, c, letter);
+    afterLetter(r, c);
   }
-  startClock();
-  updateClueStates();
-  checkFinished();
 }
 
-function wordValue(word) {
-  return word.cells.map(([r, c]) => cellAt(r, c).querySelector("input").value).join("");
+function recordLetter(r, c, letter) {
+  if (!state.track) return;
+  if (letter !== answerLetter(r, c)) {
+    state.track.wrong += 1;
+    cellAt(r, c).classList.add("bad");
+    setTimeout(() => cellAt(r, c).classList.remove("bad"), 420);
+  } else {
+    cellAt(r, c).classList.remove("bad");
+  }
+  updateProgress();
 }
 
-function updateClueStates() {
-  state.words.forEach((word) => {
-    const el = document.querySelector('.clue[data-id="' + word.id + '"]');
-    if (!el) return;
-    el.classList.toggle("done", wordValue(word) === word.answer);
+function afterLetter(r, c) {
+  checkWordSolved();
+  const word = state.byId[state.selected];
+  if (word) {
+    const idx = word.cells.findIndex(([rr, cc]) => rr === r && cc === c);
+    if (idx >= 0 && idx < word.cells.length - 1) {
+      const next = word.cells[idx + 1];
+      focusCell(next[0], next[1]);
+    }
+  }
+  updateProgress();
+  checkComplete();
+}
+
+function wordLetters(word) {
+  return word.cells.map(([r, c]) => {
+    const input = cellAt(r, c).querySelector("input");
+    return (input.value || "").toUpperCase();
   });
 }
+
+function wordIsRight(word) {
+  return wordLetters(word).join("") === word.answer;
+}
+
+function checkWordSolved() {
+  state.words.forEach((w) => {
+    const clue = document.querySelector('.clue[data-id="' + w.id + '"]');
+    if (!clue) return;
+    if (wordIsRight(w)) {
+      clue.classList.add("solved");
+      if (state.track && state.track.active_since[w.id]) {
+        state.track.time_per_clue[w.id] = Date.now() - state.track.active_since[w.id];
+        delete state.track.active_since[w.id];
+      }
+      if (state.track && !state.track.first_solve_ms) {
+        state.track.first_solve_ms = Date.now() - state.track.started_ms;
+        if (Profile.unlock("first-word", "First word in the grid")) toast("Achievement: first word");
+      }
+    } else {
+      clue.classList.remove("solved");
+    }
+  });
+}
+
+function updateProgress() {
+  const total = state.words.reduce((n, w) => n + w.cells.length, 0);
+  const solved = state.words.filter(wordIsRight).reduce((n, w) => n + w.cells.length, 0);
+  const bar = $("#progress");
+  if (bar) bar.style.width = (total ? Math.round((solved / total) * 100) : 0) + "%";
+}
+
+function checkComplete() {
+  if (state.finished) return;
+  if (state.words.every(wordIsRight)) finishPuzzle();
+}
+
+/* ---------------------------------------------------------------- timer */
 
 function startClock() {
-  if (state.started || state.finished) return;
-  state.started = Date.now();
-  state.ticker = setInterval(paintClock, 500);
-  paintClock();
+  stopClock();
+  state.ticker = setInterval(() => {
+    const ms = state.track ? Date.now() - state.track.started_ms : 0;
+    $("#clock").textContent = mmss(ms);
+  }, 500);
+  $("#clock").textContent = "00:00";
 }
 
-function paintClock() {
-  const ms = state.started ? Date.now() - state.started : 0;
+function stopClock() {
+  if (state.ticker) clearInterval(state.ticker);
+  state.ticker = null;
+}
+
+function mmss(ms) {
   const total = Math.floor(ms / 1000);
-  const mm = String(Math.floor(total / 60)).padStart(2, "0");
-  const ss = String(total % 60).padStart(2, "0");
-  $("#clock").textContent = mm + ":" + ss;
+  const m = String(Math.floor(total / 60)).padStart(2, "0");
+  const s = String(total % 60).padStart(2, "0");
+  return m + ":" + s;
 }
 
-function checkFinished() {
-  if (state.finished) return;
-  const complete = state.words.every((word) => wordValue(word) === word.answer);
-  if (!complete) return;
-  state.finished = true;
-  clearInterval(state.ticker);
-  paintClock();
-  $("#grid").classList.add("solved");
-  const banner = $("#banner");
-  banner.textContent = (state.revealed ? "Completed" : "Solved") + " in " + $("#clock").textContent;
-  banner.classList.add("show");
+/* ---------------------------------------------------------------- puzzle lifecycle */
+
+async function fetchJSON(url) {
+  const res = await fetch(url, { cache: "no-store" });
+  if (!res.ok) throw new Error(url + " " + res.status);
+  return res.json();
 }
 
-function checkAnswers() {
-  let wrong = 0;
-  state.words.forEach((word) => {
-    word.cells.forEach(([r, c], i) => {
-      const input = cellAt(r, c).querySelector("input");
-      if (input.value && input.value !== word.answer[i]) {
-        input.parentElement.classList.add("wrong");
-        wrong += 1;
-      }
-    });
-  });
-  setTimeout(() => document.querySelectorAll(".cell.wrong").forEach((el) => el.classList.remove("wrong")), 1400);
-  $("#banner").textContent = wrong ? wrong + " letter" + (wrong === 1 ? "" : "s") + " to fix" : "All filled letters are right";
-  $("#banner").classList.add("show");
-  setTimeout(() => { if (!state.finished) $("#banner").classList.remove("show"); }, 2200);
-}
-
-function revealWord() {
-  const word = state.byId[state.selected];
-  if (!word) return;
-  state.revealed = true;
-  word.cells.forEach(([r, c], i) => {
-    const input = cellAt(r, c).querySelector("input");
-    input.value = word.answer[i];
-    input.classList.remove("letter-in");
-    void input.offsetWidth;
-    input.classList.add("letter-in");
-  });
-  updateClueStates();
-  checkFinished();
-}
-
-function clearAll() {
-  document.querySelectorAll(".cell input").forEach((input) => { input.value = ""; });
+async function startPlay(level) {
+  state.level = level;
   state.finished = false;
-  state.revealed = false;
-  $("#grid").classList.remove("solved");
-  $("#banner").classList.remove("show");
-  updateClueStates();
-}
-
-function renderClues() {
-  const across = state.words.filter((w) => w.direction === "across");
-  const down = state.words.filter((w) => w.direction === "down");
-  const list = (title, words) => {
-    const section = document.createElement("section");
-    const h = document.createElement("h2");
-    h.textContent = title;
-    section.appendChild(h);
-    words.forEach((word) => {
-      const el = document.createElement("div");
-      el.className = "clue";
-      el.dataset.id = word.id;
-      const n = word.id.replace(/[AD]$/, "");
-      el.innerHTML = '<span class="n">' + n + "</span><span>" + word.clue + "</span>";
-      el.addEventListener("click", () => selectWord(word, { scroll: true }));
-      section.appendChild(el);
-    });
-    return section;
+  const puzzle = await fetchJSON("puzzles/" + level + ".json");
+  prepareWords(puzzle);
+  $("#date").textContent = new Date(puzzle.news_date + "T00:00:00").toLocaleDateString(undefined, {
+    weekday: "long", day: "numeric", month: "long", year: "numeric",
+  });
+  $("#level-name").textContent = LEVEL_LABEL[level];
+  $("#level-chip").hidden = false;
+  $("#banner").textContent = "";
+  $("#banner").classList.remove("on");
+  buildGrid();
+  renderSources();
+  state.track = {
+    started_at: new Date().toISOString(),
+    started_ms: Date.now(),
+    active_since: {},
+    time_per_clue: {},
+    wrong: 0,
+    hints: 0,
+    abandoned: [],
+    checks: 0,
+    first_solve_ms: null,
   };
-  const holder = $("#clues");
-  holder.innerHTML = "";
-  holder.appendChild(list("Across", across));
-  holder.appendChild(list("Down", down));
+  state.selected = state.words[0] ? state.words[0].id : null;
+  show("screen-play");
+  startClock();
+  updateProgress();
+  if (state.words[0]) selectWord(state.words[0], { silent: true });
 }
 
 function renderSources() {
-  const seen = new Set();
-  const items = [];
-  state.words.forEach((word) => {
-    const src = word.source;
-    if (!src || !src.url || seen.has(src.url)) return;
-    seen.add(src.url);
-    items.push('<li><a href="' + src.url + '" target="_blank" rel="noopener">' + (src.title || src.url) + "</a></li>");
+  const host = $("#sources");
+  host.innerHTML = "";
+  state.words.forEach((w) => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = w.source.url;
+    a.target = "_blank";
+    a.rel = "noreferrer noopener";
+    a.textContent = w.answer + " — " + w.source.title;
+    li.appendChild(a);
+    host.appendChild(li);
   });
-  $("#sources").innerHTML = items.join("");
 }
+
+function finishPuzzle() {
+  state.finished = true;
+  stopClock();
+  const ms = Date.now() - state.track.started_ms;
+  Object.keys(state.track.active_since).forEach((id) => {
+    state.track.time_per_clue[id] = Date.now() - state.track.active_since[id];
+    delete state.track.active_since[id];
+  });
+  const solved = state.words.filter(wordIsRight).length;
+  const total = state.words.length;
+  const entry = {
+    puzzle_id: state.puzzle.puzzle_id,
+    level: state.level,
+    news_date: state.puzzle.news_date,
+    started_at: state.track.started_at,
+    finished_at: new Date().toISOString(),
+    duration_ms: ms,
+    solved: solved,
+    total: total,
+    completion: Number((solved / total).toFixed(3)),
+    wrong_letters: state.track.wrong,
+    hints_used: state.track.hints,
+    checks_used: state.track.checks,
+    clues_abandoned: state.track.abandoned.length,
+    time_per_clue_ms: state.track.time_per_clue,
+  };
+  Profile.record(entry);
+  Profile.unlock("grid-complete", "Filled a whole grid");
+  if (state.track.hints === 0) Profile.unlock("no-hints", "Finished without a hint");
+  if (state.track.wrong === 0) Profile.unlock("clean-letters", "Finished with no wrong letters");
+  if (ms < 180000) Profile.unlock("quick-solve", "Finished under three minutes");
+
+  $("#banner").textContent = "Grid complete in " + mmss(ms);
+  $("#banner").classList.add("on");
+  renderDone(entry);
+}
+
+function renderDone(entry) {
+  const profile = Profile.get();
+  $("#done-title").textContent = "You filled the grid.";
+  $("#done-eyebrow").textContent = LEVEL_LABEL[state.level] + " puzzle, " + entry.news_date;
+  const stats = [
+    ["Time", mmss(entry.duration_ms)],
+    ["Words solved", entry.solved + " of " + entry.total],
+    ["Wrong letters", String(entry.wrong_letters)],
+    ["Hints used", String(entry.hints_used)],
+    ["Clues abandoned", String(entry.clues_abandoned)],
+    ["Puzzles on record", String(profile.totals.puzzles)],
+  ];
+  $("#done-stats").innerHTML = stats.map(([k, v]) =>
+    '<div class="stat"><span class="stat-k">' + k + '</span><span class="stat-v">' + v + "</span></div>").join("");
+  $("#done-achievements").innerHTML = profile.achievements.slice(-4).map((a) =>
+    '<span class="badge">' + a.label + "</span>").join("");
+
+  const next = NEXT_LEVEL[state.level];
+  const up = next && entry.solved >= 7 && entry.hints_used <= 1;
+  const down = PREV_LEVEL[state.level] && entry.solved <= 4 && entry.hints_used >= 2;
+  const button = $("#next-level");
+  if (up) {
+    button.hidden = false;
+    button.textContent = "Move up to " + LEVEL_LABEL[next];
+    button.dataset.level = next;
+    Profile.unlock("level-up", "Moved up a level");
+    $("#done-note").textContent = "Seven or more of eight with at most one hint: the next puzzle is set a level higher.";
+  } else if (down) {
+    button.hidden = false;
+    button.textContent = "Try " + LEVEL_LABEL[PREV_LEVEL[state.level]] + " instead";
+    button.dataset.level = PREV_LEVEL[state.level];
+    $("#done-note").textContent = "Four or fewer solved with hints used: the next puzzle is set a level lower.";
+  } else {
+    button.hidden = true;
+    button.dataset.level = "";
+    $("#done-note").textContent = "Inside the band: stay at " + LEVEL_LABEL[state.level] + ".";
+  }
+  show("screen-done");
+}
+
+/* ---------------------------------------------------------------- onboarding */
+
+function renderInterests() {
+  document.querySelectorAll(".interest").forEach((chip) => {
+    chip.classList.toggle("on", state.interests.has(chip.dataset.topic));
+  });
+  $("#to-test").disabled = state.interests.size === 0;
+  $("#interest-hint").textContent = state.interests.size
+    ? "Saved. The clue writer leans on these sections."
+    : "Pick at least one.";
+}
+
+function bindOnboarding() {
+  document.querySelectorAll(".interest").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const topic = chip.dataset.topic;
+      if (state.interests.has(topic)) state.interests.delete(topic);
+      else state.interests.add(topic);
+      renderInterests();
+    });
+  });
+  $("#to-test").addEventListener("click", async () => {
+    Profile.update((p) => {
+      p.player.interests = Array.from(state.interests);
+    });
+    await startTest();
+  });
+}
+
+async function startTest() {
+  const data = await fetchJSON("test.json");
+  state.test = data.questions;
+  state.testIndex = 0;
+  state.testScore = 0;
+  state.testAnswers = [];
+  show("screen-test");
+  renderTest();
+}
+
+function renderTest() {
+  const q = state.test[state.testIndex];
+  if (!q) return;
+  $("#test-count").textContent = (state.testIndex + 1) + " of " + state.test.length;
+  $("#test-clue").textContent = q.clue;
+  const host = $("#test-options");
+  host.innerHTML = "";
+  q.options.forEach((option) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "option";
+    b.textContent = option;
+    b.addEventListener("click", () => answerTest(option));
+    host.appendChild(b);
+  });
+}
+
+function answerTest(option) {
+  const q = state.test[state.testIndex];
+  const right = option === q.answer;
+  if (right) state.testScore += 1;
+  state.testAnswers.push({ clue: q.clue, answer: q.answer, picked: option, right: right });
+  state.testIndex += 1;
+  if (state.testIndex < state.test.length) {
+    renderTest();
+  } else {
+    finishTest();
+  }
+}
+
+function levelForScore(score) {
+  if (score >= 4) return "expert";
+  if (score >= 2) return "mid";
+  return "beginner";
+}
+
+function finishTest() {
+  const level = levelForScore(state.testScore);
+  Profile.update((p) => {
+    p.player.onboarded = true;
+    p.player.level = level;
+    p.player.level_set_at = new Date().toISOString();
+    p.player.test = { score: state.testScore, of: state.test.length, answers: state.testAnswers };
+  });
+  Profile.unlock("test-passed", "Set a level with the five-clue test");
+  toast("Test score " + state.testScore + "/5: " + LEVEL_LABEL[level]);
+  startPlay(level);
+}
+
+/* ---------------------------------------------------------------- boot */
 
 async function boot() {
-  const response = await fetch("puzzle.json", { cache: "no-store" });
-  state.puzzle = await response.json();
-  state.words = state.puzzle.words.map((word) => Object.assign({}, word, { cells: cellsFor(word) }));
-  state.byId = {};
-  state.cellWords = {};
-  state.words.forEach((word) => {
-    state.byId[word.id] = word;
-    word.cells.forEach(([r, c]) => {
-      const k = key(r, c);
-      state.cellWords[k] = state.cellWords[k] || [];
-      state.cellWords[k].push(word.id);
+  bindOnboarding();
+  $("#check").addEventListener("click", () => {
+    if (state.track) state.track.checks += 1;
+    state.words.forEach((w) => {
+      w.cells.forEach(([r, c]) => {
+        const input = cellAt(r, c).querySelector("input");
+        if (input.value && input.value.toUpperCase() !== answerLetter(r, c)) cellAt(r, c).classList.add("bad");
+      });
     });
+    setTimeout(() => document.querySelectorAll(".cell.bad").forEach((c) => c.classList.remove("bad")), 900);
   });
-  const date = new Date(state.puzzle.news_date + "T00:00:00");
-  $("#date").textContent = date.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-  buildGrid();
-  renderClues();
-  renderSources();
-  selectWord(state.words[0], { silent: true });
-  document.querySelectorAll(".cell").forEach((cell) => {
-    cell.addEventListener("click", () => {
-      const r = +cell.dataset.r, c = +cell.dataset.c;
-      const current = state.byId[state.selected];
-      const other = wordAt(r, c, state.direction === "across" ? "down" : "across");
-      if (current && current.cells.some(([rr, cc]) => rr === r && cc === c) && other) {
-        selectWord(other);
-        return;
-      }
-      const word = wordAt(r, c, state.direction) || other;
-      if (word) selectWord(word);
+  $("#reveal").addEventListener("click", () => {
+    const word = state.byId[state.selected];
+    if (!word) return;
+    state.track.hints += 1;
+    state.track.abandoned.push(word.id);
+    word.cells.forEach(([r, c], i) => {
+      const input = cellAt(r, c).querySelector("input");
+      input.value = word.answer[i];
     });
+    checkWordSolved();
+    updateProgress();
+    checkComplete();
   });
-  if (typeof window.startIntro === "function") {
-    window.startIntro(state.puzzle, state.words, () => {});
+  $("#clear").addEventListener("click", () => {
+    state.words.forEach((w) => w.cells.forEach(([r, c]) => { cellAt(r, c).querySelector("input").value = ""; }));
+    updateProgress();
+  });
+  $("#again").addEventListener("click", () => startPlay(state.level));
+  $("#next-level").addEventListener("click", (event) => {
+    const level = event.currentTarget.dataset.level;
+    if (!level) return;
+    Profile.update((p) => { p.player.level = level; p.player.level_set_at = new Date().toISOString(); });
+    startPlay(level);
+  });
+  $("#export").addEventListener("click", () => {
+    const blob = new Blob([Profile.exportJSON()], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "news-crossword-profile.json";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  });
+
+  const profile = Profile.get();
+  if (profile.player.onboarded && profile.player.level) {
+    startPlay(profile.player.level);
+    return;
   }
-  $("#check").addEventListener("click", checkAnswers);
-  $("#reveal").addEventListener("click", revealWord);
-  $("#clear").addEventListener("click", clearAll);
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" && document.activeElement.tagName === "INPUT") event.preventDefault();
+  const introPuzzle = await fetchJSON("puzzles/beginner.json");
+  prepareWords(introPuzzle);
+  const words = state.words;
+  window.startIntro(introPuzzle, words, () => {
+    state.interests = new Set();
+    renderInterests();
+    show("screen-onboard");
   });
 }
 
-boot();
+document.addEventListener("DOMContentLoaded", () => {
+  boot().catch((err) => {
+    console.error(err);
+    const banner = $("#banner");
+    if (banner) { banner.textContent = "Could not load the puzzle: " + err.message; banner.classList.add("on"); }
+  });
+});
