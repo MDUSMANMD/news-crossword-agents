@@ -7,6 +7,7 @@ Each level takes a different day of news, so the page never serves the same
 words twice. Also writes docs/test.json: the five clues the onboarding test
 uses, with four options each.
 """
+import argparse
 import json
 import os
 import random
@@ -44,18 +45,24 @@ def build_test(corpus, puzzle, rng):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--day", help="use this one day's news for all three levels")
+    args = parser.parse_args()
+    days = dict(DAYS)
+    if args.day:
+        days = {level: args.day for level in DAYS}
     out_dir = os.path.join(ROOT, "docs", "puzzles")
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random("levels-v1")
     test = None
     summary = []
-    for level, day in DAYS.items():
+    for level, day in days.items():
         corpus = news.load_day(day, cache_dir=os.path.join(ROOT, "data", "news"))
         maker = creator_mod.Creator(difficulty=level)
         puzzle = maker.make_puzzle(day, corpus, f"level-{level}")
         puzzle["level"] = level
         puzzle["difficulty"] = dict(creator_mod.DIFFICULTY[level])
-        puzzle["generated_by"] = "tools/make_levels.py"
+        puzzle["generated_by"] = "tools/make_levels.py" + (" --day" if args.day else "")
         answers = {w["id"]: w["answer"] for w in puzzle["words"]}
         board = view.puzzle_view(puzzle)
         puzzle["plays"] = [player.Player(corpus, persona).play(
