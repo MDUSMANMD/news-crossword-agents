@@ -19,6 +19,15 @@ python check_puzzle.py puzzles/final-*.json
 python tools/make_levels.py        # rebuild the three puzzles the web page serves
 ```
 
+To reproduce the five rounds in this repo exactly, start from an empty state (the
+committed `state/` is the creator *after* those rounds, so a plain run continues
+from round 6):
+
+```bash
+rm -rf state runs improvement_log.json improvement_log.md
+python run_loop.py --dates 2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30
+```
+
 `run_loop.py` writes `state/creator_state.json` (what the creator believes after
 each round), `improvement_log.json` and `improvement_log.md` (one entry per round)
 and `runs/round-N.json` (each puzzle with how the personas played it).
