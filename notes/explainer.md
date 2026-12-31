@@ -51,11 +51,12 @@ numbers: how often a name must appear in headlines before a skimming reader keep
 it, how much of the source sentence to keep in the clue, and how far above the
 target to aim. That is the whole update rule, and every move is printed in the log.
 
-**6. What the numbers say.** Round 1: 2, 2, 3 of 8. Round 2: 6, 5, 7. Round 3:
-5, 6, 5. Round 4: 4, 6, 4. Round 5: 2, 3, 3. Read that honestly: it fixed a
-too-hard first version within two rounds and held the band on days with enough
-news, and it fell back on the last day because that day's news was half the size.
-The log says why in the same row.
+**6. What the numbers say.** Round 1: 1, 3, 4 of 8. Round 2: 6, 4, 5. Round 3:
+6, 6, 5. Round 4: 6, 5, 5. Round 5: 5, 6, 4. Read that honestly: the first
+version was too hard, one round of play results fixed most of it, and the last
+three rounds sit at or just under the 5-6 target. When one round earlier had
+fallen to 2/3/3 the cause was that day's news being half the size, and the fix
+was more sources per day, not an easier puzzle.
 
 ## Questions you should expect, and the short answers
 
@@ -66,9 +67,12 @@ with three numbers different.
 **"Why is the player not an LLM?"** Because then I could not tell whether the
 puzzle got better or the player did. The player is frozen; only the creator moves.
 
-**"What would you do with more time?"** More news per day. The ceiling in round 5
-is the supply of names that appear in several headlines that day, not the update
-rule. More sources per day is the fix, and it is a data problem, not a logic one.
+**"What would you do with more time?"** More news per day, which is what already
+fixed the worst round: one search per topic gave the thinnest day 52 sports
+headlines and the puzzle could not be made fair, so I widened it to ten searches
+per topic and every day came back to about 100. Next would be more free sources
+still, and a second digest for sport and entertainment, which only have article
+text on days when the current-events page covers them.
 
 **"Where is your player unlike a real person?"** It has no crossword conventions,
 it never guesses from half-knowledge, it cannot use the clue's grammar, and it
