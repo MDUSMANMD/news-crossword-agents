@@ -6,6 +6,10 @@ from nothing but the play results.
 
 Python 3.9+, standard library only. No API keys, no database, no paid services.
 
+Play it in a browser: https://mdusmanmd.github.io/news-crossword-agents/ (the
+page in `docs/` loads `docs/puzzle.json`, so dropping in another puzzle file is
+all it takes to play a different day).
+
 ## Run it
 
 ```bash
