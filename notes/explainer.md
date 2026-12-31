@@ -8,86 +8,116 @@ Written for the 30-minute call. Everything here matches the code in this repo.
 python run_loop.py        # 5 rounds, ~1 min, needs internet for the news
 python run_final.py       # the 3 puzzles you send
 python check_puzzle.py puzzles/final-*.json    # the employer's checker, all PASS
+python tools/make_levels.py                    # the three puzzles the web page serves
 ```
 
 The first command prints one line per round:
 
 ```
-round 1 2026-12-26: sports_fan=2, entertainment_fan=2, current_affairs_fan=3
+round 1 2026-12-26: sports_fan=1, entertainment_fan=3, current_affairs_fan=4
+round 2 2026-12-27: sports_fan=6, entertainment_fan=4, current_affairs_fan=5
+...
 ```
 
 That is the whole demo. Open `improvement_log.md` next to it.
+
+The page is at https://mdusmanmd.github.io/news-crossword-agents/ and needs no
+server: it is static files in `docs/`.
 
 ## What to say, in order
 
 **1. What the thing does.** One day of news in, one 9x9 crossword out: eight
 words that cross each other, each clued from the story it came from. Then three
 simulated readers play it, and the maker of the puzzle reads their scores and
-changes how it makes the next one.
+changes how it makes the next one. On the web page a real person plays the same
+kind of puzzle, and the page keeps a profile of how they play.
 
-**2. Where the news comes from.** Two free sources, both asked for a specific
-date: Google News results for that day, and that day's Wikipedia current-events
-page, which also links the news article behind each line. Every clue in every
-puzzle carries the article it came from, and the file format records it.
+**2. Where the news comes from.** Three free sources, all asked for a specific
+date. The papers' own feeds (The Hindu, Hindustan Times, NDTV) give the day's
+stories as the day happens. Google News search with `after:`/`before:` reaches
+back to an exact past day, which is what makes a re-run reproducible. The day's
+Wikipedia current-events page adds one sentence per story with the article it
+cites, and that article's text is fetched where the publisher allows it.
+
+Say the honest part too: the paper feeds only carry the last day or so, which is
+why the other two sources exist, and why a run for an old date leans on the
+cached pull in `data/news/<date>.json`.
 
 **3. How a puzzle gets built.** The code pulls the day's names out of those
-headlines and articles, keeps the ones that behave like names (always capitalised,
-never a piece of a longer name), and then fits eight of them into a board shape so
-the crossing letters agree. The board shapes are pre-computed and checked against
-the same rules `check_puzzle.py` uses, so a finished puzzle cannot fail the
-checker. The clue is the source sentence with the answer taken out and a category
-word in front.
+headlines and articles, keeps the ones that behave like names (always
+capitalised, never a piece of a longer name), and fits eight of them into a board
+shape so the crossing letters agree. The board shapes are pre-computed and
+checked against the same rules `check_puzzle.py` uses, so a finished puzzle
+cannot fail the checker. The clue is the source sentence with the answer taken
+out and a blank left where it was: "Tennis: Jakub Mensik joins Jessica Pegula in
+swapping ___ for Asics on the tennis court".
 
-**4. How a persona plays.** Each one gets the board, the clue and the letters
-already filled in. It finds the story the clue is talking about, then takes the
-word in that story that the clue left out. It never sees an answer, and after
-each guess it only learns right or wrong. The three differ in two ways: which
-section they read in full (sports, entertainment, current affairs), and how many
-misses in a row they tolerate (3, 4, 6).
+**4. The loop, which is the actual point.** After each puzzle the three personas
+play it. Each one reads its own section in full and skims the rest, so they
+remember different things. The creator compares what each solved with what it
+predicted, and with the 5-6 target from the brief, then changes three settings:
+how much of the story a clue keeps, how strongly it prefers words that were in
+headlines, and how many times a name must appear before a skimming reader keeps
+it. No prompts and no code are touched between rounds. The log prints the
+settings before and after every round, so you can read the movement instead of
+taking it on trust.
 
-**5. How it improves.** The creator predicts how many words each persona will
-know. After the round it compares the prediction with the score, and moves three
-numbers: how often a name must appear in headlines before a skimming reader keeps
-it, how much of the source sentence to keep in the clue, and how far above the
-target to aim. That is the whole update rule, and every move is printed in the log.
+**5. What improved and what did not.** The first round was 1/3/4 of 8. The second
+was 6/4/5, and rounds three to five held at or just under the target: 6/6/5,
+6/5/5, 5/6/4. Say plainly that the first round is bad and that the log explains
+why: the creator had no idea how much of a story a skimming reader keeps, so it
+aimed too high.
 
-**6. What the numbers say.** Round 1: 1, 3, 4 of 8. Round 2: 6, 4, 5. Round 3:
-6, 6, 5. Round 4: 6, 5, 5. Round 5: 5, 6, 4. Read that honestly: the first
-version was too hard, one round of play results fixed most of it, and the last
-three rounds sit at or just under the 5-6 target. When one round earlier had
-fallen to 2/3/3 the cause was that day's news being half the size, and the fix
-was more sources per day, not an easier puzzle.
+**6. The web page.** Four things, all of them rules written in `docs/app.js`:
 
-## Questions you should expect, and the short answers
+* Onboarding: pick the sections you follow, then five real clues with four
+  options each. The score sets the level (0-1 beginner, 2-3 mid, 4-5 expert).
+* Three levels: three settings on the same creator, each with its own puzzle
+  from a different day.
+* Achievements and the adaptive step: seven or more of eight with at most one
+  hint offers the next level up; four or fewer with two or more hints offers the
+  level below.
+* Tracking: time per clue, wrong letters, hints, checks, clues abandoned and
+  completion, saved in a profile that survives a reload and can be downloaded.
 
-**"Is the improvement real or is it luck?"** The settings change in the log and
-the next round's scores follow the change. Round 1 is the same code as round 2
-with three numbers different.
+**7. The profile is reusable.** It is one JSON document in `localStorage` under
+`news-crossword.profile.v1`, schema `news-crossword.player/1`, readable by any
+other page on the same origin through `window.NewsCrosswordProfile.get()`, and
+downloadable as a file for a game on another origin. The README has the full
+schema. The point: the same player record can drive another game's difficulty.
 
-**"Why is the player not an LLM?"** Because then I could not tell whether the
-puzzle got better or the player did. The player is frozen; only the creator moves.
+**8. What is not AI, said out loud.** There is no language model in this repo and
+no API key. The level is a lookup on the test score. The achievements are
+conditions like `hints === 0`. The adaptive step is a threshold. The creator's
+learning is three numbers nudged by a comparison in `crossword/loop.py`. The
+personas are keyword matching, not readers. What is agent-like is the shape:
+a creator that writes puzzles, players that try them, and a loop that changes
+the creator from the results. Say it before they ask.
 
-**"What would you do with more time?"** More news per day, which is what already
-fixed the worst round: one search per topic gave the thinnest day 52 sports
-headlines and the puzzle could not be made fair, so I widened it to ten searches
-per topic and every day came back to about 100. Next would be more free sources
-still, and a second digest for sport and entertainment, which only have article
-text on days when the current-events page covers them.
+## Questions they will probably ask
 
-**"Where is your player unlike a real person?"** It has no crossword conventions,
-it never guesses from half-knowledge, it cannot use the clue's grammar, and it
-either knows a name or does not. That is why it needs 6-7 known words to solve
-5-6, where a person would manage from fewer.
+**"Is the clue generation a model?"** No. The clue is the source sentence with
+the answer removed and a blank in its place, with the headline's title case
+dropped and a category word in front. The category word comes from a fixed list
+per section.
 
-**"Why these three numbers?"** They are the only things the play results can
-speak to: how famous a name is, how much the clue gives away, and how hard the
-creator should aim. Anything else I would have been tuning by hand, which the
-brief rules out.
+**"Why are the answers mostly names?"** Because the creator prefers words that
+are capitalised nearly every time they appear; names are what a reader carries
+away from a day of news. The filter is in `_pool_index`, and it falls back to no
+filter on a thin day.
 
-## If they ask you to change something live
+**"Is the same puzzle generated twice?"** Same day and same round, yes: the
+random seed is `f"{day}-{round}"`, so a run repeats exactly. Remove one headline
+from the day's file and seven of the eight answers change, which shows the words
+come from the news, not from a list.
 
-- More rounds: `python run_loop.py --rounds 8` (takes the last 8 days).
-- Different days: `python run_loop.py --dates 2027-01-01,2027-01-02,...`
-- Start from scratch: delete `state/creator_state.json` and run the loop again.
-- One puzzle by hand: `python -c "from crossword import creator, news; ..."` — or
-  just read `runs/round-N.json`, which holds every puzzle with its plays.
+**"What happens if a day is thin?"** The creator widens its word filter and can
+still fill a board; if a day has nothing usable, `run_final.py` fails loudly
+rather than shipping a bad puzzle.
+
+## If something breaks on the call
+
+* `python run_loop.py` needs internet for the news on the first run of a day;
+  after that `data/news/<date>.json` is used.
+* The page is static; if the live URL is slow, open `docs/index.html` locally
+  with `python -m http.server` from the repo root and go to `/docs/`.
