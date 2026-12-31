@@ -47,7 +47,7 @@
    "row": 2,
    "col": 3,
    "answer": "TRUMP",
-   "clue": "Economy: Plans Ban on Transfer of Looted\u2019 Welfare Money to Somalia",
+   "clue": "Economy: ___ Plans Ban on Transfer of Looted\u2019 Welfare Money to Somalia",
    "topic": "current_affairs",
    "source": {
     "title": "Trump Plans Ban on Transfer of \u2018Looted\u2019 Welfare Money to Somalia",
@@ -89,7 +89,7 @@
    "row": 6,
    "col": 8,
    "answer": "MANN",
-   "clue": "Tech: Ki Baat PM Modi says India's economy grew nearly in crore people lifted out of poverty",
+   "clue": "Tech: ___ Ki Baat PM Modi says India's economy grew nearly in crore people lifted out of poverty",
    "topic": "current_affairs",
    "source": {
     "title": "'Economy has performed exceedingly well': Top quotes from PM Modi's last 'Mann Ki Baat' of 2026",
