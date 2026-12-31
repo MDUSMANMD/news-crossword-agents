@@ -1,9 +1,12 @@
 """Collect one day of news.
 
-Two free sources, both keyed by date and both fetched over plain HTTPS:
+Free sources, all fetched over plain HTTPS and all keyed by date:
 
+* The papers' own feeds (The Hindu, Hindustan Times, NDTV) for each section.
+  These are the daily pull: run it today and you get today's paper. They only
+  carry the last day or so, which is why the next source exists.
 * Google News search results for a topic, restricted to one day with the
-  after:/before: operators. Gives real headlines, publishers and dates.
+  after:/before: operators. This is what reaches back to an exact past day.
 * The English Wikipedia current-events page for the day. Gives one sentence per
   story with the news article it cites, and the article text is fetched from
   that citation where the publisher allows it.
@@ -12,6 +15,7 @@ Everything is cached under data/news/<date>.json so a run can be repeated, or
 made offline, without touching the network.
 """
 import datetime
+import html
 import gzip
 import json
 import os
@@ -93,16 +97,86 @@ def _rss_items(xml):
             m = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", chunk, re.S)
             return m.group(1) if m else ""
         title = field("title")
+        title = re.sub(r"^\s*<!\[CDATA\[(.*?)\]\]>\s*$", r"\1", title, flags=re.S)
         source = re.sub(r"<[^>]+>", "", field("source"))
         if source and title.endswith(" - " + source):
             title = title[: -len(source) - 3]
         out.append({
-            "title": re.sub(r"\s+", " ", title).strip(),
+            "title": html.unescape(re.sub(r"\s+", " ", title)).strip(),
             "link": field("link").strip(),
             "published": field("pubDate").strip(),
             "publisher": re.sub(r"<[^>]+>", "", source).strip(),
         })
     return out
+
+
+# Real newspaper feeds, one per section. These carry the last day or so, which is
+# what makes a daily run a daily pull from the papers themselves; Google News
+# search is what reaches back to an exact past day.
+NEWSPAPER_FEEDS = {
+    "sports": [
+        "https://www.thehindu.com/sport/feeder/default.rss",
+        "https://www.hindustantimes.com/feeds/rss/sports/rssfeed.xml",
+        "https://feeds.feedburner.com/ndtvsports-latest",
+    ],
+    "entertainment": [
+        "https://www.thehindu.com/entertainment/feeder/default.rss",
+        "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
+        "https://feeds.feedburner.com/ndtvmovies-latest",
+    ],
+    "current_affairs": [
+        "https://www.thehindu.com/news/national/feeder/default.rss",
+        "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+        "https://www.thehindu.com/news/international/feeder/default.rss",
+    ],
+}
+
+NEWSPAPER_NAMES = {
+    "thehindu.com": "The Hindu",
+    "hindustantimes.com": "Hindustan Times",
+    "feedburner.com": "NDTV",
+    "ndtv.com": "NDTV",
+}
+
+
+def newspaper(day, limit=40, pause=0.3):
+    """The day's stories straight from the papers' own feeds."""
+    items = []
+    seen = set()
+    for topic, feeds in NEWSPAPER_FEEDS.items():
+        kept = 0
+        for url in feeds:
+            try:
+                _, xml = _get(url, timeout=20)
+            except (urllib.error.URLError, TimeoutError, OSError):
+                continue
+            time.sleep(pause)
+            host = urllib.parse.urlparse(url).netloc.replace("www.", "")
+            publisher = next((name for key, name in NEWSPAPER_NAMES.items() if host.endswith(key)), host)
+            for row in _rss_items(xml):
+                if _ist_date(row["published"]) != day:
+                    continue
+                low = row["title"].lower()
+                if not row["title"] or low in seen:
+                    continue
+                if topic != "current_affairs" and not any(word in low for word in TOPIC_WORDS[topic]):
+                    continue
+                seen.add(low)
+                items.append({
+                    "id": f"n{len(items)}",
+                    "kind": "newspaper",
+                    "topic": topic,
+                    "title": row["title"],
+                    "summary": "",
+                    "body": "",
+                    "source": {"title": row["title"], "url": row["link"],
+                               "publisher": row["publisher"] or publisher},
+                    "published_date": day,
+                })
+                kept += 1
+                if kept >= limit:
+                    break
+    return items
 
 
 def headlines(day, limit=100, pause=0.4):
@@ -246,7 +320,7 @@ def load_day(day, cache_dir="data/news", refresh=False, with_bodies=True):
     if os.path.exists(path) and not refresh:
         with open(path, encoding="utf-8") as fh:
             return json.load(fh)
-    items = headlines(day) + digest(day)
+    items = newspaper(day) + headlines(day) + digest(day)
     if with_bodies:
         attach_bodies(items)
     for item in items:
