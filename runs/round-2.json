@@ -1,0 +1,253 @@
+{
+ "puzzle_id": "round-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "######S#A",
+  "##TRUMP#L",
+  "######O#I",
+  "###ZVEREV",
+  "####I#T#E",
+  "####S##M#",
+  "###CHINA#",
+  "####A##N#",
+  "##SALMAN#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "SPORT",
+   "clue": "Cricket: Nordic combined Olympics Eliminated Skiing ___ Women Events Ski",
+   "topic": "sports",
+   "source": {
+    "title": "Nordic combined | Olympics, Eliminated, Skiing, Sport, Women, Events, Ski Jumping, Equipment, Scoring, &amp; Facts",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0WHZGbmhfZzAtTmpWUGUyRUtKcmtSSlNjcnRVWEttMHNXYmhyWEY4eU83dXZab01rbmpGRlh6UXYyTGFWTUM2cVVLcmkxRi1CaVVBM29rdWhSZEdESUE?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "ALIVE",
+   "clue": "Film: Eastern Kentucky music program keeps Appalachian",
+   "topic": "entertainment",
+   "source": {
+    "title": "Eastern Kentucky music program keeps Appalachian tradition alive for over 20 years",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHNZM3A1aldVb2xObDhEMUxmRlVzNkl6X1hFanB0anY2YjVvQjJoYjVIMVNUc3NoVG1jY3N4eVB4NlZfeVRvd3duRGdPa1RodjZVNVRzeTFwdVh5dXlMVzJfUzR5VWx6b1poRXoxdWRjMVdBSWpYenNfQXJlYkxHODB3bTJHQXVfdXc3TnhIRURRZHlHNlhSeGFhN29oSGEwRUlEVVZTaXhVbkNqcTQyNlhiY1RZU1JkYVE?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "TRUMP",
+   "clue": "Economy: Plans Ban on Transfer of Looted\u2019 Welfare Money to Somalia",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump Plans Ban on Transfer of \u2018Looted\u2019 Welfare Money to Somalia",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlFzME45NDJnUzB0OC1BWUdmbldlcFpfUm40TWUwNlpUekQyTGl2d19ZMkJSRjRPOXNic0VoNGpNcHpsOTBpSm03RGtFQlpMZkdnTXBKaFo3bzA0eVExQVZpeFZVNVZXRXlhdXMxYTRveDlkQkxlbHZoNVN5WVhEeEJ0TmtueFA4d1pqZFVCQmlwSnBkWDNEX0pCNFg3TlcyWHNTUWxONkNfZXpmdlR1dTZ5UQ?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "ZVEREV",
+   "clue": "Cricket: ___ I don't need to change anything",
+   "topic": "sports",
+   "source": {
+    "title": "Zverev: \"I don't need to change anything about my tennis towards 2027\"",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkhodUxaYUtJMU1IaVhoTTVIdUY3aTFwN0ZxaV8wX1owTTNDMDNOWWFtc2VJVkY3YUJOeW1oM3JTdG1RZTJwNjFTTVJndjhRZWV1bDB5M0xyWkRzWHphNmFiamVOZmVtdU5VS2JoR2NSNHhWMkdrYm9PQzJFTThHOHIwRG91ZDFQZUd4Q01QZ2pvaXdKUEVvNS1GelZfckdLdl9lZmRJNmoycFlEREE?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "VISHAL",
+   "clue": "Music: Was Vishnu ___ and Mamitha Baiju's Irandu vaanam' inspired",
+   "topic": "entertainment",
+   "source": {
+    "title": "Was Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' inspired by the Kannada film 'Murphy'? Fans point o",
+    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcFZOUGtlTUc2NkdPR1hzc2VLVmc4NGFoOV9JVjNPdnBwMFM2MzNGLThwNjd6VmMyR2JRX282MlQ1QUpFMURfUHk1T2IzUS1lcUpPVWFmbVl4VXQ3VWFCaUo3VER3NWNyS3dNSlRzaEhzLWhWeS1ocW1wVVdLVVJBcDNuVENoTENXZlNrUDdhR0g4LVdUdFdYZHNmOTE0OEZhczdGRWlXeGU5TjZjVkNXbFM3MC0weXJJMXJLYnNfclA0eTdTRWg5Z1J5aFV1V3pVOVlyUWJrWllZejFtS1ZSdFZxckZLRFMyTERzemxHVmxMaU5ZRy1PNHdITm9ZWFotWFlSZ0RGRENJZHY3czdoSUt3NzE4Rmd0ZHpBazBUZ3FWSHVXN0VXVGhOQ1VIcmFTOUQ0X1RwLWNUbHdHQldkV0JrZnRlcDRmWWhrdnFtQ0lsbHJZ0gHaAkFVX3lxTE9vZmJNZEcwSGZXYzdLbnJ3ZFdiNmY5YnpfYUlqZTQ0QS1ZeklTNlZvZUhxOHRKOEJHenJMZEdvTWJyMDE0Tmw1ZVk5NUpPazJRcnVselR0NWJ0aHZUaURKTFpGdHdTUXhmMFBYY0RQbnZoSWg2dGhFLUR1aEl4dmswZG80SmRjY0NtQ196VmhEZDJzVGhfU3RVNllCS0pQclR4ZER1NncyZ0ZtRXFubnRLUkZVd3ZaRlMyV3czTGZsdC1SUG1zeW1kTTFYWUl0dEpUUWV4MHBYelRwMjZBbjJzWWwtc0t0MmMzVU1BaUJjNEJObzdKLVVUZ0lzV19zMVNtTEN6a29ZcEdGLXZUZ1I0MVJFS1EycDZpSmk1T01Tc0Y2Tmk0aDg2NDR4cm5aN1BUWGNXS1V2S25wWWdrelVSbnUtbVFrQWNiUlRmQjhuWmZMWGFWZFl3c3c?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "MANN",
+   "clue": "Tech: Ki Baat PM Modi says India's economy grew nearly in crore people lifted out of poverty",
+   "topic": "current_affairs",
+   "source": {
+    "title": "'Economy has performed exceedingly well': Top quotes from PM Modi's last 'Mann Ki Baat' of 2026",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQlZWNHN0ZDBwVEtvLURDSTJGNTZtN0I2TWJfY2NnVjBxWVVkMUFkWWI3WlhmMVRkcTgxTEM5ckF3V2QxbTBreTRkWjJiQmZPeHI0eUczQmVYZXF5S0hESGYyMElsY2k3NXRxMnRtdldhSS0yOGp0ejRNR0VJS0hXNjFHSUhZWEpBM2x3aVlrdzFjOTZ5S1N3cDBPQTNZYnUxbm9YZ2c2VkVXamxUbzAtS05TU3FRYk5pazZtbG1ndVQtLUJEUnBpNEZWMEI1YmtYLXdCOHNSMHNHQWZDRDBSeU0tYVpfUTdjMGpiZU530gHzAUFVX3lxTE9Jd1NvWmxyVXBscndtNG8tRFFZU0cxbUFJOG9WQXBhM3dwaWp3b3NBaE5JS2FMUV9IczZ1NGZQYkdOa2FmZnBHdGhRMmZfTE1vVkJ3OTBOUjN5TU03V09JZi11bTlsSFJLU1R3NXdsWFJtLUQ5X2VMeWQyaUxZTGt1R1RzWklmajlRd1oyNER6NWpXSE53dDJBQzVtdTZkc2NSN1FMbUstYTBoQVBNS19JQXhtOUhrWEQ4bFFNN1ltbHAxa3c4RnR0Rm45d1JOR3NSdURmMjdMa3VmQ3lDdjlRNE81MHFubTNzYnRza0d5N3RuQQ?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "CHINA",
+   "clue": "Screen: Xinhua Commentary ___ economy is built",
+   "topic": "entertainment",
+   "source": {
+    "title": "A Bollywood war film about an India-China clash that cannot even mention \u2018China\u2019",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTXlnODBQdXFjeHVXZWdhZFN4M0l6M3RKOFlvdzYxM0VnX0JfM1VIcEpWUzIzNHhqbnNnRnFtNEthZU1oLW5sRU4tS3JLUmNnN3RfQVNuQmNuLWVXU0JXcDNUMF9vZS14RE5nN19ETE5HZ0dLMkNKRFpIRktuRGdVcXFxUC1GeGlYSDllTUJuTGdreTZlS0hBbjZJSEQzbVFhRGpTalN0clI3cEdBTk1Xc1BqQi1KQkZqYmZFTENMeVppendJeGJVNkFrcFJmNWhJ?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "SALMAN",
+   "clue": "Screen: Monster title glimpse ___ Khan is a ruthless killing",
+   "topic": "entertainment",
+   "source": {
+    "title": "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1FZQmppcUg4N2NqY2txa2ZoeFMyTTVIT1BqOEw4Y0VZSkRqMWgxckhueENoYmNqSXJiU1oyejNGZ2lQbjhNWW9GSGNQRUhFYlZ0Z0JNVGRUOUZXbWlydzdvM2IzMzBrSEx0Ymt2SHYzeU5SOTFCb3oydkpOaXpkLWdSSTAwNW9leTVqYWtpUjgxNVE3RUN1Sko0M082enpYUS0wOXUtNl9ic3BsdU40enNSZmg3TjZoMmFXODJTbDlLSjdsOEtRd2hiUGt6em9mYk1nLUdta3HSAd8BQVVfeXFMT2xYLUpUUXJxSzJjT3FqazZKLUozdm5pMGpRdEJXY1BJbFZIQlhlVjh3eExKVU5mZUF6am5xMVhQYzlEdjduNENyczNfUURwekVOZ01oVzRCcl9QRy00OVFETHdLWE9IZ1JYNHhvcVhyUjhORkhla25CSUZNYW1EWnNQTHdKOHFaWVF4b3JvZXM0d1dVa1ZfcHA3bW5HYndoSjkzSjZMaTlUaWZSQUpqUTdod1FXREJIUlZmT2dVeDdWajJiQXVBQ0o0TDFCeERSUGpQM2ZDdXNPWHJYZkpVRQ?oc=5",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "FACTS"
+    },
+    {
+     "word": "8A",
+     "guess": "SALMAN"
+    },
+    {
+     "word": "2D",
+     "guess": "ALIVE"
+    },
+    {
+     "word": "3A",
+     "guess": "TRUMP"
+    },
+    {
+     "word": "4A",
+     "guess": "ZVEREV"
+    },
+    {
+     "word": "5D",
+     "guess": "VISHAL"
+    },
+    {
+     "word": "6D",
+     "guess": "MANN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "FACTS"
+    },
+    {
+     "word": "5D",
+     "guess": "MURPHY"
+    },
+    {
+     "word": "8A",
+     "guess": "SALMAN"
+    },
+    {
+     "word": "2D",
+     "guess": "ALIVE"
+    },
+    {
+     "word": "3A",
+     "guess": "TRUMP"
+    },
+    {
+     "word": "6D",
+     "guess": "MANN"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "FACTS"
+    },
+    {
+     "word": "8A",
+     "guess": "SALMAN"
+    },
+    {
+     "word": "2D",
+     "guess": "ALIVE"
+    },
+    {
+     "word": "3A",
+     "guess": "TRUMP"
+    },
+    {
+     "word": "5D",
+     "guess": "VISHAL"
+    },
+    {
+     "word": "6D",
+     "guess": "MANN"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ],
+ "expected": {
+  "sports": 6.0,
+  "entertainment": 7.0,
+  "current_affairs": 5.0
+ }
+}
