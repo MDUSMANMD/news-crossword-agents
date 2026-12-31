@@ -47,12 +47,12 @@ honest version is more useful than a log that only contains good days.
 
 ## What the creator learned
 
-Round 1 it aimed at 2-3 solved: it preferred rare, article-only words and kept
+Round 1 it aimed at 1-4 solved: it preferred rare, article-only words and kept
 little of the source sentence in the clue. The play results said the personas were
 solving far fewer than it predicted, so it raised how often a name has to appear
 in headlines before a skimming reader keeps it, aimed the next puzzle higher, and
 kept more of the source sentence in each clue. By round 2 the same three personas
-solved 6, 5 and 7 of 8.
+solved 6, 4 and 5 of 8.
 
 What it learned is narrow and specific: **a name has to be repeated across the
 day's headlines to be fair to a reader who only skims your section**, and a clue
@@ -61,12 +61,17 @@ are in the log as numbers, not as prose.
 
 ## Did it improve
 
-Yes, then it hit a ceiling that is not about the loop. Rounds 1-3 went 2/2/3,
-6/5/7, 5/6/5. Round 4 held at 4/6/4. Round 5 collapsed to 2/3/3, and that day's
-news was half the size of the others (52 sports headlines against 100). When a
-day's news does not contain enough names that appear in several headlines, the
-creator cannot build a puzzle that lands in the band, and it says so in the log
-rather than pretending. The fix is more news per day, not a cleverer update rule.
+Yes. Rounds went 1/3/4, 6/4/5, 6/6/5, 6/5/5, 5/6/4. The first version was too
+hard and the loop pulled it into the band within one round.
+
+The first attempt at this stalled, and the reason is worth stating. With one
+search per topic the thinnest day gave 52 sports headlines against 100 on the
+best day, and on that day the creator could not find enough names that appear in
+several headlines to build a fair puzzle: rounds 4 and 5 fell to 2/3/3. Widening
+the search (ten queries per topic instead of one) took every day to about 100
+headlines per topic and the last three rounds sat at the target. The ceiling was
+the news supply, not the update rule, and the fix was more sources rather than an
+easier puzzle.
 
 ## Where my player is unlike a real person
 
