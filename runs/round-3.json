@@ -1,0 +1,253 @@
+{
+ "puzzle_id": "round-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "#######K#",
+  "####MUSIC",
+  "#####N#N#",
+  "#####I#G#",
+  "MUSCAT##I",
+  "###L#E##R",
+  "###ANDHRA",
+  "###S####N",
+  "#KOHLI###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "KING",
+   "clue": "Film: Extends shah rukh khan's million overseas streak to Films with nearly million opening weekend",
+   "topic": "entertainment",
+   "source": {
+    "title": "King Box Office Day 5: SRK's Film Records Lowest Single-Day Collection; Can It Bounce Back?",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTDFRUXIwMVZZdWJXbUhEZFFKV2JWMXJFVDhWdzFFWGVnTGJ6SG9ZZ3pLTHJPV2YteWRuXzBtMGtsWHMwbXZCdmlaQVpJTHJzbzRZLU5VVmhEY3EtcFV2ZHhhU0wxNEVQbkc1QkszZTdtN3BYUGJqWU5VZUpXaU1jUkxUcEVHX2FrTXZqUWczRmFCRlNsREkzSVUtZkZSM2FIYmVlMUpTR3BjcUxyNVUtNENlUXNEX19EMXBuaE9Ud1lQbVZOOW1pS3BjdHkzeU1HSFpwRklGbHVCa1ZQRWtFU0pXbjVYNU5NOUtz0gHwAUFVX3lxTFBUb2RUSHV5MEVGWnF6UzlNVHBLYWNrdXVwSGlnaGx1TUg0dEt3bmR2d2pySVhPN3NtVDBuOEo2bk4wcWg1UWtCVUZjRldYR2l0aHZ6NWdnMHFOSUZtc2V0MjE0dTQ4SENvZFA2QkdleEZzczJacm8yMGRWc0pDWUJLMDc4QndBeURoUjBTLUR3QUZZelpFTkR1UHk4YlNabXlWYzRjalVLdjJJc1UtZ1VTSlpXc1hNb1k2NlZ3QkREcE9mWU15bTZkTk1EcEg1dVFDVHJOc2lmTnlEd2gwWnY0U3Rqb1RpVExUejJSb0h6TQ?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "MUSIC",
+   "clue": "Album: free tier has you covered",
+   "topic": "entertainment",
+   "source": {
+    "title": "Punches, Shoves And Perfect Music Sync: Parents' Fight At Delhi School Sports Day Goes Viral",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUwxVjdOellNYmh6MGVxWHU0MmhPeGVoSkJYTEx1QkpDZUcxSm1RMHhRUzJlOURLX2k0UzQxb1kzYVhqc0RJZUlqWndTREdla0l5ZHhERl9zLWl0WVJRUklBTThiSFhmZzVrOFNBZTB1SVdGYnVCLUJfeFVicXhhMHJBVUdBWHVPY0MtYXhmd3BjOUdnZ3E3SFIwNERtcVNnTWtwdXRfcFJQOGZ3eE43dmxMTHZqMDg5ejhOX3NOSWdTN2FzcDZ6Y2dCYVBDdTDSAdcBQVVfeXFMUGp2TnBMMm5LZmdZUjZCUlZqMll6amN5ZXBSZTdLd0lPRXJLTnExRmtFY0p5S1dtVkFocjRoSWRvSUxjNDVOUzVldHlQNTFwZmRsN0p1eUxGRnlLTlFzSzlnN0NvOVprcG1tX05HdFp5STlpUktaQW1IZ2dLaXhIbTJIRVpiMnpObElOc3BRYk1LLWJoLXk4R0I5WllwN2VrQmoxQTFVY0RRVE45M0ZkdzZOSlhXNVBLYUl0eDhlVjY1cXY2NjR0MmZFNm5iS0t0OFpWbENFN0k?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "UNITED",
+   "clue": "Sport: A point for Palace as Arsenal plod on Rashford\u2019s",
+   "topic": "sports",
+   "source": {
+    "title": "A point for Palace as Arsenal plod on, Rashford\u2019s rocket lifts United | Football Weekly \u2013 video",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc3lDVTEwUjV4TFU3Vy1xS2NvcU5wSVhyUlJ4R0tKcWxTMFB6anhtcmtNZHBJT29TclczSHQ5YU8tN0xqQTluZVJpTHdrNS13ZFpZdWVoWFJEbFd6cXkySUM0S21xMUtTRjAxZTJJbmV4QjlrcnRnbHl5dVVReXowVXZPdVNRMVF1cFFjYnh0R0g3SExHUG1jeU9SdThEY0hvdlNWckhic2NybmRXQlY1VWxBY2xjcTZHQUtoQWotS3pGdmdUUjluR0F1cUJKYVZjYUJzX1pjdGNZUHkx?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "MUSCAT",
+   "clue": "Music: Saudi Film Commission highlights National",
+   "topic": "entertainment",
+   "source": {
+    "title": "Saudi Film Commission highlights National Film Archive in Muscat",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOem5xbVd0NEdWOV9kOHR1SlZDUFZKc2pzdnoxMzJvdl9nYVJfOUI4c1BkaU54XzlDeGY3Ul8xWlhma3ZFTkZIMVlHbFlQOXdZSHh2Z1k1cTJseHU4TUI5WnNIbGRNamhHZ19sbmF4M1dMeWNhbWFyYjRERzdmSzVhOTFfalVRb2NJREFZcXNOQnVyZ0FpeHVGN1N0cUpiTjNPV2k0TnVHSGdkNUU?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "CLASH",
+   "clue": "Hockey: Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player",
+   "topic": "sports",
+   "source": {
+    "title": "Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player of All Time Ahead of Riyadh Clash",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWl6eGdINThoeVV2Q29zenhNakxvNXY3bVFUTnVnajlRTjN3TVFHY3QwcGloM2RQQXVxVHhIMExqdk1yVzNsdTRoT0xmTG9zOGt3MS1ON01PQ2NmRlp1N3dzMWp2QUdFanJDMjdpdFBjbGVwV2hfZG11M0VqNm9Xb3hqY0ZjYk5VZjZicDBLZ2JIbWpISkw0ZFdGOE9VWDRReFNDV3M0Z1dhVVlpcS11UG0yQzFjbGRXSEloclNFV2hqT1NVQ0R0bmtfc0pZcWdHS1duUw?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "IRAN",
+   "clue": "Tech: How reshaped US politics Maduro's capture a tariff showdown",
+   "topic": "current_affairs",
+   "source": {
+    "title": "How 2026 reshaped US politics: Maduro's capture, a tariff showdown, war with Iran and a blue midterm wave",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOXBZeklmTVhiaDB6M1hSUGc3R2tUeDNKSlpBYVJBdGpCaTVHOGZBYS1CUTBhYVVYVEdPMjNXR3o5cjBNN0JXallLaDNpckp1ak13R3Q1aERKeV83QjltVXlLNUZBeXRZQWJZNkxhT3N6aGdWendWVWYzN2FGdEhjNV9DR1Jkd0JGeTFPTFNqVmE5WnF2RXV1T3dJNjdWN2tiTURmZ01KRVRyMHJzOTktRGJIX3duV05uc0wwUk5TZVc5ZVJKUTFFUlc5SnUzdG9Fd3dEZQ?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "ANDHRA",
+   "clue": "Cricket: Six cricketers returning home with trophy",
+   "topic": "sports",
+   "source": {
+    "title": "Six cricketers returning home with trophy die in Andhra road accident",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUk1eGJPLUM0ek92Ykx0Tm54LTVnS3g4OFpoSlFETF9Db254Uk5USmtMTVU2WUdybWRlZkZoUlFIM09fV3lzdk9RNTFsSEZDQll5VXNrYzZxR2hWZjd4NHJ4ZmpsQ3d1dEZscFYwOVpoTUtDODh3QndfeGZFYUp2TjQ0WUxYY0ZxRkxTdENzODNVdTdUU1Z2dTcyb1FqVnlOd0VvYkFhdDVYb0t5WWF6Y1dnaWs?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "KOHLI",
+   "clue": "Olympics: Tilak Varma becomes youngest Indian to score runs in T I",
+   "topic": "sports",
+   "source": {
+    "title": "Tilak Varma becomes youngest Indian to score 2000 runs in T20I cricket; joins Virat Kohli in elite club",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcm1RVm15MS16Znlid1BxYVQxY3FfWVh0cEpqVjFhNUtxN01jeXEyRGJyVW1VbGxUSzVTOHl6NlRPanJqbVlPN0E4N0dkNldtZ0VQNC15ZTdtVS1zZ2o5NElVNEZDNktaR1dyZmtlLXRFWWlzTDE0enZYZFJ4OFN1cQ?oc=5",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "UNITED"
+    },
+    {
+     "word": "6D",
+     "guess": "IRAN"
+    },
+    {
+     "word": "7A",
+     "guess": "ANDHRA"
+    },
+    {
+     "word": "8A",
+     "guess": "VIRAT"
+    },
+    {
+     "word": "1D",
+     "guess": "KING"
+    },
+    {
+     "word": "2A",
+     "guess": "MUSIC"
+    },
+    {
+     "word": "5D",
+     "guess": "CLASH"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "UNITED"
+    },
+    {
+     "word": "4A",
+     "guess": "MUSCAT"
+    },
+    {
+     "word": "6D",
+     "guess": "IRAN"
+    },
+    {
+     "word": "1D",
+     "guess": "KING"
+    },
+    {
+     "word": "2A",
+     "guess": "MUSIC"
+    },
+    {
+     "word": "8A",
+     "guess": "KOHLI"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "UNITED"
+    },
+    {
+     "word": "6D",
+     "guess": "IRAN"
+    },
+    {
+     "word": "1D",
+     "guess": "KING"
+    },
+    {
+     "word": "2A",
+     "guess": "MUSIC"
+    },
+    {
+     "word": "5D",
+     "guess": "AHEAD"
+    },
+    {
+     "word": "8A",
+     "guess": "KOHLI"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ],
+ "expected": {
+  "sports": 7.0,
+  "entertainment": 5.0,
+  "current_affairs": 4.0
+ }
+}
