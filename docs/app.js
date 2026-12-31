@@ -33,9 +33,17 @@ const state = {
 const $ = (sel) => document.querySelector(sel);
 
 /* Feeds carry HTML entities; the page should not show them. */
-const clean = (text) => String(text || "")
-  .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
-  .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, " ");
+const clean = (text) => {
+  let out = String(text || "");
+  for (let pass = 0; pass < 3; pass += 1) {
+    const next = out
+      .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, " ");
+    if (next === out) break;
+    out = next;
+  }
+  return out;
+};
 const key = (r, c) => r + "," + c;
 
 /* ---------------------------------------------------------------- screens */
