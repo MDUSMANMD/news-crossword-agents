@@ -67,10 +67,11 @@ movement instead of taking it on trust. The three readers have the miss limits
 the brief asks for: three misses for the sports reader, four for entertainment,
 six for current affairs.
 
-**5. What improved and what did not.** The first round was 4/4/5 of 8, under the
-target of five or six on all three. From the second round every reading sits at
-5 or 6: 6/5/6, then 6/6/6, then 6/5/5, then 6/5/5. Twelve of the fifteen readings
-in the log are inside the band, with no overshoot and no miss after round one.
+**5. What improved and what did not.** The first round was 4/4/5 of 8: two
+readers under the target of five or six, the third inside it. From the second
+round every reading sits at 5 or 6: 6/5/6, then 6/6/6, then 6/5/5, then 6/5/5.
+Thirteen of the fifteen readings in the log are inside the band, with no
+overshoot and no miss after round one.
 Say what the log shows it moved: how much of the story a clue keeps (sport and
 entertainment 0.55 to 0.585, current affairs untouched), the headline weight
 (0.25 to 0.29), how many words it aims for (half a word higher), and how often a
