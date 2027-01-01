@@ -35,7 +35,7 @@ and `runs/round-N.json` (each puzzle with how the personas played it).
 
 `runs/` and `improvement_log.*` are written by `run_loop.py` and never edited by
 hand: every number in them, including the scores beside each run file, comes out
-of that command, and a clean checkout reproduces them byte for byte.
+of that command, and a clean checkout reproduces them word for word.
 
 `run_final.py` refuses dates that appear in the loop's history, plays the three
 puzzles with the same personas, writes `puzzles/final-1..3.json` and runs the
