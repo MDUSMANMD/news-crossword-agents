@@ -71,40 +71,35 @@ I used the digest's own citations instead, which are direct publisher URLs.
 **A player that can be tuned.** The player is fixed. Only the creator learns. If
 both changed, a rising score would prove nothing.
 
-**Reporting the target as met.** Two rounds overshoot and two fall short. The
-honest version is more useful than a log that only contains good days.
+**Reporting the target as met.** The first round falls short and the log says so.
+The honest version is more useful than a log that only contains good days.
 
 ## What the creator learned
 
-The first puzzle solved 3, 3 and 4 of 8, and the personas solved 2.0 fewer words
-than the creator had predicted. The log records what it changed on that
-evidence: it raised how often a name has to appear in headlines before a skimming
-reader is expected to keep it, from 2.0 to 2.25; it aimed the next puzzle half a
-word higher; it moved its word choice toward words that were in headlines, the
-headline weight going from 0.25 to 0.35; and it eased how much of the story a
-clue keeps, from 0.55 to 0.62 for sport and entertainment and 0.585 for current
-affairs.
+The first puzzle solved 4, 4 and 5 of 8, and the personas solved 1.0 fewer words
+than the creator had predicted. The log records what it changed on that evidence:
+it eased how much of the story a clue keeps, from 0.55 to 0.585 for sport and
+entertainment and leaving current affairs alone; it moved its word choice toward
+words that were in headlines, the headline weight going from 0.25 to 0.29; it
+aimed the next puzzle half a word higher; and it raised how often a name has to
+appear in headlines before a skimming reader is expected to keep it, from 2.0 to
+2.25.
 
-Round 2 gave 7, 5 and 6. The sports reader overshot, so the creator tightened:
-headline weight 0.35 to 0.33 and the sports clue keep 0.62 to 0.58. Round 3 the
-sports reader overshot again, so it tightened once more, to 0.31 and 0.54. Round
-4 landed inside the band on all three and it changed nothing. Round 5 the
-current-affairs reader got 4, so it eased that section, clue keep 0.585 to 0.62,
-and lifted the headline weight back to 0.33.
+Round 2 gave 6, 5 and 6, a word more than predicted, so it lowered that repeat
+threshold back to 2.0 and left the sections alone. Rounds 3, 4 and 5 sat inside
+the band at 6/6/6, 6/5/5 and 6/5/5, and it changed nothing in any of them.
 
-The number it moved most is the sports clue keep, up to 0.62 and then down to
-0.54 as that reader kept overshooting. That is the whole mechanism: four numbers
-nudged by how the three readers did, shown round by round in
-`improvement_log.md`.
+So the movement is small and early: four numbers after round 1, one of them
+reversed after round 2, and nothing after that. That is the whole mechanism, and
+`improvement_log.md` shows it round by round.
 
 ## Did it improve
 
-Yes, with two overshoots and two misses still in it. Rounds went 3/3/4, 7/5/6,
-7/6/5, 6/5/5, 6/6/4, and `improvement_log.md` is the artifact with the settings
-before and after every round. Round 1 is under the band on all three. Rounds 2
-and 3 overshoot on sport, 7 of 8, one over. Round 4 sits inside the band on all
-three. Round 5 misses on current affairs at 4. Nine of the fifteen readings sit
-at 5 or 6.
+Yes, and then it held. Rounds went 4/4/5, 6/5/6, 6/6/6, 6/5/5, 6/5/5, and
+`improvement_log.md` is the artifact with the settings before and after every
+round. Round 1 is under the band on all three readers. From round 2 every
+reading sits at 5 or 6: twelve of the fifteen readings in the log. No round
+overshoots, and no reader misses after the first.
 
 An earlier build of this stalled, and it is worth knowing why, because it is not
 the build in this repo. In that one, with a single search per topic, the thinnest
