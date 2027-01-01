@@ -33,7 +33,7 @@ TOPICS = ["sports", "entertainment", "current_affairs"]
 DIFFICULTY = {
     "beginner": {"clue_keep": 0.95, "headline_weight": 0.6, "repeat_threshold": 2.0},
     "mid": {"clue_keep": 0.72, "headline_weight": 0.45, "repeat_threshold": 2.25},
-    "expert": {"clue_keep": 0.5, "headline_weight": 0.3, "repeat_threshold": 2.5},
+    "expert": {"clue_keep": 0.62, "headline_weight": 0.3, "repeat_threshold": 2.5},
 }
 
 CRUFT = ("last updated", "published by", "photo by", "sign up", "read more", "subscribe",
@@ -195,6 +195,17 @@ def _clue_from_sentence(word, sentence, keep):
     return " ".join(cut), (gap if gap <= len(cut) else None)
 
 
+def _cut_clause(parts, gap):
+    """One clause, not two jammed together: stop at the first comma, colon or
+    semicolon after the blank."""
+    if gap is None:
+        return parts
+    for i in range(gap + 1, len(parts)):
+        if parts[i].endswith((",", ";", ":")) and len(parts[:i + 1]) >= 7:
+            return parts[:i + 1]
+    return parts
+
+
 def _finish_clue(word, phrase, hint, proper, gap=None, enforce_length=True, lead_blank=False):
     """Put the blank in, read the clue as a sentence, and refuse it if it gives
     the answer away."""
@@ -203,6 +214,8 @@ def _finish_clue(word, phrase, hint, proper, gap=None, enforce_length=True, lead
         parts = parts[:gap] + [BLANK] + parts[gap:]
     elif lead_blank and parts:
         parts = [BLANK] + parts
+        gap = 0
+    parts = _cut_clause(parts, gap)
     phrase = " ".join(parts).strip(" ,;:-")
     phrase = re.sub(r"\s+([,.;:])", r"\1", phrase)
     phrase = _sentence_case(phrase, proper)
