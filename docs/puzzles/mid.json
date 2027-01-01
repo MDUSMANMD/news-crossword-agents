@@ -5,128 +5,124 @@
   "repeat_threshold": 2.25
  },
  "expected": {
-  "current_affairs": 6.0,
+  "current_affairs": 4.0,
   "entertainment": 6.0,
   "sports": 6.0
  },
- "generated_by": "tools/make_levels.py --day",
+ "generated_by": "tools/make_levels.py",
  "grid": [
-  "#########",
-  "SINGH####",
-  "###U#B##U",
-  "#FORMER#N",
-  "#R#E#L##I",
-  "#O#Z#A##O",
-  "#Z##ARJUN",
-  "#E###U###",
-  "ENGLISH##"
+  "##M#####T",
+  "CHINA###R",
+  "##R#####A",
+  "##A#E#A#I",
+  "##JOURNAL",
+  "####R#D#E",
+  "###HORROR",
+  "####P#E##",
+  "#VIDEO###"
  ],
  "level": "mid",
- "news_date": "2026-12-31",
+ "news_date": "2026-12-30",
  "plays": [
   {
    "attempts": [
     {
-     "guess": "GUREZ",
-     "word": "2D"
+     "guess": "CHINA",
+     "word": "3A"
     },
     {
-     "guess": "BELARUS",
-     "word": "3D"
+     "guess": "MIRAJ",
+     "word": "1D"
     },
     {
-     "guess": "UNION",
-     "word": "4D"
-    },
-    {
-     "guess": "REVIEW",
+     "guess": "ANDRE",
      "word": "5D"
     },
     {
-     "guess": "ARJUN",
+     "guess": "JOURNAL",
      "word": "6A"
     },
     {
-     "guess": "ENGLISH",
+     "guess": "",
+     "word": "2D"
+    },
+    {
+     "guess": "",
+     "word": "4D"
+    },
+    {
+     "guess": "",
      "word": "7A"
-    },
-    {
-     "guess": "",
-     "word": "1A"
-    },
-    {
-     "guess": "",
-     "word": "5A"
     }
    ],
-   "gave_up": false,
+   "gave_up": true,
    "persona": "sports_fan",
-   "words_solved": 5
+   "words_solved": 4
   },
   {
    "attempts": [
     {
-     "guess": "GUREZ",
+     "guess": "CHINA",
+     "word": "3A"
+    },
+    {
+     "guess": "HORROR",
+     "word": "7A"
+    },
+    {
+     "guess": "TRAILER",
      "word": "2D"
     },
     {
-     "guess": "BELARUS",
-     "word": "3D"
-    },
-    {
-     "guess": "UNION",
-     "word": "4D"
-    },
-    {
-     "guess": "FROZEN",
-     "word": "5D"
-    },
-    {
-     "guess": "ARJUN",
+     "guess": "JOURNAL",
      "word": "6A"
     },
     {
      "guess": "",
-     "word": "1A"
+     "word": "1D"
     },
     {
      "guess": "",
-     "word": "5A"
+     "word": "4D"
     },
     {
      "guess": "",
-     "word": "7A"
+     "word": "5D"
+    },
+    {
+     "guess": "",
+     "word": "8A"
     }
    ],
-   "gave_up": false,
+   "gave_up": true,
    "persona": "entertainment_fan",
-   "words_solved": 5
+   "words_solved": 4
   },
   {
    "attempts": [
     {
-     "guess": "GUREZ",
-     "word": "2D"
+     "guess": "CHINA",
+     "word": "3A"
     },
     {
-     "guess": "BELARUS",
-     "word": "3D"
-    },
-    {
-     "guess": "UNION",
-     "word": "4D"
-    },
-    {
-     "guess": "FORMER",
-     "word": "5A"
-    },
-    {
-     "guess": "ARJUN",
+     "guess": "JOURNAL",
      "word": "6A"
     },
     {
+     "guess": "RISING",
+     "word": "7A"
+    },
+    {
      "guess": "",
-     "word": "1A"
+     "word": "1D"
+    },
+    {
+     "guess": "",
+     "word": "2D"
+    },
+    {
+     "guess": "",
+     "word": "4D"
     },
     {
      "guess": "",
@@ -134,125 +130,125 @@
     },
     {
      "guess": "",
-     "word": "7A"
+     "word": "8A"
     }
    ],
-   "gave_up": false,
+   "gave_up": true,
    "persona": "current_affairs_fan",
-   "words_solved": 5
+   "words_solved": 2
   }
  ],
  "puzzle_id": "level-mid",
  "words": [
   {
-   "answer": "SINGH",
-   "clue": "Music: ___ the federal minister of science and technology and earth sciences said the avalanche likely struck two or three days ago but was only reported on Thursday after villagers managed to connect to a network signal and seek help",
-   "col": 1,
-   "direction": "across",
-   "id": "1A",
-   "row": 2,
+   "answer": "MIRAJ",
+   "clue": "Hockey: ___ International Cricket Stadium Udaipur details",
+   "col": 3,
+   "direction": "down",
+   "id": "1D",
+   "row": 1,
    "source": {
-    "published_date": "2026-12-31",
-    "title": "Ranveer Singh and Aditya Dhar to Reunite After Dhurandhar; Film to Go On Floors in July 2027",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHo1RDQ1dEZqNnVjM3o3U0ZXVkJ3SDVDOW1COHlYTF94ODhaYjBxZEJRWWo3V1RoUDJSTHBRc2FoNjBySkJRTkpfWGR4amtBY3VXOFM1WWJtcndPN2o4dHhub254YmRMM01vc1BFVEVxLUZ5NjVJYWE4UW5xQkd1aEl2WkZrZ3N0TzZkZVhGTmJMeVVNdllXcEJob3NMZEIxUTdkalliTzNjdklzRDdZYUVJV2hWeE9hRll4Rw?oc=5"
+    "published_date": "2026-12-30",
+    "title": "Miraj International Cricket Stadium, Udaipur details, matches, stats",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUNsNTJ5dWNoa2o4MTdvLVhPVjVfM1MxSURuaDNjeHRnZzJQZjBQR1pPTTUyakRJUUhZUWRqenNNUzJwbDRjNVpQTk1LeUMzQmlFUXg1ZjlZRlMtZzdpX0VLN3p3MkRzb0t6a3g0MEJJVFhOa3lpTEw2SndYR005eHFrSmxUMHUxblk4dDZuR2VqQlVOaHJCaXktclB6OTcycHJsNG1xbS0wMVJsOV9PWHhSa0FaYU1saWRV?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "TRAILER",
+   "clue": "Album: Feludar goyendagiri baksho rawhoshyo ___",
+   "col": 9,
+   "direction": "down",
+   "id": "2D",
+   "row": 1,
+   "source": {
+    "published_date": "2026-12-30",
+    "title": "Feludar Goyendagiri: Baksho Rawhoshyo Trailer\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+    "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOdWFNMEhNZlg2c3prdDdJMG5jd2JkQlpVUkpwaTYwWWFhMUZyX0pjV2Q1VnhvVE5xWW1rb0NvUGdrOC1YZ2JXeWhFZHZpbTNpaEdvZXBaUlZGMUtHNjNtX1FyRzhLRFh4Y3hPY2FqQ2k0RlF6bm1STFp4ME13bWJXWmJRbnZ4RHJuVmhwQUJJN2ZsYzdMYlhBc2FDZm9Zb2wxSjYxR1ZkMV9EdWFDaEFXM0doVzU5ZkVpdU9vMzFOWWt2XzhPZldRdnd3RHN4NTZTTElkLTBBWmFtRmYwTVVPbXVDM1M2d0ViM3prcVRNOVBpc2pnMUlyU0FXSU8xbXNvWFRneGxXb0FUenhpM1RleXhVdUZ6WmU3YloySU9jTmw4eXM1VE5RVmRxMXdOX19MSlg1bG9qQ0xaRGdBZzAteTB5dzRBdVY1OFZMUzFleEhlUWo0T1lFWHFsR1JFRVoyNnpLY1I0Sk5LaGFqVl9pTUVpUGxuTUVoTkU00gGAA0FVX3lxTE5TX0tvU19PTld5NzVTSWlIUUo0RzZadm9CSE9UdkRPX0JReHp5ekdsZHhHQ29fSWNreTB3V1M0YmZSY04zWWlHbFpvUHpUV1dfNkNIczRFamxfc0QxbVYwSTJnT2J0YUZ4bzRVdFotZEhyQ0JLTVhjRlJ4aU5qdlRtSks5WHU5TGVvYXVEbEMtQjR6d1FBQ0lJTWZHQUJ3ODJSY0ZWMmlCYlpKNnlBdjdZbWxkMEsxVUtSSjBJTW1ubFpJZWVubVRZRkNxSnVJZ3VManJFa3NOeGM4ZHlrclVfbTd0ME44dzVIdzBqY2JhZV9nb2ZHbEx5Tkg0ZS16RTlha3FaZUp4N0xzVjdEYXdhY2VHWF9aQzdDeUtuRlpZelMxUmpaOE9jZ1dQYnRUeTR3Y1ZJMV9DMFNqam91ZF8yOW5VZGd4aUZWZUF1UHpLenluOF9kZzE5SGZidUJtSVFnYVVuZlczY1BSb0FfTWg1WHJtMEI1akN4XzlyNTEtSg?oc=5"
    },
    "topic": "entertainment"
   },
   {
-   "answer": "GUREZ",
-   "clue": "Politics: At least people are killed and dozens are reported missing",
-   "col": 4,
-   "direction": "down",
-   "id": "2D",
+   "answer": "CHINA",
+   "clue": "Music: New Dune film to be released in ___ despite",
+   "col": 1,
+   "direction": "across",
+   "id": "3A",
    "row": 2,
    "source": {
-    "published_date": "2026-12-31",
-    "title": "J&amp;K Congress observes two-minute silence for Gurez avalanche victims; urges swift rescue, relief",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUFU1bEhBRmlNUnM3OHFWWFVnaUtKWEpiVFBZQjlNX1NtNG5uaWdRVjRQeS1kLVhCYmtWN1pOSy1NVzFLOWs5MnpDa0wtVk9HRTd5MWRLZ09NcHduaDhoUll5OWUtLThKSUd6V2JmN3FWR0t1NTBfSVlqdUhBd2YzLXBVMmJJOXpidXdPN1J4eWJFNXlreHp3TFJUbXlJTEl0dVRxLWNWMlZMT1RYeGZENjdoUVU0SlItaVpIZUxpQm5UMDA1NWNjWGZrTElvT2NpRWZURjR6QjJQZDR3T2NwYTNYcnBQX0xPVjhEZTJB?oc=5"
+    "published_date": "2026-12-30",
+    "title": "New Dune film to be released in China despite cancellation of premiere",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRUFlSVZ5em5OdV93TU5pSkpKNmx0M2hZOHNpQzJFOFd5bzVIUGxrUlg5TzJfc004VFR0RkhDdGpDYTlEOVNCS1RXejlxZzhzZmpUczlncXlZdDg?oc=5"
    },
-   "topic": "current_affairs"
+   "topic": "entertainment"
   },
   {
-   "answer": "BELARUS",
-   "clue": "Economy: Irregular crossing attempts from ___ into Latvia",
-   "col": 6,
-   "direction": "down",
-   "id": "3D",
-   "row": 3,
-   "source": {
-    "published_date": "2026-12-31",
-    "title": "Irregular crossing attempts from Belarus into Latvia hit 40-day high",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BcUpVQ3puZ1NMMTBuZ0w2Wmk4cTZCZ2tTQ2RVak9yNDJSSms1Ul83WXU4VnQ5ZW5hVUNjU2JrQlpiRUUzbzFTTjRuaE5Zdw?oc=5"
-   },
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "UNION",
-   "clue": "World: Our nation has set new benchmarks for progress ___ Minister Shivraj Chouhan hails PM Modi's",
-   "col": 9,
+   "answer": "EUROPE",
+   "clue": "Tennis: ___ seeks to turn its waste into resources the circular economy as an industrial opportunity",
+   "col": 5,
    "direction": "down",
    "id": "4D",
-   "row": 3,
-   "source": {
-    "published_date": "2026-12-31",
-    "title": "\u201cOur nation has set new benchmarks for progress\u201d: Union Minister Shivraj Chouhan hails PM Modi's leadership as 2026 draws to a close",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUjFkbUIzQjV1VjJqdUJlOXcyRjBOMU13MnJtbUd1WWNpdHBjYW13M2h6dkNVZTlCbWFYN180aG5WTGVsQVFvUFdzVmZxWHFpNXQxa1FNMHNSTDVJT3FZR0lPWjdZb1pLNUNUNFl1ZE5vbGxGY1ptM0JjSFJUeWMtOXZHNko4LVFFcUEwaE1YUGNVNkc2RE1qUG5ocndTQmE5d05iX3hsR1IyQ3VHaDJPMGNIaW1oTTZkMW5QQXQ4WUFnVGxaXzBLQTdIdmhSOHlDdDJmOGVoN0pWeHI3clRDeUNlSS1Jc09JZVRPUGl2T1VRS3g3dFFWZ3czU243SGIzMWo5TXlfbW9heGxZN1V4ZVA2VzBHT2N5TlhtZzBLN044dVE?oc=5"
-   },
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "FORMER",
-   "clue": "Law: ___ judge Imtiyaz Lone and prominent political",
-   "col": 2,
-   "direction": "across",
-   "id": "5A",
    "row": 4,
    "source": {
-    "published_date": "2026-12-31",
-    "title": "Former judge Imtiyaz Lone and prominent political and social leader Nilofar Sajad join Apni Party",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeFRKaWNBZG9vM25INll0UkdMNDdlMVlFQWIzNDJKZmgwMmNnWkpqUk1NWWVGVWhZTGcxN293M0lwRm8zZnQxOFY3VGtwTnBhMGN5bzdGSWJXemhsZ3JuM09wbTVhQm1LR1hqdEl4WDdOR0Z6eUdTSWF2SWlVQVc3VlBvRE9YZ3RWaDVBVWxQXzBDdUJLc2E4ZnhwMTVIRVR6OFB0UHVYdVJWMzcwR2hTYXhuZUMzelE1a2JITnJ3SQ?oc=5"
+    "published_date": "2026-12-30",
+    "title": "Photo gallery: Life in Europe for UND hockey players",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJ3enJQa3djVGNPOFZNRHZCcW9QTnFYblY5eEV3NEVIX1h5bGs2d0RycGtWV2d4b25FWlVHSXNIYlllUkVMVzdRZlZtMTFjc1pzVlZfVFd1cXRSeS1JX1N6VkdnRmxqTkhDcWk1NWZwSGpaXy1UeUw0aUU2TGdHanJRWUIxb3hjT29jd2xwbTUzcXIybVRRSl9MVlFua2xSM3FNUQ?oc=5"
    },
-   "topic": "current_affairs"
+   "topic": "sports"
   },
   {
-   "answer": "FROZEN",
-   "clue": "Album: CHIMNEY TOWN ___ in Time Anime",
-   "col": 2,
+   "answer": "ANDRE",
+   "clue": "Tennis: ___ Agassi and Steffi Graf business ventures How tennis legends built",
+   "col": 7,
    "direction": "down",
    "id": "5D",
    "row": 4,
    "source": {
-    "published_date": "2026-12-31",
-    "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVVTSFhvUVFsenZ0M0M2a3VHSTQ0WVRFX05fNmt5NXZra2xEVldsU2pFTEd6OGtKcjFIWGRWZXVzcnpQRW8zTVBSOWRpbVIwbkJqcTNFb01FeFdUNlNnWmJYX0FVUjhKZjZCX0dJUXhydmV4SV9RamVPSDVOTVJNV2FNamhwOVRtbmw4czBzdw?oc=5"
+    "published_date": "2026-12-30",
+    "title": "Andre Agassi and Steffi Graf business ventures: How tennis legends built their wealth through investments",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOb2RFbVRFN2tTOUxFbk9wQ2RKTnhPdzZnRFV0NDFmVEZ2LTl4R3FTbGk1bmZiSWpuT1dmcGMySzZUUV8tSUFhV19aUEFrRktWanV3VGFMXzJKc0s3TDgtVVJvV1RyRGpHRF81N2lTcFduRXVIeWVRTE9ybk9KRm5GUWltZGxXQ1JCUkZPOFZTcDVoMm8tc0lWcFNiTDlLTzJqTk9uN2dRTnhTejVnY1lNdGR5a0ZUbERkRXcwNjgtWGNZWVZsdmw1ZmVJSHlFX3RlVTZLODJBeVlpa1pxN0JZZE1aRUNUb1ppTlUtYTU3MEtZYk4xX2lyb2txa3VKZUNZbXdFNXlvbHNEcTh1Ums2RmNjbi1iSmlmbUNCZmZicWhKZy1xOU9BbURjM00wM2JvcTg2aTRtcE91bU01enhrcmgxa3Zad9IBywJBVV95cUxOU1VZclBfbWZHU3I2dDJFN3dwcXQybS1NZjZBdGYwTE5USHJicHUyR0RQbEg2MFY5bGpLaGcyVlQ3TEN6ZlVtaERacDh2RjFxRFhKMXprOEt0OVhjWi1YQk1LaXBIRi1XdXNpbHhFbU52YXNfR29ybTZCbDNYUkxBM2toa1llWE9kVlBjNl9wSm5OQ3Jjd3dwSzhqQkpPZGt3UVl6Q2NBM2hMQ1hNUy1GYjIzcDZCRHh6dEw1MXBSdFdkOWtyY0pvX2FGM2w0YkFzOHVHbU5YTEMwUjA4R0tzX2NZUS1EN1hCZTVVcGg3TFdOUk1wd0c0V0FWN0tNcVdDTVVxZ0NackcwdThSQWNJZzRUendsamVYQ2RSbHc0cHpPVjdOckNZbW4wYjFncXNJN0xKem5zNDNKWDNEOVVMaTF0bmxKZ0t0MEo4?oc=5"
    },
-   "topic": "entertainment"
+   "topic": "sports"
   },
   {
-   "answer": "ARJUN",
-   "clue": "Film: ___ and Atlee\u2019s Raaka\u2019 faces further delays film\u2019s shoot reportedly pushed to May amid VFX",
-   "col": 5,
+   "answer": "JOURNAL",
+   "clue": "Cricket: Tennis ___ December and January",
+   "col": 3,
    "direction": "across",
    "id": "6A",
+   "row": 5,
+   "source": {
+    "published_date": "2026-12-30",
+    "title": "\ud83c\udfbe Tennis Journal: December and January",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oUzAtczFnT1lTQ2xJS3NWbWFPYTFrM0VoTTM4bXFUeEF3MWpsSU9uVnJEMFhRTWJTZDAtWFpIUkt3TmlUWVMzUkllLXliRGk1N2N6XzhPT2tiMERDb3doQkFtXzJmMmNqRWNN?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "HORROR",
+   "clue": "Celebrity: Entertainment in ___ hits Hollywood flops",
+   "col": 4,
+   "direction": "across",
+   "id": "7A",
    "row": 7,
    "source": {
-    "published_date": "2026-12-31",
-    "title": "Allu Arjun and Atlee\u2019s \u2018Raaka\u2019 faces further delays; film\u2019s shoot reportedly pushed to May 2027 amid VFX",
-    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOanBTSldYeThBT21oNnJodXVTV2dVUWVWSlJnTGE4REZNclJfM25jNmtrWXhzY1hodUFFWmJ5UjUxVGR6QkoyOWZwajl2aDZpUVh2TXN4bFhUMElKT0h5VDZsTEJNMHNSTHZNSThjRl9JaVZzaXhJX0pVYlhyNlN0Xzg4TWtBQy0tWVAzczRpdVk4VWNLcTNQWDVfZTJncmJyeGJ6QmFIR0l3QVhvU3N5bTE3cWw3T2Fnbjh1aFQzTHNzdHFiWmMtNU5yVTh5TXdiSkR5NEstXzBUcUFiaXdQcXVBVDRoTGl2TVF5emg3RDZBemphLThvQkhjVjhBeHJGOG5QUG9HV3pOdXllOVVmS1hMYjRRNlBiVVFJREtOdlJyaThYTzFieXpGSHJZUlHSAbQCQVVfeXFMUFhiZHNrTWwwSkE3LTBkSmpfYkJjVEdjSjJrN0hUellVQWw1QlY1UXkzMUVBUE1UOHdLb1paMEJvYUExRTRHb1lpZ2x0aExJREZwb0QwQWF3VnZLNHFKUjktT0x6MmFLT0hLSTQ4NmJjS2VBd0ZkSkFDRU9yN2RWanpvcUFrcGpQZHVjZXd3UXhsMDFZRko0MGlmZXNySk1BUTcwU1JnazR0a1F3X3ZVQzRMa3VjVEV3Qjl1dHlFbVFhOG95and2R3FFa0pGN2puWk5jd2R4NGlHUmlMdk9vWG8wU2piUFJTOWNhTzNfeEhEVHRmRDI1bUI4b0xMcGpCRy1HMHVsbGV2QXlSUTlKWHV2eWNPbUswVng5U0VsUHAzYVBFbFhiS29aNGQzbmZPOVVOUzA?oc=5"
+    "published_date": "2026-12-30",
+    "title": "Entertainment in 2026: Horror hits, Hollywood flops and Britain\u2019s rising music stars",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVU56UTVvZjFvV0dibkp2VGVMLXBlcC01WHFvVVNJX25aQ1pDQUd1X2xuSWF6SDNKYlVla3dscmRHMDZ1ZWhVcGtERDZ5bk0zM3Jma0ZZNWdZOHZ0U2FaeENLWTZFcjV2WjBzTXBydXZuUVV5MzVRaF9Wc1hYVFdlbHc1T0k1U2ZwRDVOamZ6b0JfZkNkT2c2QVFEcldXQ3NMWm1GeW05MlU1OENiUk1oQmZQZXNVeGJYUnpyUGVjYkZWb3owQmJJSHE3NA?oc=5"
    },
    "topic": "entertainment"
   },
   {
-   "answer": "ENGLISH",
-   "clue": "Football: ___ cricket warned to expect major finance hit after slump in Indian media rights",
-   "col": 1,
+   "answer": "VIDEO",
+   "clue": "Tennis: ___ india entering a new era of identity Politics",
+   "col": 2,
    "direction": "across",
-   "id": "7A",
+   "id": "8A",
    "row": 9,
    "source": {
-    "published_date": "2026-12-31",
-    "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3FsZGpTUjg5SU1Rd1hrUzlwYUJrM3lBMWFkaThlZXZ1NXUtUEgzbGpOU3RHTVBFRmhGWG4wU0IxUlpqazAxQjlSY2tIS0EtSTltT20xbzIxQ1lHM1c2NDUyTVdNaFdfcXVHOWxiR0RCeXV2bUhLSWtSR25pTzU3WHgxWnVYT1lBWDZ3TU1EcjB1YnlWdGg2MmNXUnY?oc=5"
+    "published_date": "2026-12-30",
+    "title": "Rappler. . Alex Eala: The tennis star serving history for Philippine sports 2026 has been nothing short of a momentous year for Alex Eala. This year alone, the world No. 15 achieved a series of historic milestones that put Philippine tennis on the map even further. In this year-end video recap, Rappler looks back on the moments that shaped her best season yet and previews what\u2019s in store for the 21-year-old Filipina tennis sensation.",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWi1udElDVHVjMVVRVGRPUWtxRFNHb3NraUZpMWx4a0x1LXE0YzFWRUhBTVpBdXNyZDNvaktQajVVMEdWX1F6UkJXQ3FoTGdKemZSM3JtSDNhUGtBNjh5bGgtQWtnclFDWW1uODFHWm9paXhlOGZhMFA2QS1wNEE3Z0ZTS1duMHBJVldCcnZ0MTdhSTZLWTB6VTJZYV84MXlJVFNNa2pkZ0ZUQ3FDV2FTZUtuay02cmp5aFMyVXp2LTc5RTJLSmw1UTZrTjRwaTVWb1N4OXlhTnNKTldM?oc=5"
    },
    "topic": "sports"
   }
