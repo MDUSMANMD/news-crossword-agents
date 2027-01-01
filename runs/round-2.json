@@ -2,24 +2,80 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-27",
  "grid": [
-  "######S#A",
-  "##TRUMP#L",
-  "######O#I",
-  "###ZVEREV",
-  "####I#T#E",
-  "####S##M#",
-  "###CHINA#",
-  "####A##N#",
-  "##SALMAN#"
+  "#######C#",
+  "###BIHAR#",
+  "##S##A#A#",
+  "##EVENTS#",
+  "##N##D#T#",
+  "#CITMS#O#",
+  "##O#A####",
+  "#FRANK###",
+  "####N####"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 7,
-   "answer": "SPORT",
-   "clue": "Cricket: Nordic combined Olympics Eliminated Skiing ___ Women Events",
+   "col": 8,
+   "answer": "CRASTO",
+   "clue": "Sport: Badminton Tanisha ___ keen to upgrade Olympics",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton: Tanisha Crasto keen to upgrade Olympics experience into medal | Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZVY5R1dZVTdQblZOWHMzM3BQeGp1THNRVmZvUG1zU2tibzRMVUg4Z2Z2ckduNklvLTVuR0Q3VTlxbm1PWTlDUGlya1JId21sZ3RJeUplNXhYZXpLRzhTdlNxS3pNNmVhYjhtN2pZQjRkYUIzRjllMm5OR3E1MFBSTE95YjNBNVhQdG9sSUJoTGFzZnRtWWx3VmRJajRxaWZybUZkNDhjVngtU1RBeUwyMzdLS2ZUdklJWWpSWXRLdlBaeDNJUTlPbTRQbE5ZWEFvZHVOcWVId9IB3AFBVV95cUxOaVoxUVA3VXhoOTZyUDJzNkhBV2xydjZuZUJRcUw3bnpFcVlBTU1PenlLNTNoQU80NTBPTmdFaFphN1VKdHRxWG5La2RqRU8zblFZNnhqTzc3Wk9KU19UUWtPU0tXcm8zV1NFMGtxcVdwbkRMZXRyU3pQZThpMWN2alpZU3dtWFdSMDF0em1Ma1FWLVA2c0FzYXQxR20yRFc3NVJfczdzNGxxeDJ2c0xPX2NEQTVnV2lFbDZGYjJtN3d6ZUZlb3g5RXZQYnJIMm5QakZ5bDdWay11RXJP?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "BIHAR",
+   "clue": "Current affairs: After RJD rift ___ Congress looks",
+   "topic": "current_affairs",
+   "source": {
+    "title": "After RJD rift, Bihar Congress looks to reclaim political ground with yatra",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWmdGQkJ6OUFBb0hwUzRyY19EcjkxMDEtM2s1Mnp0WW80VGhBc09xeWY4Z0VqRThaaktaS2gtVEtCX3BhQ2JsSUQtYktRdnBLdVhrUDNiZFdVS01NY0Jza1N2aXZaakJZdnJDdHRwTzVNRDFOMmt1Nm10N2xzVHVDR0I0M0E2Ri1ua1JKTEpVdkQxQ3UwV1l0ZXpManRtaXZIYWNqY0FkVFlnNmdvMTZqS0RHZ1lBT2swbHQzaUlJbmc4OHdvdUhWNEtpWDdiSHVsdFI1YmVOSmLSAd8BQVVfeXFMTzN3UFU2ZlJTZkxRZVVXRFk0NmxDRW1rMmFnTGprcldsaHE4OEVKZEFVU28zNWdvV2Y1dndDS0tiRTVWN3BpSERxS0xMcEd6OFJOQTZXNDkzODIwT0dwNU1VbXZKZ2xUZ2RUY3hhaDR1QWliRHZqWEZBdUI5a1JKMVRERXQwRTRfS0pBWlNBZ21RUGI2TW5MeTZtWHJZN3lRRjBBZXlYNExCSXAzZXl0Y1dYN3VHaTN2YWZ0X0NiSld1ODQ0WndQeGw5WmVWRlNVSXF4U0ZvY0plMk5YRUhtZw?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "HANDS",
+   "clue": "Entertainment: Shreya ghoshal joins ___ with sitarist rishab rikhiram",
+   "topic": "entertainment",
+   "source": {
+    "title": "Shreya Ghoshal Joins Hands With Sitarist Rishab Rikhiram Sharma For New Song: Report",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTmUtN1Zza215OF9nclhXNWYzaWFpc3Z2Z2owTTVIenFzMTNpeWZpbm9yZ1V5V0pCSVhPOGFnUEVjYnFlVkJNMWYwSW1mSEJ3UUFMQ2h0cHN1ZFhpT0h4YVBEbXR5UDNjb2JFdGZpZEY4eFJIbmx1RE1ZeW5WajlLQjlyeTdHNnpaRHJnR0l5NUVoaEoxX0ZLdGpvR3Fyc21jS2hDaVZpcm1XaU0wdDk3WGNaTGZmME0xcXZrS1Z2d2xCa01KeWfSAc4BQVVfeXFMUEd3V0VTSnRESnFrMzVZRGN0M2FkLWRUbVJVMkdvVnMyaC1VenVoanE3N3JhbkpVdE44NWxXU3I3bkQyaUhaWF9LRTNtT20tUERuWm9QSVF5anI4S2h5SHZMQm5SZUxqaWc1UHQtcXB2ZDhpRlhzMVhnM1pjcUdZOU1ldG8yVnBJUEVEX28tWS10Y1V6VDlPZHNfem5FYW9vZmtrUks4cEdGWG02V2dXVHhkbDdxRXhscE5tZ2JYVkxwNVp5UDRHVzZIcm9KWkE?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "SENIOR",
+   "clue": "Sport: Final day results th hockey india ___ women national championship",
+   "topic": "sports",
+   "source": {
+    "title": "Final Day Results: 16th Hockey India Senior Women National Championship 2026",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORXhOSkJJV0ZZQjlBYUNDYkJiX1QySHNTYms5ekZNTVg5cmZzUWVsbWxaX1ViYmpwUzhyZEtHUTlpWTRzdkpiUEtZcUZpT0UxdXFxOWpDWV80S3dfaExOWmRsYlhTN0IwVENpR0N6djJNdDR2ME9kOXgtQmxyVGVwTk1CbEF5WkVMLWFRVFlmQ3RscnlkdmUxd2pxc0tHRUVwWTllUVJoZWVyZ1hJ?oc=5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "EVENTS",
+   "clue": "Sport: Nordic combined olympics eliminated skiing sport women ___",
    "topic": "sports",
    "source": {
     "title": "Nordic combined | Olympics, Eliminated, Skiing, Sport, Women, Events, Ski Jumping, Equipment, Scoring, &amp; Facts",
@@ -28,68 +84,26 @@
    }
   },
   {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 9,
-   "answer": "ALIVE",
-   "clue": "Film: Eastern Kentucky music program keeps Appalachian tradition ___ for over years",
-   "topic": "entertainment",
-   "source": {
-    "title": "Eastern Kentucky music program keeps Appalachian tradition alive for over 20 years",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHNZM3A1aldVb2xObDhEMUxmRlVzNkl6X1hFanB0anY2YjVvQjJoYjVIMVNUc3NoVG1jY3N4eVB4NlZfeVRvd3duRGdPa1RodjZVNVRzeTFwdVh5dXlMVzJfUzR5VWx6b1poRXoxdWRjMVdBSWpYenNfQXJlYkxHODB3bTJHQXVfdXc3TnhIRURRZHlHNlhSeGFhN29oSGEwRUlEVVZTaXhVbkNqcTQyNlhiY1RZU1JkYVE?oc=5",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
-   "id": "3A",
+   "id": "6A",
    "direction": "across",
-   "row": 2,
-   "col": 3,
-   "answer": "TRUMP",
-   "clue": "Economy: ___ Plans Ban on Transfer of Looted\u2019 Welfare Money to Somalia",
+   "row": 6,
+   "col": 2,
+   "answer": "CITMS",
+   "clue": "Current affairs: Wuhan ___ technology co ltd class",
    "topic": "current_affairs",
    "source": {
-    "title": "Trump Plans Ban on Transfer of \u2018Looted\u2019 Welfare Money to Somalia",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlFzME45NDJnUzB0OC1BWUdmbldlcFpfUm40TWUwNlpUekQyTGl2d19ZMkJSRjRPOXNic0VoNGpNcHpsOTBpSm03RGtFQlpMZkdnTXBKaFo3bzA0eVExQVZpeFZVNVZXRXlhdXMxYTRveDlkQkxlbHZoNVN5WVhEeEJ0TmtueFA4d1pqZFVCQmlwSnBkWDNEX0pCNFg3TlcyWHNTUWxONkNfZXpmdlR1dTZ5UQ?oc=5",
+    "title": "Wuhan Citms Technology Co. Ltd. Class A Market Cap \u2013 SSE:688038",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVb0lpUFQtMVdlR3FOd1EwV1N3LVItNVRjbG1XdnVySnl3OGdsSkxUa0hxd2RMUU9WVWlZT0hFTktZQ0JLZ09XOE94XzdMdXJmeTJpUUxmT1ctRUdTVzR1N1NIT3ZHRkZYVXlISGlXNzFBTll3bDFWQw?oc=5",
     "published_date": "2026-12-27"
    }
   },
   {
-   "id": "4A",
-   "direction": "across",
-   "row": 4,
-   "col": 4,
-   "answer": "ZVEREV",
-   "clue": "Cricket: ___ I don't need to change anything",
-   "topic": "sports",
-   "source": {
-    "title": "Zverev: \"I don't need to change anything about my tennis towards 2027\"",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkhodUxaYUtJMU1IaVhoTTVIdUY3aTFwN0ZxaV8wX1owTTNDMDNOWWFtc2VJVkY3YUJOeW1oM3JTdG1RZTJwNjFTTVJndjhRZWV1bDB5M0xyWkRzWHphNmFiamVOZmVtdU5VS2JoR2NSNHhWMkdrYm9PQzJFTThHOHIwRG91ZDFQZUd4Q01QZ2pvaXdKUEVvNS1GelZfckdLdl9lZmRJNmoycFlEREE?oc=5",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 4,
-   "col": 5,
-   "answer": "VISHAL",
-   "clue": "Music: Was Vishnu ___ and Mamitha Baiju's Irandu vaanam' inspired",
-   "topic": "entertainment",
-   "source": {
-    "title": "Was Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' inspired by the Kannada film 'Murphy'? Fans point o",
-    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcFZOUGtlTUc2NkdPR1hzc2VLVmc4NGFoOV9JVjNPdnBwMFM2MzNGLThwNjd6VmMyR2JRX282MlQ1QUpFMURfUHk1T2IzUS1lcUpPVWFmbVl4VXQ3VWFCaUo3VER3NWNyS3dNSlRzaEhzLWhWeS1ocW1wVVdLVVJBcDNuVENoTENXZlNrUDdhR0g4LVdUdFdYZHNmOTE0OEZhczdGRWlXeGU5TjZjVkNXbFM3MC0weXJJMXJLYnNfclA0eTdTRWg5Z1J5aFV1V3pVOVlyUWJrWllZejFtS1ZSdFZxckZLRFMyTERzemxHVmxMaU5ZRy1PNHdITm9ZWFotWFlSZ0RGRENJZHY3czdoSUt3NzE4Rmd0ZHpBazBUZ3FWSHVXN0VXVGhOQ1VIcmFTOUQ0X1RwLWNUbHdHQldkV0JrZnRlcDRmWWhrdnFtQ0lsbHJZ0gHaAkFVX3lxTE9vZmJNZEcwSGZXYzdLbnJ3ZFdiNmY5YnpfYUlqZTQ0QS1ZeklTNlZvZUhxOHRKOEJHenJMZEdvTWJyMDE0Tmw1ZVk5NUpPazJRcnVselR0NWJ0aHZUaURKTFpGdHdTUXhmMFBYY0RQbnZoSWg2dGhFLUR1aEl4dmswZG80SmRjY0NtQ196VmhEZDJzVGhfU3RVNllCS0pQclR4ZER1NncyZ0ZtRXFubnRLUkZVd3ZaRlMyV3czTGZsdC1SUG1zeW1kTTFYWUl0dEpUUWV4MHBYelRwMjZBbjJzWWwtc0t0MmMzVU1BaUJjNEJObzdKLVVUZ0lzV19zMVNtTEN6a29ZcEdGLXZUZ1I0MVJFS1EycDZpSmk1T01Tc0Y2Tmk0aDg2NDR4cm5aN1BUWGNXS1V2S25wWWdrelVSbnUtbVFrQWNiUlRmQjhuWmZMWGFWZFl3c3c?oc=5",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
-   "id": "6D",
+   "id": "7D",
    "direction": "down",
    "row": 6,
-   "col": 8,
+   "col": 5,
    "answer": "MANN",
-   "clue": "Tech: ___ Ki Baat PM Modi says India's economy grew nearly in crore people lifted out of poverty",
+   "clue": "Current affairs: ___ Ki Baat PM Modi says India's economy grew nearly in crore people lifted out of poverty",
    "topic": "current_affairs",
    "source": {
     "title": "'Economy has performed exceedingly well': Top quotes from PM Modi's last 'Mann Ki Baat' of 2026",
@@ -98,30 +112,16 @@
    }
   },
   {
-   "id": "7A",
-   "direction": "across",
-   "row": 7,
-   "col": 4,
-   "answer": "CHINA",
-   "clue": "Screen: Xinhua Commentary ___ economy is built",
-   "topic": "entertainment",
-   "source": {
-    "title": "A Bollywood war film about an India-China clash that cannot even mention \u2018China\u2019",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTXlnODBQdXFjeHVXZWdhZFN4M0l6M3RKOFlvdzYxM0VnX0JfM1VIcEpWUzIzNHhqbnNnRnFtNEthZU1oLW5sRU4tS3JLUmNnN3RfQVNuQmNuLWVXU0JXcDNUMF9vZS14RE5nN19ETE5HZ0dLMkNKRFpIRktuRGdVcXFxUC1GeGlYSDllTUJuTGdreTZlS0hBbjZJSEQzbVFhRGpTalN0clI3cEdBTk1Xc1BqQi1KQkZqYmZFTENMeVppendJeGJVNkFrcFJmNWhJ?oc=5",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
    "id": "8A",
    "direction": "across",
-   "row": 9,
-   "col": 3,
-   "answer": "SALMAN",
-   "clue": "Screen: Monster title glimpse ___ Khan is a ruthless killing",
+   "row": 8,
+   "col": 2,
+   "answer": "FRANK",
+   "clue": "Entertainment: ___ ocean surprise-Drops his first new song",
    "topic": "entertainment",
    "source": {
-    "title": "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1FZQmppcUg4N2NqY2txa2ZoeFMyTTVIT1BqOEw4Y0VZSkRqMWgxckhueENoYmNqSXJiU1oyejNGZ2lQbjhNWW9GSGNQRUhFYlZ0Z0JNVGRUOUZXbWlydzdvM2IzMzBrSEx0Ymt2SHYzeU5SOTFCb3oydkpOaXpkLWdSSTAwNW9leTVqYWtpUjgxNVE3RUN1Sko0M082enpYUS0wOXUtNl9ic3BsdU40enNSZmg3TjZoMmFXODJTbDlLSjdsOEtRd2hiUGt6em9mYk1nLUdta3HSAd8BQVVfeXFMT2xYLUpUUXJxSzJjT3FqazZKLUozdm5pMGpRdEJXY1BJbFZIQlhlVjh3eExKVU5mZUF6am5xMVhQYzlEdjduNENyczNfUURwekVOZ01oVzRCcl9QRy00OVFETHdLWE9IZ1JYNHhvcVhyUjhORkhla25CSUZNYW1EWnNQTHdKOHFaWVF4b3JvZXM0d1dVa1ZfcHA3bW5HYndoSjkzSjZMaTlUaWZSQUpqUTdod1FXREJIUlZmT2dVeDdWajJiQXVBQ0o0TDFCeERSUGpQM2ZDdXNPWHJYZkpVRQ?oc=5",
+    "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNanpVZWlaWk5ZM2haUzZVTkhvcVFrYUJvZFBJc2VDbnp3QmNudGFELUFFSTE2UlhXd0prNDl3eERJakJRdDNFZjV2SGsydUw0Z0xTeUtmMFFUWDd2VENNd185TlRuTHN5OUtheTNoSWtPeHVEMzZEYTczbmwyOEZyczFrM1E4dWZ6MGc?oc=5",
     "published_date": "2026-12-27"
    }
   }
@@ -131,74 +131,74 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "8A",
-     "guess": "SALMAN"
-    },
-    {
      "word": "1D",
-     "guess": "SPORT"
+     "guess": "CRASTO"
     },
     {
-     "word": "2D",
-     "guess": "ALIVE"
+     "word": "4D",
+     "guess": "SENIOR"
     },
     {
-     "word": "3A",
-     "guess": "TRUMP"
+     "word": "5A",
+     "guess": "EVENTS"
     },
     {
-     "word": "4A",
-     "guess": "ZVEREV"
+     "word": "3D",
+     "guess": "HANDS"
     },
     {
-     "word": "5D",
-     "guess": "VISHAL"
+     "word": "8A",
+     "guess": "FRANK"
     },
     {
-     "word": "6D",
+     "word": "7D",
      "guess": "MANN"
     },
     {
-     "word": "7A",
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 7
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "MURPHY"
+     "word": "4D",
+     "guess": "SENIOR"
+    },
+    {
+     "word": "5A",
+     "guess": "EVENTS"
+    },
+    {
+     "word": "3D",
+     "guess": "HANDS"
     },
     {
      "word": "8A",
-     "guess": "SALMAN"
+     "guess": "FRANK"
     },
     {
-     "word": "1D",
-     "guess": "SPORT"
-    },
-    {
-     "word": "2D",
-     "guess": "ALIVE"
-    },
-    {
-     "word": "3A",
-     "guess": "TRUMP"
-    },
-    {
-     "word": "6D",
+     "word": "7D",
      "guess": "MANN"
     },
     {
-     "word": "4A",
+     "word": "1D",
      "guess": ""
     },
     {
-     "word": "7A",
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
      "guess": ""
     }
    ],
@@ -209,35 +209,35 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
+     "word": "2A",
+     "guess": "BIHAR"
+    },
+    {
+     "word": "4D",
+     "guess": "SENIOR"
+    },
+    {
+     "word": "5A",
+     "guess": "EVENTS"
+    },
+    {
+     "word": "3D",
+     "guess": "HANDS"
+    },
+    {
      "word": "8A",
-     "guess": "SALMAN"
+     "guess": "FRANK"
     },
     {
-     "word": "1D",
-     "guess": "SPORT"
-    },
-    {
-     "word": "2D",
-     "guess": "ALIVE"
-    },
-    {
-     "word": "3A",
-     "guess": "TRUMP"
-    },
-    {
-     "word": "5D",
-     "guess": "VISHAL"
-    },
-    {
-     "word": "6D",
+     "word": "7D",
      "guess": "MANN"
     },
     {
-     "word": "4A",
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "7A",
+     "word": "1D",
      "guess": ""
     }
    ],
@@ -246,8 +246,8 @@
   }
  ],
  "expected": {
-  "sports": 6.0,
-  "entertainment": 7.0,
+  "sports": 5.0,
+  "entertainment": 4.0,
   "current_affairs": 5.0
  }
 }
