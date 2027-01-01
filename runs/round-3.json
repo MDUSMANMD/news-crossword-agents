@@ -47,7 +47,7 @@
    "row": 2,
    "col": 6,
    "answer": "UNITED",
-   "clue": "Sport: A point for Palace as Arsenal plod",
+   "clue": "Sport: A point for Palace as Arsenal plod on Rashford\u2019s rocket lifts ___ Football Weekly video",
    "topic": "sports",
    "source": {
     "title": "A point for Palace as Arsenal plod on, Rashford\u2019s rocket lifts United | Football Weekly \u2013 video",
@@ -61,7 +61,7 @@
    "row": 5,
    "col": 1,
    "answer": "MUSCAT",
-   "clue": "Music: Saudi Film Commission highlights National",
+   "clue": "Music: Saudi Film Commission highlights National Film Archive in ___",
    "topic": "entertainment",
    "source": {
     "title": "Saudi Film Commission highlights National Film Archive in Muscat",
@@ -75,7 +75,7 @@
    "row": 5,
    "col": 4,
    "answer": "CLASH",
-   "clue": "Hockey: Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player",
+   "clue": "Hockey: Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player of All Time Ahead of Riyadh ___",
    "topic": "sports",
    "source": {
     "title": "Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player of All Time Ahead of Riyadh Clash",
@@ -89,7 +89,7 @@
    "row": 5,
    "col": 9,
    "answer": "IRAN",
-   "clue": "Tech: How reshaped US politics Maduro's capture a tariff showdown",
+   "clue": "Tech: How reshaped US politics Maduro's capture a tariff showdown war with ___ and a blue midterm wave",
    "topic": "current_affairs",
    "source": {
     "title": "How 2026 reshaped US politics: Maduro's capture, a tariff showdown, war with Iran and a blue midterm wave",
@@ -103,7 +103,7 @@
    "row": 7,
    "col": 4,
    "answer": "ANDHRA",
-   "clue": "Cricket: Six cricketers returning home with trophy",
+   "clue": "Cricket: Six cricketers returning home with trophy die in ___ road accident",
    "topic": "sports",
    "source": {
     "title": "Six cricketers returning home with trophy die in Andhra road accident",
@@ -117,7 +117,7 @@
    "row": 9,
    "col": 2,
    "answer": "KOHLI",
-   "clue": "Olympics: Tilak Varma becomes youngest Indian to score runs in T",
+   "clue": "Olympics: Tilak Varma becomes youngest Indian to score runs in T I cricket joins Virat ___ in elite club",
    "topic": "sports",
    "source": {
     "title": "Tilak Varma becomes youngest Indian to score 2000 runs in T20I cricket; joins Virat Kohli in elite club",
@@ -143,10 +143,6 @@
      "guess": "ANDHRA"
     },
     {
-     "word": "8A",
-     "guess": "VIRAT"
-    },
-    {
      "word": "1D",
      "guess": "KING"
     },
@@ -159,12 +155,16 @@
      "guess": "CLASH"
     },
     {
+     "word": "8A",
+     "guess": "KOHLI"
+    },
+    {
      "word": "4A",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 6
+   "words_solved": 7
   },
   {
    "persona": "entertainment_fan",
@@ -225,15 +225,15 @@
      "guess": "MUSIC"
     },
     {
-     "word": "5D",
-     "guess": "AHEAD"
-    },
-    {
      "word": "8A",
      "guess": "KOHLI"
     },
     {
      "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     },
     {
