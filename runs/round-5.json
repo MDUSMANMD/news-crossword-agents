@@ -3,79 +3,23 @@
  "news_date": "2026-12-30",
  "grid": [
   "#########",
-  "SPACE####",
-  "###H#T##L",
-  "#ADIDAS#A",
-  "#G#N#T##R",
-  "#A#A#I##R",
-  "#S##HARRY",
-  "#S###N###",
-  "JIOSTAR##"
+  "A#######C",
+  "SWISS###H",
+  "I##A##A#A",
+  "C##BORDEN",
+  "S##H##I#D",
+  "##YAGUDIN",
+  "######A#I",
+  "##FOCUS##"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
+   "id": "1D",
+   "direction": "down",
    "row": 2,
    "col": 1,
-   "answer": "SPACE",
-   "clue": "Business: ___ Economy To Reach Billion In A Decade Says Jitendra Singh",
-   "topic": "current_affairs",
-   "source": {
-    "title": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91U3FOM3RnaTBoT1dmMU5rMVBZRzByS3ZlbEZybW5hU1FUdHNMTnBkc0xPUV9zOGMwTmFOSzhtZDJCWG9QMTdFZ2ZfWm14SFFnZnJhcWNNR3RENW9kQW5LQWxYWUtNOW1CS0dTM05femlDZlRYZF9HSWhkYw?oc=5",
-    "published_date": "2026-12-30"
-   }
-  },
-  {
-   "id": "2D",
-   "direction": "down",
-   "row": 2,
-   "col": 4,
-   "answer": "CHINA",
-   "clue": "Album: New Dune film to be released in ___ despite cancellation of premiere",
-   "topic": "entertainment",
-   "source": {
-    "title": "New Dune film to be released in China despite cancellation of premiere",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRUFlSVZ5em5OdV93TU5pSkpKNmx0M2hZOHNpQzJFOFd5bzVIUGxrUlg5TzJfc004VFR0RkhDdGpDYTlEOVNCS1RXejlxZzhzZmpUczlncXlZdDg?oc=5",
-    "published_date": "2026-12-30"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 3,
-   "col": 6,
-   "answer": "TATIANA",
-   "clue": "Tennis: Yuzuru Hanyu Mao Asada Alexei Yagudin and other Olympic medallists pay tribute to late coach ___ Tarasova",
-   "topic": "sports",
-   "source": {
-    "title": "Yuzuru Hanyu, Mao Asada, Alexei Yagudin and other Olympic medallists pay tribute to late coach Tatiana Tarasova",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUExRSmphTnZyallYeXJNY1dHRWZsSVBCSlpFMEtvcENPR3UxSFFFU2UwZzJ6SDR3Uk1GUGxlU2d2SXNCamJGZzFQTU5aT1dKQXduUnFkak5SazJuZXExNkpIYVpLOGpVdG5LR1pwRWFJU01tVWNldEVHcVlzR2ZhOF9kSFl6N1BUQkR1cHJNcGhOSVNzMzRsRnE3U0NoVHdNVkl1SmFGZlg0ZUhhdmJWZDFzazlUZGloc0lhWUxIVkF1d1hJRkxV?oc=5",
-    "published_date": "2026-12-30"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 3,
-   "col": 9,
-   "answer": "LARRY",
-   "clue": "Album: Year in Music Strolling into with ___ June\u2019s A Morning Walk\u2019",
-   "topic": "entertainment",
-   "source": {
-    "title": "Year in Music: Strolling into 2027 with Larry June\u2019s \u2018A Morning Walk\u2019",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTm5EVFBQTncxRWlmVTRnQlpTZEV0cFJldGw4em9KS1hXbmZFcXRLUXFJbmJ5X09TVnpfaWlVUVlpMzVwbWFwSDZ3OGdKNmxCUlkzY0tpYm1DRUZIM3NwdW4zWHR6RGp1NjBMckFCbUhoRTVXTHphb0NOOVNoUDktalNfVzFBVmRVOV9aZ1lLTjdaa3hnbkkxUWJn?oc=5",
-    "published_date": "2026-12-30"
-   }
-  },
-  {
-   "id": "5A",
-   "direction": "across",
-   "row": 4,
-   "col": 2,
-   "answer": "ADIDAS",
-   "clue": "Cricket: Jakub Men k joins Jessica Pegula in swapping ___",
+   "answer": "ASICS",
+   "clue": "Sport: Jakub Men k joins Jessica Pegula in swapping Adidas for ___ on the tennis court",
    "topic": "sports",
    "source": {
     "title": "Jakub Men\u0161\u00edk joins Jessica Pegula in swapping Adidas for Asics on the tennis court",
@@ -84,44 +28,100 @@
    }
   },
   {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "CHANDNI",
+   "clue": "Entertainment: ___ Srivastava brings global hip-hop flair",
+   "topic": "entertainment",
+   "source": {
+    "title": "Chandni Srivastava brings global hip-hop flair to Bollywood choreography",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXY0c2lpdEE1NXRXV2N2ajJlTEx2WGd6VUtqZ3g2ZEdkN2ozR2RwaGZIS0o2R3Q5aVp0aklvSnlxdkhiYTZ6WWpGSW05cUxpLUZ1MXhmLXhKR1YwaDhaN1haN3ZVT3VmckhObzVDOE8zRGtxTVVETHZvSzlMRXI5MXVsVnNheVB3NFRYT2lCX2c4Z0F4eUJTb2VXdGQ?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "SWISS",
+   "clue": "Entertainment: Ductape faded flowers digital CD vinyl album ___ dark nights",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ductape \u2013 Faded Flowers (Digital/CD/Vinyl Album \u2013 Swiss Dark Nights)",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwUjBIMjZqOUxfajhTQmRCMkFBdW4zeG9oSEt4d3BHS25KYV81NVJ5M3A5WEptRm9iMGZTeDdFUklubVB6OXlHV2VzYk54LUQtV0RoN1FjUEZSZkMyeHVMUkRwVmlkQQ?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "SABHA",
+   "clue": "Current affairs: Parliament Winter Session ends with pc Lok ___ pc Rajya productivity",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Parliament Winter Session ends with 141 pc Lok Sabha, 119 pc Rajya Sabha productivity",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSWczTms4XzZfSTlSdHR3RGVuYzRyV2VTZnpjSXo0MDVvVHpkaHoybWJYT3Q3ZVhMOGZyN1N3UWpPbnNUbTFVc3luVkpqLUM0UEZzU1FlOU0xVFVGRk5DSkhTLUE2dVQ4WDdMZXZfS3A0ZFdDQ05iTUcxRHhDZVRxODlhMDdpN19ka2xNYzZnOExnNzhRdGZtTlNzUUhOejZ5Z0piSVlTTmg5eHN5enc?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
    "id": "5D",
    "direction": "down",
    "row": 4,
-   "col": 2,
-   "answer": "AGASSI",
-   "clue": "Sport: Andre ___ and Steffi Graf business ventures How tennis",
+   "col": 7,
+   "answer": "ADIDAS",
+   "clue": "Sport: Jakub Men k joins Jessica Pegula in swapping ___",
    "topic": "sports",
    "source": {
-    "title": "Andre Agassi and Steffi Graf business ventures: How tennis legends built their wealth through investments",
-    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOb2RFbVRFN2tTOUxFbk9wQ2RKTnhPdzZnRFV0NDFmVEZ2LTl4R3FTbGk1bmZiSWpuT1dmcGMySzZUUV8tSUFhV19aUEFrRktWanV3VGFMXzJKc0s3TDgtVVJvV1RyRGpHRF81N2lTcFduRXVIeWVRTE9ybk9KRm5GUWltZGxXQ1JCUkZPOFZTcDVoMm8tc0lWcFNiTDlLTzJqTk9uN2dRTnhTejVnY1lNdGR5a0ZUbERkRXcwNjgtWGNZWVZsdmw1ZmVJSHlFX3RlVTZLODJBeVlpa1pxN0JZZE1aRUNUb1ppTlUtYTU3MEtZYk4xX2lyb2txa3VKZUNZbXdFNXlvbHNEcTh1Ums2RmNjbi1iSmlmbUNCZmZicWhKZy1xOU9BbURjM00wM2JvcTg2aTRtcE91bU01enhrcmgxa3Zad9IBywJBVV95cUxOU1VZclBfbWZHU3I2dDJFN3dwcXQybS1NZjZBdGYwTE5USHJicHUyR0RQbEg2MFY5bGpLaGcyVlQ3TEN6ZlVtaERacDh2RjFxRFhKMXprOEt0OVhjWi1YQk1LaXBIRi1XdXNpbHhFbU52YXNfR29ybTZCbDNYUkxBM2toa1llWE9kVlBjNl9wSm5OQ3Jjd3dwSzhqQkpPZGt3UVl6Q2NBM2hMQ1hNUy1GYjIzcDZCRHh6dEw1MXBSdFdkOWtyY0pvX2FGM2w0YkFzOHVHbU5YTEMwUjA4R0tzX2NZUS1EN1hCZTVVcGg3TFdOUk1wd0c0V0FWN0tNcVdDTVVxZ0NackcwdThSQWNJZzRUendsamVYQ2RSbHc0cHpPVjdOckNZbW4wYjFncXNJN0xKem5zNDNKWDNEOVVMaTF0bmxKZ0t0MEo4?oc=5",
+    "title": "Jakub Men\u0161\u00edk joins Jessica Pegula in swapping Adidas for Asics on the tennis court",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVFCMUhSbl9jSUpIVHBHRWtFdV9tXzNCUG1JV1BHQXdPeHVZLXBmNXlVajF2S3hQUWFPOWtTSHB1VF9QbTBJUF82TXlCQ044a2xTUGJvTjFVS0VUZGlBd2tSWDdacHJkLXRuX0Z6Zmg1Z3p4TVlaMDZZMEVxV1ZfYzBSb2I0WTFTcnAxa011ZDA4TENmSjJVdjROMVZlMW8?oc=5",
     "published_date": "2026-12-30"
    }
   },
   {
    "id": "6A",
    "direction": "across",
-   "row": 7,
-   "col": 5,
-   "answer": "HARRY",
-   "clue": "Music: ___ Potter series breaks records in India with crore viewers in three days",
-   "topic": "entertainment",
+   "row": 5,
+   "col": 4,
+   "answer": "BORDEN",
+   "clue": "Sport: From setback to Olympic Gold Amanda ___ reflects",
+   "topic": "sports",
    "source": {
-    "title": "Harry Potter series breaks records in India with 1.2 crore viewers in three days, becomes JioHotstar's biggest international show opener | Web Series",
-    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNNzZBWjJ1QnpWT3hPVUU2eE15MTBXZE5QMHZnaVFFYlZNb0lXZkk0SUVDSTNXXzVNR1A5bzhiZzE2d2YySlhJcVh3eTc1NjVfR3R1TjM4TkZucHI4UGFhWEVoZzQ3MWhOWjZ5TWRpbzFLTV9xS2g1ZmE4eDFWVXo1cFJIbHdDUnF6d0U1RmF1SEkwLTlyLUJiaDBRWWw3YmdPbTNqRVBiNWhXZmg0am1HeU94b2lCaWVJZWtMWHJjYUNLcjdVRUtKaTR4UHFpYzV5WVBLSmRDcGU4N2IxZWllWXNiUVZaZGZmYzFIM24tWE5PZ3ItNDZEcXhXUF9pVWxzVUdkdDlsUlk2WEV4b2x0MVJwMW9QTW5jQW8tU0Vhcy1CTTQ1SkQ3UjVfeG1CMjBTOFBxVNIBugJBVV95cUxOMkRkZ2tuWktCcWJKSDJsUFEyUUpRRnpoSnl4NUlnM1JwZVg1ZXhEcnBLUTJWaEtaSDRVaGJjbE9XY1RYOEJoX3AzYWQ5dF9sMGtvRDhYSnBudndvSUM0R1JzaEVWbDdSa2RNTHU4MVdqRF9jdmdfemV4OUsySFZ6LWU3V0c2ZU9BOHFTSW9pR2pCaDhJbEMzZllpbG04bDdjZDNlRWJ2ZHpyd2NPTmRHQmR4dlNLVk9qNzB3a2N2T2M0N2pWQ1hvX19pWks1Njc4LTZxRGpjeW1ESGVRUWRmcGFwRkU5Tk0wUUNqeGFjZ1ZGNVdxdzFPWEhvcGJTUmVEMFl2QzZ6T1V5NVFxeWt5eGdiUlhKamU0eEQwY1dwb0tnTk53dlFDTWFYNFlLczc0LWgzTXdCWWQzQQ?oc=5",
+    "title": "From setback to Olympic Gold: Amanda Borden reflects on historic gymnastics win and lessons learned",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTjJOQ2ZQbWhzYXFOdDRySmQwQ2I4QTlPcTFwWndUcV9TYXdiX1N4dXhXM012N2FjNW5oTmp2TmxIeG1vbk9PRHZIdDRUcTBVYVE1MjFRV25IRzNvZ1N0WFhFVm9Cbnh1dWpSbVB6SldrSWtmcTlPOE02bmljLTV5cFNQN1ZIWnMtN3MtSV91d2s1RFVvRThyUXFZQ3BFYndYa1ZXVl9xbHNsdVpTXzVGMHVFUkgzQTdIbmdpVXlGYTNJNm9NSFZ1VGpmSjhvbkV3d1Z5b3MtM1I5c21YQ0g0d19sY2ZwWU1pLXdrZkw1WQ?oc=5",
     "published_date": "2026-12-30"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 9,
-   "col": 1,
-   "answer": "JIOSTAR",
-   "clue": "Film: ___ introduces brand rewards during",
-   "topic": "entertainment",
+   "row": 7,
+   "col": 3,
+   "answer": "YAGUDIN",
+   "clue": "Sport: Yuzuru Hanyu Mao Asada Alexei ___",
+   "topic": "sports",
    "source": {
-    "title": "JioStar introduces brand rewards during live cricket telecasts",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNG1pckV5S3dGcGhlaWhSUVM2U3N0ZTdobWFwQTN0V09CdlFNSWFwVUM1a3FENU5waTFfUkJmbGdDYk10c0M2QXZLWDhoOWNQdlUtMDY4QXJ0bW1iMjBwUGRjRlBvMURZS05xd3lyTk9aY281TmIxSGNoUWJJSUVwR0hMbEFyR3NGa3RBUmFENWozdTF0SlV0SWRsZlh4VE5QNE9RQzI3RDNYOU52RncyU1ZZWWtWWlY0bHfSAboBQVVfeXFMTTRtaXJFeUt3RnBoZWloUlFTNlNzdGU3aG1hcEEzdFdPQnZRTUlhcFVDNWtxRDVOcGkxX1JCZmxnQ2JNdHNDNkF2S1g4aDljUHZVLTA2OEFydG1tYjIwcFBkY0ZQbzFEWUtOcXd5ck5PWmNvNU5iMUhjaFFiSUlFcEdITGxBckdzRmt0QVJhRDVqM3UxdEpVdElkbGZYeFROUDRPUUMyN0QzWDlOdkZ3MlNWWVlrVlpWNGx3?oc=5",
+    "title": "Yuzuru Hanyu, Mao Asada, Alexei Yagudin and other Olympic medallists pay tribute to late coach Tatiana Tarasova",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUExRSmphTnZyallYeXJNY1dHRWZsSVBCSlpFMEtvcENPR3UxSFFFU2UwZzJ6SDR3Uk1GUGxlU2d2SXNCamJGZzFQTU5aT1dKQXduUnFkak5SazJuZXExNkpIYVpLOGpVdG5LR1pwRWFJU01tVWNldEVHcVlzR2ZhOF9kSFl6N1BUQkR1cHJNcGhOSVNzMzRsRnE3U0NoVHdNVkl1SmFGZlg0ZUhhdmJWZDFzazlUZGloc0lhWUxIVkF1d1hJRkxV?oc=5",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "FOCUS",
+   "clue": "Current affairs: India Egypt sign MoU on judicial cooperation ___",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India, Egypt sign MoU on judicial cooperation, focus on technology and faster case disposal",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOS1rUXpfSkx3MkxSV0QzMUhVSlBJN3hBdTdtRHBrN3B6eXQ3eXVVNUExb2ZrSS1HMG5ORV9Makc0Rl9KM3lJZWxmOTByVmhxX2R0dS1USWlwQ1lPaHNWYVJtcGw4QXJQX3JFMkdlaU5vOURVVl9JSUp2aS1FWHM3UjZVX3lhNFNrbjJyWWthOExiTl9Zc2dyZmtzRUU2clpZc3k2RE1Xb2Q0YlE3OWw5UjRjWFllZE0xdXozSnBTVE9BNjZWUGMtSUxVNmtxMk1V0gHWAUFVX3lxTE9uUnlaYUo1bTgzZ1FBbmhBRkkxeWRKa011NEw2Nmo3d09sYjRLQ3dBOE1NRXAyd2RCY3kwOWI0RnUwaTZBeVdRZXZuMHZ6NlRabV9PbkZFWmFRdkJBd0NFS0xFZVlyVmszMlA1QUxLWDJTZUE4QUZwM1RGLU1mSFFTZ2FWSDNlTnJaWHZLbFM1UGJsckRsaGRUY3pYaWFrVml0MWtQd0s3bWZkcEVpbFQyS3VXelpqeDV0VDdFTGJfTDhOTkxGWTVFeUpsU0V5Ri1KRUkzVkE?oc=5",
     "published_date": "2026-12-30"
    }
   }
@@ -131,35 +131,35 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "CHINA"
-    },
-    {
-     "word": "3D",
-     "guess": "TATIANA"
-    },
-    {
-     "word": "5A",
-     "guess": "ADIDAS"
-    },
-    {
-     "word": "1A",
-     "guess": "SPACE"
+     "word": "1D",
+     "guess": "ASICS"
     },
     {
      "word": "5D",
-     "guess": "AGASSI"
+     "guess": "ADIDAS"
     },
     {
      "word": "6A",
-     "guess": "HARRY"
-    },
-    {
-     "word": "4D",
-     "guess": ""
+     "guess": "BORDEN"
     },
     {
      "word": "7A",
+     "guess": "YAGUDIN"
+    },
+    {
+     "word": "8A",
+     "guess": "FOCUS"
+    },
+    {
+     "word": "3A",
+     "guess": "SWISS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
      "guess": ""
     }
    ],
@@ -170,84 +170,84 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "CHINA"
-    },
-    {
-     "word": "4D",
-     "guess": "LARRY"
-    },
-    {
-     "word": "5A",
-     "guess": "ADIDAS"
-    },
-    {
-     "word": "1A",
-     "guess": "SPACE"
-    },
-    {
-     "word": "6A",
-     "guess": "HARRY"
-    },
-    {
-     "word": "7A",
-     "guess": "JIOSTAR"
-    },
-    {
-     "word": "3D",
-     "guess": ""
+     "word": "1D",
+     "guess": "ASICS"
     },
     {
      "word": "5D",
+     "guess": "ADIDAS"
+    },
+    {
+     "word": "8A",
+     "guess": "FOCUS"
+    },
+    {
+     "word": "3A",
+     "guess": "SWISS"
+    },
+    {
+     "word": "2D",
+     "guess": "CHANDNI"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 6
+   "words_solved": 5
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "CHINA"
-    },
-    {
-     "word": "5A",
-     "guess": "ADIDAS"
-    },
-    {
-     "word": "1A",
-     "guess": "SPACE"
-    },
-    {
-     "word": "6A",
-     "guess": "HARRY"
-    },
-    {
-     "word": "7A",
-     "guess": "CRICKET"
-    },
-    {
-     "word": "3D",
-     "guess": ""
-    },
-    {
-     "word": "4D",
-     "guess": ""
+     "word": "1D",
+     "guess": "ASICS"
     },
     {
      "word": "5D",
+     "guess": "ADIDAS"
+    },
+    {
+     "word": "4D",
+     "guess": "SABHA"
+    },
+    {
+     "word": "8A",
+     "guess": "FOCUS"
+    },
+    {
+     "word": "3A",
+     "guess": "SWISS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 4
+   "words_solved": 5
   }
  ],
  "expected": {
   "sports": 6.0,
-  "entertainment": 6.0,
-  "current_affairs": 4.0
+  "entertainment": 5.0,
+  "current_affairs": 5.0
  }
 }
