@@ -164,7 +164,7 @@ def _pick_hint(word, rec, rng):
     return rng.choice(fitting) if fitting else rng.choice(options)
 
 
-def _clue_from_sentence(word, sentence, keep):
+def _clue_from_sentence(word, sentence, keep, strict=False):
     """The story sentence with the answer taken out and a blank left where it was.
 
     Returns (phrase, gap). keep 0.95 keeps the whole sentence, which is the
@@ -190,9 +190,13 @@ def _clue_from_sentence(word, sentence, keep):
     while cut and cut[-1].lower() in {"and", "or", "but", "as", "of", "in", "on", "for", "to",
                                       "the", "a", "with", "from"}:
         cut.pop()
+    if gap > len(cut):
+        if strict:
+            return "", None
+        cut = kept[:]
     if len(cut) < 4:
         return "", None
-    return " ".join(cut), (gap if gap <= len(cut) else None)
+    return " ".join(cut), gap
 
 
 def _cut_clause(parts, gap):
@@ -271,15 +275,15 @@ def make_clue(word, rec, keep, hint, rng):
                if _contains(word, cand["text"]) and _contains(word, " ".join(text.tokens(cand["text"])[1:]))]
     if rec.get("source", {}).get("title") and _contains(word, rec["source"]["title"]):
         sources.append(rec["source"]["title"])
-    for sentence in sources:
-        if len(text.tokens(sentence)) < 5:
-            continue
-        phrase, gap = _clue_from_sentence(word, sentence, keep)
-        if not phrase:
-            continue
-        clue = _finish_clue(word, phrase, hint, proper, gap)
-        if clue:
-            return clue
+    usable = [s for s in sources if len(text.tokens(s)) >= 5]
+    for strict in (True, False):
+        for sentence in usable:
+            phrase, gap = _clue_from_sentence(word, sentence, keep, strict=strict)
+            if not phrase:
+                continue
+            clue = _finish_clue(word, phrase, hint, proper, gap)
+            if clue:
+                return clue
     return ""
 
 
