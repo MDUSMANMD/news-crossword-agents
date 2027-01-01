@@ -30,7 +30,7 @@ def _log_entry(round_no, day, puzzle, plays, notes, before, after):
 
 def play_round(day, creator, puzzle_id, corpus_dir="data/news"):
     corpus = news.load_day(day, cache_dir=corpus_dir)
-    before = {k: creator.state[k] for k in ("headline_weight", "clue_keep", "topic_quota")}
+    before = json.loads(json.dumps({k: creator.state[k] for k in ("headline_weight", "clue_keep", "topic_quota")}))
     puzzle = creator.make_puzzle(day, corpus, puzzle_id)
     answers = {w["id"]: w["answer"] for w in puzzle["words"]}
     board = view.puzzle_view(puzzle)
@@ -46,7 +46,7 @@ def play_round(day, creator, puzzle_id, corpus_dir="data/news"):
     creator.state["round"] += 1
     if day not in creator.state["seen_dates"]:
         creator.state["seen_dates"].append(day)
-    after = {k: creator.state[k] for k in ("headline_weight", "clue_keep", "topic_quota")}
+    after = json.loads(json.dumps({k: creator.state[k] for k in ("headline_weight", "clue_keep", "topic_quota")}))
     entry = _log_entry(creator.state["round"], day, puzzle, plays, notes, before, after)
     creator.state.setdefault("history", []).append(entry)
     creator.save()
