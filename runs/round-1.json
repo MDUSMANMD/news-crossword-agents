@@ -19,7 +19,7 @@
    "row": 3,
    "col": 6,
    "answer": "JOHN",
-   "clue": "Music: ___ Ternus Says Some of His Best Ideas Come From Biking",
+   "clue": "Entertainment: ___ Ternus Says Some of His Best Ideas Come From Biking",
    "topic": "entertainment",
    "source": {
     "title": "\u201cAnti-religious, anti-nationalistic, anti-conventional, anti-capitalistic. But because it is sugarcoated, it is accepted\u201d: The song John Lennon called \u201cthe best I've ever written\u201d \u2013 and Yoko Ono\u2019s uncredited contribution",
@@ -33,7 +33,7 @@
    "row": 3,
    "col": 9,
    "answer": "NARODA",
-   "clue": "Sport: Year-Old Memnagar Man Killed as Dumper Hits Activa After Cricket Match in ___",
+   "clue": "Sport: Year-Old memnagar man killed as dumper hits activa after cricket match in ___",
    "topic": "sports",
    "source": {
     "title": "34-Year-Old Memnagar Man Killed as Dumper Hits Activa After Cricket Match in Naroda",
@@ -47,7 +47,7 @@
    "row": 4,
    "col": 5,
    "answer": "AAUNGA",
-   "clue": "Music: Year Ender From Dhurandhar To Main Vaapas ___ Bollywood",
+   "clue": "Entertainment: Year ender from dhurandhar to main vaapas ___ bollywood",
    "topic": "entertainment",
    "source": {
     "title": "Year Ender 2026: From Dhurandhar 2 To Main Vaapas Aaunga, 9 Bollywood Albums That Ruled Music Charts And Pl",
@@ -61,7 +61,7 @@
    "row": 5,
    "col": 2,
    "answer": "NEHRU",
-   "clue": "World: Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at ___ Memorial College Golden Jubilee celebrations in Karnataka",
+   "clue": "Current affairs: Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at ___ Memorial College Golden Jubilee celebrations in Karnataka",
    "topic": "current_affairs",
    "source": {
     "title": "Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at Nehru Memorial College Golden Jubilee celebrations in Karnataka",
@@ -75,7 +75,7 @@
    "row": 5,
    "col": 4,
    "answer": "HAFTAR",
-   "clue": "Law: Saddam ___ Takes Command of Libya\u2019s LNA Inheriting",
+   "clue": "Current affairs: Saddam ___ takes command of libya\u2019s LNA inheriting",
    "topic": "current_affairs",
    "source": {
     "title": "Saddam Haftar Takes Command of Libya\u2019s LNA, Inheriting Complex Military and Political Landscape",
@@ -89,7 +89,7 @@
    "row": 5,
    "col": 7,
    "answer": "TAMIL",
-   "clue": "Olympics: Hockey India reaches agreement with Accord Group to clear ___ Nadu franchise\u2019s outstanding salaries before HIL",
+   "clue": "Sport: Hockey India reaches agreement with Accord Group to clear ___ Nadu franchise\u2019s outstanding salaries before HIL",
    "topic": "sports",
    "source": {
     "title": "Hockey India reaches agreement with Accord Group to clear Tamil Nadu franchise\u2019s outstanding salaries before HIL 2026-27",
@@ -103,7 +103,7 @@
    "row": 7,
    "col": 5,
    "answer": "NAMED",
-   "clue": "Olympics: Film critics have ___ the best movies",
+   "clue": "Sport: Film critics have ___ the best movies",
    "topic": "sports",
    "source": {
     "title": "Daria Saville Named for United Cup Nine Months After Giving Birth",
@@ -117,7 +117,7 @@
    "row": 9,
    "col": 1,
    "answer": "DURGA",
-   "clue": "Music: Shah Rukh Khan addresses removal of controversial ___ scene from King says",
+   "clue": "Entertainment: Shah Rukh Khan addresses removal of controversial ___ scene from King says",
    "topic": "entertainment",
    "source": {
     "title": "\u2018King\u2019: Shah Rukh Khan\u2019s film to remove controversial Durga Puja scene after legal row; Amita Sachdeva ha",
@@ -144,7 +144,7 @@
     },
     {
      "word": "1A",
-     "guess": ""
+     "guess": "JOHN"
     },
     {
      "word": "3D",
@@ -153,10 +153,14 @@
     {
      "word": "4D",
      "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 3
+   "words_solved": 4
   },
   {
    "persona": "entertainment_fan",
@@ -170,12 +174,12 @@
      "guess": "DURGA"
     },
     {
-     "word": "3D",
-     "guess": "AAUNGA"
+     "word": "1A",
+     "guess": "JOHN"
     },
     {
-     "word": "1A",
-     "guess": ""
+     "word": "3D",
+     "guess": "AAUNGA"
     },
     {
      "word": "2D",
@@ -188,18 +192,18 @@
     {
      "word": "5A",
      "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 3
+   "words_solved": 4
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
-    {
-     "word": "4D",
-     "guess": "NEHRU"
-    },
     {
      "word": "6D",
      "guess": "TAMIL"
@@ -209,12 +213,16 @@
      "guess": "DURGA"
     },
     {
-     "word": "5A",
-     "guess": "HAFTAR"
+     "word": "4D",
+     "guess": "NEHRU"
     },
     {
      "word": "1A",
-     "guess": ""
+     "guess": "JOHN"
+    },
+    {
+     "word": "5A",
+     "guess": "HAFTAR"
     },
     {
      "word": "2D",
@@ -230,7 +238,7 @@
     }
    ],
    "gave_up": false,
-   "words_solved": 4
+   "words_solved": 5
   }
  ],
  "expected": {
