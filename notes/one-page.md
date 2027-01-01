@@ -1,7 +1,8 @@
 ## Key choices
 
 **Free sources, all keyed by date.** The papers' own feeds (The Hindu, Hindustan
-Times, NDTV) give the day's stories as the day happens: that is the daily pull.
+Times, NDTV) give the day's stories as the day happens: that is the pull the
+daily job reads.
 They only carry the last day or so, so a second source reaches back to an exact
 past day: Google News search restricted to one day with the `after:`/`before:`
 operators. The Wikipedia current-events page for the same day adds one clean
