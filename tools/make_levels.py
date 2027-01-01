@@ -18,7 +18,7 @@ sys.path.insert(0, ROOT)
 
 from crossword import creator as creator_mod, news, player, text, view
 
-DAYS = {"beginner": "2026-12-28", "mid": "2026-12-29", "expert": "2026-12-30"}
+DAYS = {"beginner": "2026-12-29", "mid": "2026-12-30", "expert": "2026-12-31"}
 
 
 def build_test(corpus, puzzle, rng):
