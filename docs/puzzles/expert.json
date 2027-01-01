@@ -1,25 +1,25 @@
 {
  "difficulty": {
-  "clue_keep": 0.5,
+  "clue_keep": 0.62,
   "headline_weight": 0.3,
   "repeat_threshold": 2.5
  },
  "expected": {
-  "current_affairs": 5.0,
-  "entertainment": 6.0,
+  "current_affairs": 4.0,
+  "entertainment": 5.0,
   "sports": 5.0
  },
- "generated_by": "tools/make_levels.py --day",
+ "generated_by": "tools/make_levels.py",
  "grid": [
-  "##S######",
-  "##TAUPIN#",
-  "U#E##R###",
-  "N#ARIEF##",
-  "I#D##M##N",
-  "OLYMPIC#I",
-  "N####E##P",
-  "####TRUMP",
-  "########A"
+  "#BJP#####",
+  "###ROHIT#",
+  "#JOE#I#R#",
+  "###MANJU#",
+  "###I#D#M#",
+  "##NEGI#P#",
+  "###R#####",
+  "#########",
+  "#########"
  ],
  "level": "expert",
  "news_date": "2026-12-31",
@@ -28,113 +28,113 @@
    "attempts": [
     {
      "guess": "PREMIER",
-     "word": "3D"
-    },
-    {
-     "guess": "UNION",
-     "word": "4D"
-    },
-    {
-     "guess": "SPURS",
-     "word": "6D"
+     "word": "2D"
     },
     {
      "guess": "TRUMP",
+     "word": "5D"
+    },
+    {
+     "guess": "BJP",
+     "word": "1A"
+    },
+    {
+     "guess": "ROHIT",
+     "word": "3A"
+    },
+    {
+     "guess": "NEGI",
      "word": "8A"
     },
     {
-     "guess": "OLYMPIC",
+     "guess": "",
+     "word": "4D"
+    },
+    {
+     "guess": "",
+     "word": "6A"
+    },
+    {
+     "guess": "",
      "word": "7A"
-    },
-    {
-     "guess": "",
-     "word": "1D"
-    },
-    {
-     "guess": "",
-     "word": "2A"
-    },
-    {
-     "guess": "",
-     "word": "5A"
     }
    ],
    "gave_up": true,
    "persona": "sports_fan",
-   "words_solved": 4
+   "words_solved": 5
   },
   {
    "attempts": [
     {
      "guess": "PREMIER",
-     "word": "3D"
-    },
-    {
-     "guess": "UNION",
-     "word": "4D"
+     "word": "2D"
     },
     {
      "guess": "TRUMP",
-     "word": "8A"
+     "word": "5D"
     },
     {
-     "guess": "STEADY",
-     "word": "1D"
+     "guess": "BJP",
+     "word": "1A"
     },
     {
-     "guess": "TAUPIN",
-     "word": "2A"
+     "guess": "ROHIT",
+     "word": "3A"
     },
     {
-     "guess": "OLYMPIC",
+     "guess": "HINDI",
+     "word": "4D"
+    },
+    {
+     "guess": "MANJU",
      "word": "7A"
     },
     {
-     "guess": "",
-     "word": "5A"
+     "guess": "NEGI",
+     "word": "8A"
     },
     {
      "guess": "",
-     "word": "6D"
+     "word": "6A"
     }
    ],
    "gave_up": false,
    "persona": "entertainment_fan",
-   "words_solved": 6
+   "words_solved": 7
   },
   {
    "attempts": [
     {
      "guess": "PREMIER",
-     "word": "3D"
-    },
-    {
-     "guess": "UNION",
-     "word": "4D"
+     "word": "2D"
     },
     {
      "guess": "TRUMP",
+     "word": "5D"
+    },
+    {
+     "guess": "BJP",
+     "word": "1A"
+    },
+    {
+     "guess": "ROHIT",
+     "word": "3A"
+    },
+    {
+     "guess": "NEGI",
      "word": "8A"
     },
     {
-     "guess": "ARIEF",
-     "word": "5A"
+     "guess": "",
+     "word": "4D"
     },
     {
-     "guess": "OLYMPIC",
+     "guess": "",
+     "word": "6A"
+    },
+    {
+     "guess": "",
      "word": "7A"
-    },
-    {
-     "guess": "",
-     "word": "1D"
-    },
-    {
-     "guess": "",
-     "word": "2A"
-    },
-    {
-     "guess": "",
-     "word": "6D"
     }
    ],
    "gave_up": false,
@@ -145,40 +145,26 @@
  "puzzle_id": "level-expert",
  "words": [
   {
-   "answer": "STEADY",
-   "clue": "Film: Dada box office collection day nandamuri",
-   "col": 3,
-   "direction": "down",
-   "id": "1D",
+   "answer": "BJP",
+   "clue": "Economy: ___ Hits Back at Rahul Gandhi Over Delimitation Remarks Says Congress Leader Continues Same Politics\u2019 in New Year",
+   "col": 2,
+   "direction": "across",
+   "id": "1A",
    "row": 1,
    "source": {
     "published_date": "2026-12-31",
-    "title": "Dada Box Office Collection Day 8: Nandamuri Balakrishna Film Holds Steady, Crosses Rs 30 Crore Gross",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaENPR0JjQVloYWxsVUE5bGV3YlhtcEpSclZVUUdyRjl4V3VtSzE0NFU4VFZHbGpsekZvQ2sxbHdRLUhDT1VFRkVGZFVPNjdId2Y1SlZkb1hRcWRhb3VQMWdiaEpnZFJSdk95NkxwRFpnX3pmS21LVGlwd2h1YmR4c1laZ2ZRMTVoUkdkWElpa0NBLS1aSS1MY082U1RQdTl4dlk5YnNSZGVqWEZRcjhoNnl2NVdzS0tpcnFjZGRUNi1qZ2xKUGJ2NUFhTUdHaHljRXJfMnhYUGxVZ292MGx1Z0RB?oc=5"
+    "title": "Delimitation Commission sparks political slugfest; BJP hails Nari Shakti push, Opposition questions credibility",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVjJzaUZSRV9YekZKa1AyUWNoUHFDbmdXU0xQYVh4SXlVeGhxYndnUmRiZVZnZzIwQ2x3a2JReVRSN1VQNnpMWDZoNTdwelVxckNTVjF2ei1RMlZSS2t3WDRCQkpPOVR4N3VFN1ctMlF2NFZKRmdTdVNuMmpPVS1aYVB0ekx4U3A4dUVjUDNVYkpxWTJtVFpxV1hDQU9kRE1zNHN6LWRJelYzX05NQ3l0RzdzS2Eyb01XWXRHRzFTOWl2d09FeWViTVd4aTlaN3BxSFh4UnFyZ19jV3FiWnhJZTVwUlBwX2hxeFFWZ1lNQ1R1Tm9lb3ZuQ0J0YlFJWGc?oc=5"
    },
-   "topic": "entertainment"
-  },
-  {
-   "answer": "TAUPIN",
-   "clue": "Celebrity: How to Watch CNN Films\u2019 BERNIE ___ LIFE MUSIC",
-   "col": 3,
-   "direction": "across",
-   "id": "2A",
-   "row": 2,
-   "source": {
-    "published_date": "2026-12-31",
-    "title": "How to Watch CNN Films\u2019 BERNIE TAUPIN: LIFE, MUSIC, ELTON &amp; ME on New Year\u2019s Day",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWnlvbjcza1dKMko0Um1oNy1iM0t5bTQ0bFB1Z3VtU19uS2tNUnRSelVnaFo4ZUlLLXc4MF80Wng4OUNaUFQ2azZENm41Q056ZUdyQnFlNi1iVW9kQ01sR0hheUtuYmJmbVZITnRubTB4dkphUFlLUEUxdnRia2I4cl9pREVnbVcwaldwTDJ2X0VXVlVuTldLOEY5cEU3bTQ0YnZsY09YcGN3LVN1dktmejFmMjhFS0JCWEZFQnh5c3RyUGZHS3p3OUxJWng?oc=5"
-   },
-   "topic": "entertainment"
+   "topic": "current_affairs"
   },
   {
    "answer": "PREMIER",
-   "clue": "Hockey: Sky Sports football Christmas quiz Test your knowledge",
-   "col": 6,
+   "clue": "Sport: Sky Sports football Christmas quiz Test your knowledge on ___ League",
+   "col": 4,
    "direction": "down",
-   "id": "3D",
-   "row": 2,
+   "id": "2D",
+   "row": 1,
    "source": {
     "published_date": "2026-12-31",
     "title": "Sky Sports football Christmas quiz: Test your knowledge on Premier League, transfers, World Cup and more from 2026",
@@ -187,72 +173,86 @@
    "topic": "sports"
   },
   {
-   "answer": "UNION",
-   "clue": "Economy: Our nation has set new benchmarks for progress ___ Minister Shivraj",
-   "col": 1,
+   "answer": "ROHIT",
+   "clue": "Football: Gill ___ Kohli A look back at ODI",
+   "col": 4,
+   "direction": "across",
+   "id": "3A",
+   "row": 2,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Gill, Rohit, Kohli: A look back at ODI cricket's biggest stars of 2026",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0ltMjF1a3R6ZVF5QURwZWthT1EzcUx1YzhIb0E0T2hfYnFuWVNHWGVDY2p2N0FzRWZCMzFWSlpONnZweDlzNG5rcEdoX1dTbVk0TmtUeVN1dW9fazJvaHk0TzRUekI4ZTh0NGhoUkhFbU5EbWNUVWpQZTY1eVA0dnJldThFdjR5UDZjZUVGd19ZYnFOam1OYkNWRW01N1BDamNUNWxxRTVyRTdwVzJIMGhxT3JEeFVs0gG7AUFVX3lxTE54ZXVyQUdDSTlpbW9DUFEycTZMMnB2SFJHM1FGMzhzU1lDSVpob29KcFRzc0RZNGgxNVR5bExpM1lVT08zaU5GbTNoM0ZBVXdna2VzbVZqalZLUjZmZlFWbXRwMXRWYnRGWnVkdzVCdHlRakRKaW0zTk5VbHFLbUc5bmRFa0prRkZyaHAxS3A4WmhROTdvbE5BQzExNTRySk93S2NCSm5QZm9xcU9hSjJ0WXpiNEF1QjRPUnc?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "HINDI",
+   "clue": "Film: Readers Write In My",
+   "col": 6,
    "direction": "down",
    "id": "4D",
-   "row": 3,
+   "row": 2,
    "source": {
     "published_date": "2026-12-31",
-    "title": "\u201cOur nation has set new benchmarks for progress\u201d: Union Minister Shivraj Chouhan hails PM Modi's leadership as 2026 draws to a close",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUjFkbUIzQjV1VjJqdUJlOXcyRjBOMU13MnJtbUd1WWNpdHBjYW13M2h6dkNVZTlCbWFYN180aG5WTGVsQVFvUFdzVmZxWHFpNXQxa1FNMHNSTDVJT3FZR0lPWjdZb1pLNUNUNFl1ZE5vbGxGY1ptM0JjSFJUeWMtOXZHNko4LVFFcUEwaE1YUGNVNkc2RE1qUG5ocndTQmE5d05iX3hsR1IyQ3VHaDJPMGNIaW1oTTZkMW5QQXQ4WUFnVGxaXzBLQTdIdmhSOHlDdDJmOGVoN0pWeHI3clRDeUNlSS1Jc09JZVRPUGl2T1VRS3g3dFFWZ3czU243SGIzMWo5TXlfbW9heGxZN1V4ZVA2VzBHT2N5TlhtZzBLN044dVE?oc=5"
+    "title": "Readers Write In #1242: My Favourite Hindi films of 2026",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczA5bFVmQnFSbVNRZ3NsNjFHOHhZazhoMmlTY0E3cUpNTzRqX1MwVG9UbDc1LW93ZEtsS1F1MkgxRVM3MVkzQlZFM09tS2tvTUZsS1I1c0F2MFZKSERac3doYzNXVF9vaGFWOXhqMF9lSlBkUVc3RTFUTHJCWVhQWll3RldSYTRRMzc2MkQwUkE2Q3ZYLVJPRVRNV0NLZ1VSNlRjdktB?oc=5"
    },
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "ARIEF",
-   "clue": "Politics: The protest came days after Bangladesh Bank BB spokesperson ___ Hossain Khan",
-   "col": 3,
-   "direction": "across",
-   "id": "5A",
-   "row": 4,
-   "source": {
-    "published_date": "2026-12-31",
-    "title": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first cl",
-    "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
-   },
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "NIPPA",
-   "clue": "Tennis: Premier League predictions Chris Sutton v",
-   "col": 9,
-   "direction": "down",
-   "id": "6D",
-   "row": 5,
-   "source": {
-    "published_date": "2026-12-31",
-    "title": "Premier League predictions: Chris Sutton v singer-songwriter &amp; Spurs fan Nippa - &amp; AI",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uaWpSbW8xZDNGTFVsR3BySTloRVY3MGc4YjVXaXFXNEdIQUJVUEtmMmlZMzk2V2JtaU00M1pzX1FwOEx2WWFtTHdJSm5SYzJGT3R3RDVsaGYtbnJjUlJrczFidERHTmlY?oc=5"
-   },
-   "topic": "sports"
-  },
-  {
-   "answer": "OLYMPIC",
-   "clue": "Hockey: ___ Games USA among five teams confirmed",
-   "col": 1,
-   "direction": "across",
-   "id": "7A",
-   "row": 6,
-   "source": {
-    "published_date": "2026-12-31",
-    "title": "Olympic Games: USA among five teams confirmed for LA28 men\u2019s cricket event",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmFZMy1VLUNjbzdnVWo5RWRERndEVzJEZTNhaUc2cXJEWmNqUDIwZVhweDQ2NFQ1ZWNMNVZEOGRmY25OTHg5SkhlZktvYkpuNk04NFFkbmlSZ1V6MG1DcXJfZFhYQnpubXNlcTZhc2VaVWd0NkxxZWh2MVJLYWtMTjVFWDEwOVNxeU9DOVhMNHpoZ3pvMUxNWVE4cEFKNmxpVnVpN1p5SHZwYlBIM2NncllGN1Z2aWh6Mll6WUplZEZVVWpm?oc=5"
-   },
-   "topic": "sports"
+   "topic": "entertainment"
   },
   {
    "answer": "TRUMP",
-   "clue": "Economy: How much worse can it get",
-   "col": 5,
-   "direction": "across",
-   "id": "8A",
-   "row": 8,
+   "clue": "World: How much worse can it get",
+   "col": 8,
+   "direction": "down",
+   "id": "5D",
+   "row": 2,
    "source": {
     "published_date": "2026-12-31",
     "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxHOWZsQWl0S3J1SzVjck84SWd2QUdWRGVBb0tTdlhPa1FwX3ZweWZBLXYySWdxSjFjWW5YSU1LeGhfemE1dHc3T3llYml3N25OTUU2V0RueGVDdHNqTW9yWHgtMlp5b2QtMnZYaXNCNmlCcWVWOUs1d2JaT28yWFFhZHhWV3dVaGV5Rkt3akZpeGUzbVZTUldQNDJ6ZFVfS1ZvcVFIWQ?oc=5"
+   },
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "JOE",
+   "clue": "Cricket: No Indians included as Cricket Australia picks best Test",
+   "col": 2,
+   "direction": "across",
+   "id": "6A",
+   "row": 3,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "No Indians included as Cricket Australia picks best Test XI of 2026 ft. Joe Root, Temba Bavuma",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zYjNEZU5sV3BKMWNmSmMwY01XQi1JamVDSE91TmltMHpfa1hCeUw5MHVqbDdqc2I0N1RFQXZpakw1bUpBcWhrcHVqZjcyTjlnTEZWbXE5NWk5bE40aXJvUU9OSlNtdFlhZ3hYREZ0Wkh0b2NySk52dHp4X2o?oc=5"
+   },
+   "topic": "sports"
+  },
+  {
+   "answer": "MANJU",
+   "clue": "Film: ___ Borah\u2019s new film revisits struggles",
+   "col": 4,
+   "direction": "across",
+   "id": "7A",
+   "row": 4,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Manju Borah\u2019s new film revisits struggles of Assam\u2019s first filmmaker",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUkctaGdzcmpTNGhkMjdBRVFGNTE2R1YxYjg5cllLT0NUYUpJUUtfMkFMUndLRU5leVlfdTJ0cHdPQlJrdEFyQkpZeGptRHhzaEtodThabmNlNlVjMEZTcnFNTWNTWHZaMjI0dUZLcEFOVDFnUTFNZ2dvdElIb2k2cWZqYTNpaEtzN01SSk5kVjNXclFBbTRKYmE5TGhrQWxWRTkzWlE4Zmc0dHhKeUg2RmpFZTI4Q3pMMXR3UEVVMzFIZXkzS3ZfazRGdElLY3JmTmlUSEJ5MHhLQdIB3wFBVV95cUxPWFg4eXBWZDBkV3lOQTgwX2l1YndOdGJUV2xSTG5KaUsxUFh2dGZnbUFrZWVCQTR4S29UWVdOZVpMNlpjZ2dKOEp3bVJNRDFBdDRhN2hXbm9GN2t0OTYxc0tweml2UUVGdUNpbkhVTkc2ZWVOek1mYjhXQVFOcGI2d290MWlnVklzQ0ZqVHN6bUdIU2pqSmdyODVkeXZ2ZWFpV2Z1dUZFSGVOZUl3UXE2QzZWVnhEcFNzNi00VlJKWlJFMVJKVC1KWjlrQTBJSXBNNE9KM1hzV3RIV05Mc2k4?oc=5"
+   },
+   "topic": "entertainment"
+  },
+  {
+   "answer": "NEGI",
+   "clue": "World: Himachal Minister ___ accuses BJP of politicising Panchayat secretary\u2019s suicide",
+   "col": 3,
+   "direction": "across",
+   "id": "8A",
+   "row": 6,
+   "source": {
+    "published_date": "2026-12-31",
+    "title": "Himachal Minister Negi accuses BJP of politicising Panchayat secretary\u2019s suicide, seeks Governor\u2019s decision on FCA proposal",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOb2pVbkpsM1FIc2tEVmdvZjZWSUotbm5rbWhaTHplUDQ1RE5WOUh0VkhVd2ZrV0lrX3BhTWYxSkRpLVV3T3VoQ25wQXVLV1l3MmVQeFlWNGg2TjRjZ2xBZUhiTmpXVXAxM2F1VzI2OXQ4ZU9naGNQQ1UxajU2YXp6NlpmWUhXLU5YRWV0Q2FCT3h1VDFuS2RLOU56R1dVaWVGcUZDVWxhazMxbHlWMnVTejk4cDVDeWJvVzRUMHE5Q2o5VUpoRDhqelhLTUpxcGpsZXp4cXVTMW10eHlRNHJCQ2ZJOVI3MzdqODJnZVJxVjY0c0E1SGFYTzJzWFJmRXpUeE9rWFRpSXBMSHQycV92M0FIT21yZjhO?oc=5"
    },
    "topic": "current_affairs"
   }
