@@ -109,9 +109,10 @@ the creator from the results. Say it before they ask.
 ## Questions they will probably ask
 
 **"Is the clue generation a model?"** No. The clue is the source sentence with
-the answer removed and a blank in its place, with the headline's title case
-dropped and a category word in front. The category word comes from a fixed list
-per section.
+the answer removed and a blank in its place, trimmed to a share of the sentence,
+with the headline's Title Case flattened to sentence case and a section word in
+front when the story itself uses one of the words on the fixed per-section list.
+Where the story uses none, the label is left off rather than guessed.
 
 **"Why are the answers mostly names?"** Because the creator prefers words that
 are capitalised nearly every time they appear; names are what a reader carries
