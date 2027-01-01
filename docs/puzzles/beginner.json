@@ -113,16 +113,16 @@
      "word": "5A"
     },
     {
-     "guess": "YEMEN",
-     "word": "6D"
-    },
-    {
      "guess": "STAGE",
      "word": "1A"
     },
     {
      "guess": "REGIME",
      "word": "4D"
+    },
+    {
+     "guess": "YEMEN",
+     "word": "6D"
     },
     {
      "guess": "MOVIE",
@@ -216,7 +216,7 @@
   },
   {
    "answer": "YEMEN",
-   "clue": "World: Late on Tuesday Houthi military spokesperson Yahya Saree said in a statement that the group carried out four operations in western and southwestern Saudi Arabia in retaliation for what he described",
+   "clue": "World: The Houthis update the death toll from the Saudi Arabian airstrike on Mocha ___ to people",
    "col": 5,
    "direction": "down",
    "id": "6D",
