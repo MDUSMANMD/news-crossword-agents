@@ -19,8 +19,11 @@ is run over every puzzle before it is written out.
 **A clue is a sentence from that day's story with the answer blanked out.** Not
 a written clue: the source sentence, the answer removed and a blank left where it
 was, cut to one clause, with the headline's title case dropped except on names.
-That is the honest description, and it is why clues sometimes read like a line
-from a newspaper rather than a riddle.
+Every clue carries its blank. When the answer sits past the point where the clue
+would be cut, the creator keeps the sentence whole rather than drop the blank, so
+a few clues are longer than a tight cut would make them. That is the honest
+description, and it is why clues sometimes read like a line from a newspaper
+rather than a riddle.
 
 **No model.** Every decision is ordinary Python: word extraction, a board filler
 that backtracks until the crossing letters agree, and a scoring function for the
@@ -64,34 +67,40 @@ I used the digest's own citations instead, which are direct publisher URLs.
 **A player that can be tuned.** The player is fixed. Only the creator learns. If
 both changed, a rising score would prove nothing.
 
-**Reporting the target as met.** One round overshoots and one misses. The honest
-version is more useful than a log that only contains good days.
+**Reporting the target as met.** Two rounds overshoot and two fall short. The
+honest version is more useful than a log that only contains good days.
 
 ## What the creator learned
 
-The first puzzle solved 1, 3 and 4 of 8, and the personas solved 2.7 fewer words
-than the creator had predicted. The log records the three things it changed on
-that evidence: it raised how often a name has to appear in headlines before a
-skimming reader is expected to keep it, from 2.0 to 2.25; it aimed the next
-puzzle half a word higher; and it moved its word choice toward words that were in
-headlines, with the headline weight going from 0.25 to 0.35.
+The first puzzle solved 3, 3 and 4 of 8, and the personas solved 2.0 fewer words
+than the creator had predicted. The log records what it changed on that
+evidence: it raised how often a name has to appear in headlines before a skimming
+reader is expected to keep it, from 2.0 to 2.25; it aimed the next puzzle half a
+word higher; it moved its word choice toward words that were in headlines, the
+headline weight going from 0.25 to 0.35; and it eased how much of the story a
+clue keeps, from 0.55 to 0.62 for sport and entertainment and 0.585 for current
+affairs.
 
-Round 2 then gave 7, 5 and 6. The sports reader overshot, so the creator
-tightened its headline preference slightly (0.35 to 0.33). Rounds 3 and 4 landed
-inside the band and it changed nothing at all. Round 5 the current-affairs reader
-got 4, so it eased again (0.33 back to 0.35).
+Round 2 gave 7, 5 and 6. The sports reader overshot, so the creator tightened:
+headline weight 0.35 to 0.33 and the sports clue keep 0.62 to 0.58. Round 3 the
+sports reader overshot again, so it tightened once more, to 0.31 and 0.54. Round
+4 landed inside the band on all three and it changed nothing. Round 5 the
+current-affairs reader got 4, so it eased that section, clue keep 0.585 to 0.62,
+and lifted the headline weight back to 0.33.
 
-Worth saying plainly on the call: the knob for how much of the story a clue keeps
-never moved. It sat at 0.58 for sport and 0.62 for the other two sections in
-every one of the five rounds. What the loop actually learned was **which words to
-choose and how high to aim**, not how to write a clue.
+The number it moved most is the sports clue keep, up to 0.62 and then down to
+0.54 as that reader kept overshooting. That is the whole mechanism: four numbers
+nudged by how the three readers did, shown round by round in
+`improvement_log.md`.
 
 ## Did it improve
 
-Yes. Rounds went 1/3/4, 7/5/6, 6/6/5, 6/5/5, 5/6/4, and `improvement_log.md` is
-the artifact with the settings before and after every round. Round 2 overshoots
-once (the sports reader gets 7 of 8, one over the band); round 5 misses once (the
-current-affairs reader gets 4). Every other reading sits at 5 or 6.
+Yes, with two overshoots and two misses still in it. Rounds went 3/3/4, 7/5/6,
+7/6/5, 6/5/5, 6/6/4, and `improvement_log.md` is the artifact with the settings
+before and after every round. Round 1 is under the band on all three. Rounds 2
+and 3 overshoot on sport, 7 of 8, one over. Round 4 sits inside the band on all
+three. Round 5 misses on current affairs at 4. Nine of the fifteen readings sit
+at 5 or 6.
 
 An earlier build of this stalled, and it is worth knowing why, because it is not
 the build in this repo. In that one, with a single search per topic, the thinnest
