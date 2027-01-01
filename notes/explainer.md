@@ -7,7 +7,7 @@ Written for the 30-minute call. Everything here matches the code in this repo.
 ```bash
 rm -rf state runs improvement_log.json improvement_log.md   # start from nothing
 python run_loop.py --dates 2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30
-python run_final.py       # the 3 puzzles you send
+python run_final.py --dates 2026-12-31,2027-01-01,2027-01-02   # the 3 puzzles you send
 python check_puzzle.py puzzles/final-*.json    # the employer's checker, all PASS
 python tools/make_levels.py                    # the three puzzles the web page serves
 ```
@@ -18,7 +18,7 @@ line per round:
 
 ```
 round 1 2026-12-26: sports_fan=1, entertainment_fan=3, current_affairs_fan=4
-round 2 2026-12-27: sports_fan=6, entertainment_fan=4, current_affairs_fan=5
+round 2 2026-12-27: sports_fan=7, entertainment_fan=5, current_affairs_fan=6
 ...
 ```
 
@@ -58,18 +58,26 @@ swapping ___ for Asics on the tennis court".
 **4. The loop, which is the actual point.** After each puzzle the three personas
 play it. Each one reads its own section in full and skims the rest, so they
 remember different things. The creator compares what each solved with what it
-predicted, and with the 5-6 target from the brief, then changes three settings:
-how much of the story a clue keeps, how strongly it prefers words that were in
-headlines, and how many times a name must appear before a skimming reader keeps
-it. No prompts and no code are touched between rounds. The log prints the
-settings before and after every round, so you can read the movement instead of
-taking it on trust.
+predicted, and with the 5-6 target from the brief, then moves four settings: how
+strongly it prefers words that were in headlines, how much of the story a clue
+keeps, how often a name must appear before a skimming reader keeps it, and how
+many words it aims for. No prompts and no code are touched between rounds. The
+log prints the settings before and after every round, so you can read the
+movement instead of taking it on trust. The three readers have the miss limits
+the brief asks for: three misses for the sports reader, four for entertainment,
+six for current affairs.
 
-**5. What improved and what did not.** The first round was 1/3/4 of 8. The second
-was 6/4/5, and rounds three to five held at or just under the target: 6/6/5,
-6/5/5, 5/6/4. Say plainly that the first round is bad and that the log explains
-why: the creator had no idea how much of a story a skimming reader keeps, so it
-aimed too high.
+**5. What improved and what did not.** The first round was 1/3/4 of 8, well under
+the target of five or six. The second was 7/5/6: the sports reader overshot by
+one, and the other two landed in the band. Rounds three and four sat inside the
+band at 6/6/5 and 6/5/5, and the fifth was 5/6/4, one short on current affairs.
+So the honest line is that it improved sharply and then held, with one overshoot
+and one miss, and the log says what it changed after each. The reason round one
+was bad is in the log too: the creator had no idea how much of a story a
+skimming reader keeps, so it aimed too high. Say as well that the clue setting
+never moved: it sat at 0.58 for sport and 0.62 for the other two sections in all
+five rounds. What the loop actually learned was which words to pick and how high
+to aim, not how to write a clue.
 
 **6. The web page.** Four things, all of them rules written in `docs/app.js`:
 
