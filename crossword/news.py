@@ -315,17 +315,32 @@ def attach_bodies(items, per_topic=4, pause=0.5):
     return items
 
 
+def _clean(data):
+    """Feeds carry HTML entities and stray markup; a clue should never see them."""
+    for item in data.get("items", []):
+        for field in ("title", "summary", "body"):
+            if item.get(field):
+                value = item[field]
+                for _ in range(3):
+                    cleaned = html.unescape(value)
+                    if cleaned == value:
+                        break
+                    value = cleaned
+                item[field] = value
+    return data
+
+
 def load_day(day, cache_dir="data/news", refresh=False, with_bodies=True):
     path = os.path.join(cache_dir, f"{day}.json")
     if os.path.exists(path) and not refresh:
         with open(path, encoding="utf-8") as fh:
-            return json.load(fh)
+            return _clean(json.load(fh))
     items = newspaper(day) + headlines(day) + digest(day)
     if with_bodies:
         attach_bodies(items)
     for item in items:
         item["published_date"] = day
-    data = {"date": day, "items": items}
+    data = _clean({"date": day, "items": items})
     os.makedirs(cache_dir, exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(data, fh, indent=1, ensure_ascii=False)
