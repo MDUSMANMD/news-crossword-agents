@@ -19,7 +19,7 @@
    "row": 1,
    "col": 7,
    "answer": "SPORT",
-   "clue": "Cricket: Nordic combined Olympics Eliminated Skiing ___ Women Events Ski",
+   "clue": "Cricket: Nordic combined Olympics Eliminated Skiing ___ Women Events",
    "topic": "sports",
    "source": {
     "title": "Nordic combined | Olympics, Eliminated, Skiing, Sport, Women, Events, Ski Jumping, Equipment, Scoring, &amp; Facts",
@@ -131,12 +131,12 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "FACTS"
-    },
-    {
      "word": "8A",
      "guess": "SALMAN"
+    },
+    {
+     "word": "1D",
+     "guess": "SPORT"
     },
     {
      "word": "2D",
@@ -164,15 +164,11 @@
     }
    ],
    "gave_up": false,
-   "words_solved": 6
+   "words_solved": 7
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
-    {
-     "word": "1D",
-     "guess": "FACTS"
-    },
     {
      "word": "5D",
      "guess": "MURPHY"
@@ -180,6 +176,10 @@
     {
      "word": "8A",
      "guess": "SALMAN"
+    },
+    {
+     "word": "1D",
+     "guess": "SPORT"
     },
     {
      "word": "2D",
@@ -203,18 +203,18 @@
     }
    ],
    "gave_up": false,
-   "words_solved": 4
+   "words_solved": 5
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "FACTS"
-    },
-    {
      "word": "8A",
      "guess": "SALMAN"
+    },
+    {
+     "word": "1D",
+     "guess": "SPORT"
     },
     {
      "word": "2D",
@@ -242,7 +242,7 @@
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 6
   }
  ],
  "expected": {
