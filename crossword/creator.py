@@ -122,14 +122,21 @@ ACRONYM = re.compile(r"^[A-Z0-9]{2,6}$")
 
 
 def _proper_tokens(story):
-    """Words the story itself capitalises mid-sentence: names, places, titles."""
+    """Names, places and titles: a word the story capitalises mid-sentence, or one
+    it capitalises in more than one place. A word capitalised once, in a headline,
+    is the headline's title case, not a name."""
     proper = set()
+    seen = {}
     for sentence in text.sentences(story):
         toks = text.tokens(sentence)
         lower = sum(1 for t in toks if t[:1].islower())
         for pos, token in enumerate(toks):
-            if pos and token[:1].isupper() and (toks[pos - 1][:1].islower() or lower >= 2):
+            if not token[:1].isupper():
+                continue
+            seen[token] = seen.get(token, 0) + 1
+            if pos and (toks[pos - 1][:1].islower() or lower >= 2):
                 proper.add(token)
+    proper |= {t for t, n in seen.items() if n >= 2}
     return proper
 
 
@@ -161,7 +168,9 @@ def _pick_hint(word, rec, rng):
                      + [c["text"] for c in rec.get("sentences", [])[:3]]
                      + [(rec.get("source") or {}).get("title", "")]).lower()
     fitting = [h for h in options if h.lower() in story]
-    return rng.choice(fitting) if fitting else rng.choice(options)
+    if not fitting:
+        return ""
+    return rng.choice(fitting)
 
 
 def _clue_from_sentence(word, sentence, keep, strict=False):
