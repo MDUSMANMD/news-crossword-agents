@@ -67,13 +67,18 @@ this repo has run are committed, so a clone repeats the runs offline, word for
 word, without touching the network. Every answer in a puzzle carries the headline and
 the URL it came from, and the page lists them under the grid.
 
-## Every day
+## The daily job
 
-`.github/workflows/daily.yml` runs at 06:00 IST. It pulls the previous day's
-news from the papers' feeds, rebuilds the three level puzzles, checks every one
-with the assignment's own `check_puzzle.py`, and commits the news pull and the
-puzzles only if something changed. A day too thin to build three clean puzzles
-fails the job and changes nothing, so the page keeps the last good puzzle.
+`.github/workflows/daily.yml` pulls the previous day's news from the papers'
+feeds, rebuilds the three level puzzles, checks every one with the assignment's
+own `check_puzzle.py`, and commits the news pull and the puzzles only if
+something changed. A day too thin to build three clean puzzles fails the job and
+changes nothing, so the page keeps the last good puzzle.
+
+The job was verified by manual dispatch on 31 December, which is the only run in
+the Actions history. Its 06:00 IST schedule is turned off for the submission, so
+that nothing can commit after the frozen commit; it can be run by hand from the
+Actions tab, and turning the schedule back on is one line in the workflow file.
 
 ## How it works
 
