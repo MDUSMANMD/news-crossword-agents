@@ -53,8 +53,13 @@ def sentences(text):
     return [s.strip() for s in SENT_SPLIT.split(text) if s.strip()]
 
 
+ENTITY_WORDS = frozenset({"amp", "nbsp", "quot", "lt", "gt", "rsquo", "lsquo", "ldquo",
+                          "rdquo", "mdash", "ndash", "hellip", "apos"})
+
+
 def tokens(text):
-    return WORD_RE.findall(text or "")
+    """Words, without the leftovers of an HTML entity (a bare "amp" from "&amp;")."""
+    return [t for t in WORD_RE.findall(text or "") if t.lower() not in ENTITY_WORDS]
 
 
 def strip_wiki(text):
