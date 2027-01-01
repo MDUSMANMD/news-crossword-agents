@@ -1,5 +1,3 @@
-# One page
-
 ## Key choices
 
 **Free sources, all keyed by date.** The papers' own feeds (The Hindu, Hindustan
@@ -53,8 +51,8 @@ I used the digest's own citations instead, which are direct publisher URLs.
 **A player that can be tuned.** The player is fixed. Only the creator learns. If
 both changed, a rising score would prove nothing.
 
-**Reporting the target as met.** The last two rounds in the log miss it. The
-honest version is more useful than a log that only contains good days.
+**Reporting the target as met.** One round overshoots and one misses. The honest
+version is more useful than a log that only contains good days.
 
 ## What the creator learned
 
@@ -63,7 +61,7 @@ and kept little of the source sentence in the clue. The play results said the pe
 solving far fewer than it predicted, so it raised how often a name has to appear
 in headlines before a skimming reader keeps it, aimed the next puzzle higher, and
 kept more of the source sentence in each clue. By round 2 the same three personas
-solved 6, 4 and 5 of 8.
+solved 7, 5 and 6 of 8.
 
 What it learned is narrow and specific: **a name has to be repeated across the
 day's headlines to be fair to a reader who only skims your section**, and a clue
@@ -72,8 +70,10 @@ are in the log as numbers, not as prose.
 
 ## Did it improve
 
-Yes. Rounds went 1/3/4, 6/4/5, 6/6/5, 6/5/5, 5/6/4. The first version was too
-hard and the loop pulled it into the band within one round.
+Yes. Rounds went 1/3/4, 7/5/6, 6/6/5, 6/5/5, 5/6/4. The first version was too
+hard and the loop pulled it into the band within one round. Round 2 overshoots
+once (the sports reader gets 7 of 8, one over the band); round 5 misses once (the
+current-affairs reader gets 4). Every other reading sits at 5 or 6.
 
 The first attempt at this stalled, and the reason is worth stating. With one
 search per topic the thinnest day gave 52 sports headlines against 100 on the
