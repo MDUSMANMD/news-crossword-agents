@@ -1,64 +1,64 @@
 {
  "questions": [
   {
-   "answer": "USA",
-   "clue": "Cricket: ___ women's team set to miss home Olympics as cricket returns to Games after years",
+   "answer": "STAGE",
+   "clue": "Tennis: College Football\u2019s Newest Hall of Famers to Take Center ___ at Chick-fil-A Peach",
    "options": [
-    "USA",
-    "SCI",
-    "WAR",
-    "PDP"
+    "STAGE",
+    "VIJAY",
+    "HAGUE",
+    "ESTER"
    ],
-   "source": "USA join India and rest in LA 2028 cricket qualification",
+   "source": "College Football\u2019s Newest Hall of Famers to Take Center Stage at Chick-fil-A Peach Bowl",
    "topic": "sports"
   },
   {
-   "answer": "STOP",
-   "clue": "Politics: If anyone can ___ BJP it is Samajik Parivartan Morcha AIMIM chief Owaisi ahead of UP",
+   "answer": "TALKS",
+   "clue": "Music: Akshay oberoi calls king bollywood's very own avengers doomsday ___ about working with shah rukh",
    "options": [
-    "LOSS",
-    "LEAD",
-    "STOP",
-    "IRGC"
+    "VIBES",
+    "BRIEF",
+    "SLOWS",
+    "TALKS"
    ],
-   "source": "\"If anyone can stop BJP, it is Samajik Parivartan Morcha\": AIMIM chief Owaisi ahead of UP polls",
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "OCTOBER",
-   "clue": "Tennis: Which big cricket events will India have their eyes on in India vs Pakistan at the World Cup",
-   "options": [
-    "SONOTEK",
-    "THEATRE",
-    "PLAYERS",
-    "OCTOBER"
-   ],
-   "source": "Which 6 big cricket events will India have their eyes on in 2027? | India vs Pakistan at the World Cup on October 10 | Inshorts",
-   "topic": "sports"
-  },
-  {
-   "answer": "LEAP",
-   "clue": "Law: A Few Box-Office Hits Many Flops Artists Make a ___ into",
-   "options": [
-    "GAZA",
-    "BASH",
-    "DUTY",
-    "LEAP"
-   ],
-   "source": "2026: A Few Box-Office Hits, Many Flops; Artists Make a Leap into Politics",
-   "topic": "current_affairs"
-  },
-  {
-   "answer": "STURGES",
-   "clue": "Celebrity: Overhated amp Underrated A Secret Western Gem is John ___ Most Underrated",
-   "options": [
-    "ENGLAND",
-    "GEDAREF",
-    "STURGES",
-    "JUMANJI"
-   ],
-   "source": "Overhated &amp; Underrated: A Secret Western Gem is John Sturges Most Underrated Film",
+   "source": "Akshay Oberoi Calls King Bollywood's Very Own Avengers: Doomsday, Talks About Working With Shah Rukh Khan",
    "topic": "entertainment"
+  },
+  {
+   "answer": "ALEX",
+   "clue": "Football: ___ Eala caps breakthrough year with Coke Jollibee PAL endorsements Filipina tennis star Eala was named the th highest-paid female athlete according",
+   "options": [
+    "QAZI",
+    "ALEX",
+    "DESK",
+    "MALE"
+   ],
+   "source": "Alex Collins Named Wake Forest Football General Manager",
+   "topic": "sports"
+  },
+  {
+   "answer": "REGIME",
+   "clue": "Tech: ___ change economic control more things US could gain from attacking",
+   "options": [
+    "REGIME",
+    "CAUSED",
+    "TACKLE",
+    "EVENTS"
+   ],
+   "source": "Regime change, economic control &amp; more: 7 things US could gain from attacking Cuba",
+   "topic": "current_affairs"
+  },
+  {
+   "answer": "SYDNEY",
+   "clue": "Olympics: Big Bash League LIVE Perth Scorchers vs ___ Thunder- cricket score",
+   "options": [
+    "SYDNEY",
+    "SUNCHA",
+    "GEORGE",
+    "MODELS"
+   ],
+   "source": "Big Bash League 2026-27 LIVE: Perth Scorchers vs Sydney Thunder- cricket score &amp; commentary",
+   "topic": "sports"
   }
  ]
 }
