@@ -2,126 +2,126 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-29",
  "grid": [
+  "#H#J#####",
+  "#AHEAD##F",
+  "#R#E#E##L",
+  "IRAN#A##O",
+  "#Y#ANTIGO",
+  "#####H##R",
+  "####MSMES",
   "#########",
-  "M#######C",
-  "SINGH###O",
-  "M##O##J#L",
-  "E##SEXUAL",
-  "S##A##N#E",
-  "##PUTTING",
-  "######O#E",
-  "##ACTOR##"
+  "#########"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
-   "row": 2,
-   "col": 1,
-   "answer": "MSMES",
-   "clue": "Business: ___ lifeline of Indian economy",
-   "topic": "current_affairs",
+   "row": 1,
+   "col": 2,
+   "answer": "HARRY",
+   "clue": "Entertainment: I\u2019m So Happy The ___ Potter Show Is Putting Respect",
+   "topic": "entertainment",
    "source": {
-    "title": "MSMEs lifeline of Indian economy: Karnataka Governor",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaXU1WXdPVUxDQVBkNm9FTHBUcGFsYlpIQnVvMng2UG1CSG56bndES0ZybUVRcDFkNDB4QTRhWTJQRDFmdVJxUGtlQThDeEUwbzRBbjlkM0M2RmtFTFY0Q2kxcVFxbzdjVnY4VVpiamk0dmJ6UzhRdTE5ckI4b3VnZ3RhZTZiT19TVmJROXk0Q3hmVXgwdE5uWEN3Q2Z0d2hRaGxoRGh4MkN5c3RCdEtKT3FReTZDZGIwcG9FVk9tX0VEZzh6cVZfbHZTS3LSAdMBQVVfeXFMTXduUDZFcUFCcHJRRE8zWURMbkN2aDNjaHJ4dDN3WnA1X2s3bWRjWFFEWEZ6YVlxbkZ2Y3F4NWJDYXRhQmpBR3ZtX1VrcDRBengzMHZoYzlWV0U4cE01cEZDQkZnSU01MDhseXhGZkVsblNvMnJPcjBiVWIzLU8wUXo3MnU0ZlBScURqRHlkdGV4SVVwemxLRTl2cFZiSTNlTDRmS3RCaHBtVXVibnFuanU2Y25lWEpWZ0lDcnFQVmw4Y2VKRWk3ZU5Xc0RsTVZKUUNTUQ?oc=5",
+    "title": "Television adaptation: New Harry Potter series weaves record ratings magic for HBO",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1RCdnpmRkQ3OXJQak4tRDBBd21pN1RDZ2h2RHNPNERqRGdfSkVldTN3MjVyXzkxRUZpY2h4Zko1ZUpDTWowUmFCTWVsQWtyZGl6RHpBOVRDNmZJZVJ5aEhrclVELVpndEJRUWlHRks4cXZzSTVSZjEtWDllM3VqWXdEUmsyOWJBSGs0aThCVjdqU3p6anlldm4tNThyOTJkY2Naeg?oc=5",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "2D",
    "direction": "down",
-   "row": 2,
-   "col": 9,
-   "answer": "COLLEGE",
-   "clue": "Tennis: ___ football teams on a bye in expanded CFP are",
-   "topic": "sports",
+   "row": 1,
+   "col": 4,
+   "answer": "JEENA",
+   "clue": "Entertainment: Bridgerton actor Simone Ashley explores Jodhpur in auto-rickshaw sings Bollywood hit ___",
+   "topic": "entertainment",
    "source": {
-    "title": "The College Football Playoff Team Backed by Private Equity",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTHBLYlJHdlphMG1uTlBId1F0MzNtUndud0x0ZXdvZE5CX3BxX2Q5eXc1V0pXZGZMa3o3WnRUbnh5eTg5YlRSQW1qN2hmN1RGNkhiLTdHYTJlaGJVZmNQZ1dacUctRkpEdkJLTFAzaWRieFZPbjJfVnFXY3NrZHc5ZHR0UQ?oc=5",
+    "title": "Bridgerton actor Simone Ashley explores Jodhpur in auto-rickshaw, sings Bollywood hit 'Jeena Jeena'",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQjRhRGFGaDBtQkt1U1ZiMVlWWENuZDJEVGZDVTZPOERILXFDbmVmOVY2LTRISGZFTVNVbVRVaUNXeTNSVkt1eHVsVXVIOTZkeENUdWRMenhob3ZrOGpWd2xxWTgxbkM5WVVyQnFWdFpaM2g0cE5pVWQzNXE1M1FMeU9LWjlkYmhQTEhwd0J5MXl5R0R4OXhoRUZyaDJOVTRRTzJfSXdiRjV0a2JzRS0wQUowRlNBTTVFalpUcVhtX0NFLTQ1WmVHT0xjcWNlTTgxVTFjUU1lVVRhVXNNeElNeFNQWnFwZ9IB8wFBVV95cUxQbm9DUXl4emFHLUlUN2NNbW9zRUdtekJ0N3pkU2g2LVhjQWNPN29rdVRKUUtLSUZHQVZyZ0ZBMVFaYUhqYlBZVjlEZG1fQ3RiZW85Q0FDOGRnTm9McV90UzB0SUlRWWV4MmpSMUVnQmpkYzNUX3NCb1Vsenlhel9DUzQzMlpxVkFDV1BnX3BkNExaY0dMSDFOT0NkYzhEdTlHT1g1b002dXdkVURxZi02X2YzaVJMNjQtVWZLYURxSUh3U0NFdWFjRkFTRE9RS0hFbUgwR25mWVN6d1IzUzJiUks4OGdULWRUeDdfelhfbXFNZlk?oc=5",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "3A",
    "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "SINGH",
-   "clue": "Tennis: They had dreams to pursue' Yuvraj ___ mourns six",
+   "row": 2,
+   "col": 2,
+   "answer": "AHEAD",
+   "clue": "Sport: State of the union a look at american men\u2019s tennis ___ of the season",
    "topic": "sports",
    "source": {
-    "title": "'They had dreams to pursue': Yuvraj Singh mourns six young cricketers killed in Andhra road accident",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYTRLbHk4WUh6NzlPSnJ1cDRnY0s2OEpKaGZWOGprN0stWFUtR1d4VEt6d3FqcWd6TXU3SmZJemt2S1dKcDc3ejNhSmRYcG1VbDhrcGYtclU4MEo3cGJUcGdIYkJCMVJ6akQ4ZUFBV2c3NG1kSl96SVVQTHlDMlZZelppMUpNZVJHMl9OMkg1RmdIeC1UaHpZSlR6WGkzbGZLRDZqa1g1cXRwQkpZY3BRUFJ3X2Y0b05CWEk4OEt5YnA0c1haQktCTG5xWkdWcTh1cFd3YWg0OTBLSUZlcjBpTUNtZW9meWswYi12QVRSR0hsWTNVb0xZZk1wNmRENHM4YkNaSVhiSWljczg?oc=5",
+    "title": "State of the Union: A Look at American Men\u2019s Tennis Ahead of the 2027 Season",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vUzBDVjFtWFdUTDZaRTFEQ1VhTzkyUy1WMmZ2VnhwZ25yamhlYjBRdFdKMVZCWTNMSTVaV1lJc2lLZnJPclZiOFFIbXRzUkc5eFZONmNvby11X1NXRk9yUDZUdHNSLXp3YWV3Q2lxZXY2cmF6UzFfcXYtdTBNQQ?oc=5",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "4D",
    "direction": "down",
-   "row": 3,
-   "col": 4,
-   "answer": "GOSAU",
-   "clue": "Sport: Mikaela Shiffrin wins slalom in ___ for th World",
+   "row": 2,
+   "col": 6,
+   "answer": "DEATHS",
+   "clue": "Sport: ___ from Bangladesh unrest over Hasina rise to ex-cricketer held",
    "topic": "sports",
    "source": {
-    "title": "Mikaela Shiffrin wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclIyTE11OE5GUFk2WUJFU1dsMC1uYVB5cHAtcWRkc1hGbGdBa0hlbnV3aEUta21JZjFSV3g5UHBHQWM5ek9HLUc5Nk1BMmhHX3ZYc2FkYnotY2k2ZGhMRUVFcUVtYnB1c0gtc2xJeEdzN2xPX1hxU21MV0Y5ZG9oTW5zV2ptR3lVMWtIaEhR?oc=5",
+    "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk?oc=5",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "5D",
    "direction": "down",
-   "row": 4,
-   "col": 7,
-   "answer": "JUNIOR",
-   "clue": "Football: LIVESTREAMs FREE Canada vs Norway U World ___ Hockey Championship Coverage",
-   "topic": "sports",
+   "row": 2,
+   "col": 9,
+   "answer": "FLOORS",
+   "clue": "Entertainment: Rani mukerji to return as shivani shivaji roy for mardaani film to go on ___ in may",
+   "topic": "entertainment",
    "source": {
-    "title": "~![LIVESTREAMs]!FREE!] Canada vs Norway U20: World Junior Hockey Championship Coverage",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEVRc2hnTXZDOFpRTXI3V2hsQ05BUmxPdXZYVVRiakRNbW5BZENmWF9OQWlJSXNOUVFDVW9pRmRyMDJ1UlBWRno2aUNXbHJpczYtMUp3S2R0RmpsZ0Z2b0JIZkRQUkdOSHliM0xWRjJ1MlE5R1NzTGI2UUUwRTdYVWk3YkRCQU9WeE50SmpNYjI?oc=5",
+    "title": "Rani Mukerji To Return As Shivani Shivaji Roy For Mardaani 4, Film To Go On Floors In May 2027",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOHhQMW5rNF9NSGNlZzMzQkstZ0NHLVlVSWtQZjdidXpJWFp6YUdBdHFXQlB5ZFk0WU4weE9PUnBSeTlmOFJpb0xEdE1mZG8zRVVfY2ZLay13aHh5Nm9HbS12QmM2RTdHUlhBWGkxV3c4bnBmcl9VeHU2SXJSdXNTQU54OGtBa2pnamp5MDI1dGZPTklKV3o5MW5ybEdUNFl4R29KUzRLMXdKaVp3ak8yY29ZMU5MbU1zZGZwdksyUlM3cXUtaDZCUG5Eb1UzWWhXYjdFcG1NU2Uyd2dLV2RJX2ZYYnVmXzNI0gHuAUFVX3lxTE5heU93WURIWU5tMDAzeUpRbVJKcWtZRzVIN0NERUo3UC0xZzhYQ0F4ZG01S0hvQ0RqWEhzQXA2ZDJySXVFcGtLTkV3SkJyR0pKakFSMl9nTWlUZzNZUV9TRVJOWUw1ZTVtQ1VBX0Q3Wmx3cUpTcnNaa0NNakN5U2ZDLXFXcTlKLWRHYWpIMWFNM2hYdkIyb0E3LUNROXA5em02TTlJbHRxZEpjalAwaGIwM1pIaFptMnRaRURpTThVcTFjdTItM0FtMVJWd1FzdnpQVGtORUhJdWhPWkJmai1nY0xjcmdadk5xSHhNZWc?oc=5",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "6A",
    "direction": "across",
-   "row": 5,
-   "col": 4,
-   "answer": "SEXUAL",
-   "clue": "Football: Controversy Hits England Cricket Well-Known Figure Could Face Charges Of ___ Assault Spiking Report",
-   "topic": "sports",
+   "row": 4,
+   "col": 1,
+   "answer": "IRAN",
+   "clue": "Current affairs: ___ warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz after the Korean parliament approved the move following months of pressure from the United States",
+   "topic": "current_affairs",
    "source": {
-    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbmFSdm1JcUhQMXB3TTQyRFhqanNXUk90QnJGZnBYOERMcTh6UjJvYXdDZXlaaE9ZMFU5bW1vOVcxOU8zNWlQUnlnUUI5YTJmaHRhSmJPVkFKQ1VOeVFjZm9VamN3b2M?oc=5",
+    "title": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval ",
+    "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 7,
-   "col": 3,
-   "answer": "PUTTING",
-   "clue": "Film: I\u2019m So Happy The Harry Potter Show Is ___ Respect",
-   "topic": "entertainment",
+   "row": 5,
+   "col": 4,
+   "answer": "ANTIGO",
+   "clue": "Sport: Monday boys hockey ___ WB back on right",
+   "topic": "sports",
    "source": {
-    "title": "I\u2019m So Happy The Harry Potter Show Is Putting Respect On Two Underused Characters From The Movies",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNk05ODEyUlhOTnhTVG1MTlBOLURjZjJOVlFIMUt6ZFl1TEJESDFIN0k2ODVSMWlNUmozSEVoOUVwWkl6Y0cyZ3hHUzI0MnROSEtOeUhDYzFVdWxBYlhCbVI0dm5uTkdIX3ZEUXBUZ1hqLTBlWWFDa095X1o3NVpwekl6cVZORUIyNktLa2k0Z0tQLXFfR05aZTFkZEYxV1h0V01pMXpsd1kyUXhwby03SWphNV9ta2FKLTBQWU53QVVWUHlhVENZ?oc=5",
+    "title": "Monday Boys Hockey; Antigo/WB Back On Right Track With Win On Road",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakhOejhBOHZzeUt0aVlVNW5uM0l3WGZQNWFSeFJhczVyOHZGY0JBbXJxWHhwOWNwUURPSDl1TXJycW16cUhmNTBSOXRYU282cGxGSzF4c3Z1U1FZTDdpRXJnUWhFMC1uLVMyanRTMFhZTmVrb0dYU1pSVUZobDVJcHpMczJhZnBkY0lMYk52bkVlNEZJb20xWi02Zw?oc=5",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "8A",
    "direction": "across",
-   "row": 9,
-   "col": 3,
-   "answer": "ACTOR",
-   "clue": "Film: Cannot Disconnect Myself From The film' King ___ Amreen Bhui",
-   "topic": "entertainment",
+   "row": 7,
+   "col": 5,
+   "answer": "MSMES",
+   "clue": "Current affairs: ___ lifeline of Indian economy",
+   "topic": "current_affairs",
    "source": {
-    "title": "'Cannot Disconnect Myself From The Film': King Actor Amreen Bhui Reacts To Burqa Scene Controversy",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE5XWGxTYlBLeF91OVBhazZfOERzMzA5T3lfS0pHRHFmWklzcFEyVDRGSXVkdEg1dkE2WGQzV2RDSHJpeDV6bUhScWNGQ25rMW55RExzUXNlTnQzc0RRdlhjUFJpUDNQR2hxMGE4ODNiXzhpM1ZVa29HdHd3MFdYb18xeGFTc2t2R2FzR1lkM21SN3pRbVNqR1dYNHRLRGI0eWV3YTgxNGlvUmstY1NOY1dhYjZXR2V2Q2o0LXBEeTdBcnF4N0NJVWdseEZlVnJxR0lkOGZ30gHeAUFVX3lxTFBIN3FpVlBhcHlCWjJOdklNM1llUmNRazVwTHNZU2RrcDhacWhmeDJ0ZVZGV3pWT1pBVFBoVkZuS1NVMlIydkc3MW50aUw3MHNRNHlvU0FEX3FJUWM3ZTVDdzJrbDlNNWtwbEFZY3ViSzd3MWdBMUNzUnR0anVuRFN3dC1DZzE3OUkyamRvUlFxMTd0N0luSnZieVJWMGQ4Yjk0d0pHamV2QkRtMEd2YXI0SlpDUnY3cmdOOVNjRUp2bGp5cVd2Mm5lenJNRGlLYzVjdVZablY1eVR3cFJzUQ?oc=5",
+    "title": "MSMEs lifeline of Indian economy: Karnataka Governor",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaXU1WXdPVUxDQVBkNm9FTHBUcGFsYlpIQnVvMng2UG1CSG56bndES0ZybUVRcDFkNDB4QTRhWTJQRDFmdVJxUGtlQThDeEUwbzRBbjlkM0M2RmtFTFY0Q2kxcVFxbzdjVnY4VVpiamk0dmJ6UzhRdTE5ckI4b3VnZ3RhZTZiT19TVmJROXk0Q3hmVXgwdE5uWEN3Q2Z0d2hRaGxoRGh4MkN5c3RCdEtKT3FReTZDZGIwcG9FVk9tX0VEZzh6cVZfbHZTS3LSAdMBQVVfeXFMTXduUDZFcUFCcHJRRE8zWURMbkN2aDNjaHJ4dDN3WnA1X2s3bWRjWFFEWEZ6YVlxbkZ2Y3F4NWJDYXRhQmpBR3ZtX1VrcDRBengzMHZoYzlWV0U4cE01cEZDQkZnSU01MDhseXhGZkVsblNvMnJPcjBiVWIzLU8wUXo3MnU0ZlBScURqRHlkdGV4SVVwemxLRTl2cFZiSTNlTDRmS3RCaHBtVXVibnFuanU2Y25lWEpWZ0lDcnFQVmw4Y2VKRWk3ZU5Xc0RsTVZKUUNTUQ?oc=5",
     "published_date": "2026-12-29"
    }
   }
@@ -131,35 +131,35 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "4D",
-     "guess": "GOSAU"
-    },
-    {
      "word": "2D",
-     "guess": "COLLEGE"
+     "guess": "JEENA"
     },
     {
      "word": "3A",
-     "guess": "SINGH"
+     "guess": "AHEAD"
     },
     {
-     "word": "5D",
-     "guess": "JUNIOR"
-    },
-    {
-     "word": "6A",
-     "guess": "SEXUAL"
-    },
-    {
-     "word": "8A",
-     "guess": "ACTOR"
-    },
-    {
-     "word": "1D",
-     "guess": ""
+     "word": "4D",
+     "guess": "DEATHS"
     },
     {
      "word": "7A",
+     "guess": "ANTIGO"
+    },
+    {
+     "word": "1D",
+     "guess": "HARRY"
+    },
+    {
+     "word": "6A",
+     "guess": "IRAN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
      "guess": ""
     }
    ],
@@ -171,34 +171,34 @@
    "attempts": [
     {
      "word": "2D",
-     "guess": "COLLEGE"
+     "guess": "JEENA"
     },
     {
      "word": "3A",
-     "guess": "SINGH"
+     "guess": "AHEAD"
     },
     {
-     "word": "6A",
-     "guess": "SEXUAL"
-    },
-    {
-     "word": "7A",
-     "guess": "PUTTING"
-    },
-    {
-     "word": "8A",
-     "guess": "ACTOR"
+     "word": "5D",
+     "guess": "FLOORS"
     },
     {
      "word": "1D",
-     "guess": ""
+     "guess": "HARRY"
+    },
+    {
+     "word": "6A",
+     "guess": "IRAN"
     },
     {
      "word": "4D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
      "guess": ""
     }
    ],
@@ -209,24 +209,24 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "MSMES"
-    },
-    {
      "word": "2D",
-     "guess": "COLLEGE"
+     "guess": "JEENA"
     },
     {
      "word": "3A",
-     "guess": "SINGH"
+     "guess": "AHEAD"
+    },
+    {
+     "word": "1D",
+     "guess": "HARRY"
     },
     {
      "word": "6A",
-     "guess": "SEXUAL"
+     "guess": "IRAN"
     },
     {
      "word": "8A",
-     "guess": "ACTOR"
+     "guess": "MSMES"
     },
     {
      "word": "4D",
