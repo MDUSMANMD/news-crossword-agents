@@ -173,37 +173,12 @@ function buildClues() {
       item.dataset.id = w.id;
       item.setAttribute("role", "button");
       item.tabIndex = 0;
-      const source = document.createElement("span");
-      source.className = "clue-source";
-      const label = document.createElement("span");
-      label.className = "clue-source-label";
-      label.textContent = "Story: ";
-      const link = document.createElement("a");
-      link.href = w.source.url;
-      link.target = "_blank";
-      link.rel = "noreferrer noopener";
-      link.textContent = clean(w.source.title);
-      source.appendChild(label);
-      source.appendChild(link);
       item.innerHTML = '<span class="clue-num">' + w.id.replace(/[AD]$/, "") + '</span>'
         + '<span class="clue-body"><span class="clue-text">' + clean(w.clue) + '</span></span>';
-      item.querySelector(".clue-body").appendChild(source);
-      item.addEventListener("click", (event) => {
-        if (event.target.closest(".clue-source")) return;
-        selectWord(w, { scroll: true });
-      });
+      item.addEventListener("click", () => selectWord(w, { scroll: true }));
       item.addEventListener("keydown", (event) => {
         if (event.key === "Enter" || event.key === " ") { event.preventDefault(); selectWord(w, { scroll: true }); }
       });
-      const toggle = document.createElement("span");
-      toggle.className = "clue-toggle";
-      toggle.textContent = "story";
-      toggle.title = "show the headline this clue came from";
-      toggle.addEventListener("click", (event) => {
-        event.stopPropagation();
-        item.classList.toggle("show-source");
-      });
-      item.appendChild(toggle);
       host.appendChild(item);
     });
   });
