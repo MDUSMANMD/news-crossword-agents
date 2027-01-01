@@ -33,7 +33,7 @@
    "row": 3,
    "col": 9,
    "answer": "NARODA",
-   "clue": "Sport: Year-Old Memnagar Man Killed",
+   "clue": "Sport: Year-Old Memnagar Man Killed as Dumper Hits Activa After Cricket Match in ___",
    "topic": "sports",
    "source": {
     "title": "34-Year-Old Memnagar Man Killed as Dumper Hits Activa After Cricket Match in Naroda",
@@ -61,7 +61,7 @@
    "row": 5,
    "col": 2,
    "answer": "NEHRU",
-   "clue": "World: Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI",
+   "clue": "World: Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at ___ Memorial College Golden Jubilee celebrations in Karnataka",
    "topic": "current_affairs",
    "source": {
     "title": "Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at Nehru Memorial College Golden Jubilee celebrations in Karnataka",
@@ -89,7 +89,7 @@
    "row": 5,
    "col": 7,
    "answer": "TAMIL",
-   "clue": "Olympics: Hockey India reaches agreement with Accord Group",
+   "clue": "Olympics: Hockey India reaches agreement with Accord Group to clear ___ Nadu franchise\u2019s outstanding salaries before HIL",
    "topic": "sports",
    "source": {
     "title": "Hockey India reaches agreement with Accord Group to clear Tamil Nadu franchise\u2019s outstanding salaries before HIL 2026-27",
@@ -117,7 +117,7 @@
    "row": 9,
    "col": 1,
    "answer": "DURGA",
-   "clue": "Music: King Box Office Collection Day SRK's Film Beats Dhurandhar",
+   "clue": "Music: Shah Rukh Khan addresses removal of controversial ___ scene from King says",
    "topic": "entertainment",
    "source": {
     "title": "\u2018King\u2019: Shah Rukh Khan\u2019s film to remove controversial Durga Puja scene after legal row; Amita Sachdeva ha",
@@ -132,27 +132,31 @@
    "attempts": [
     {
      "word": "2D",
-     "guess": "DUMPER"
+     "guess": "NARODA"
     },
     {
      "word": "6D",
      "guess": "TAMIL"
     },
     {
-     "word": "3D",
-     "guess": "ALBUMS"
+     "word": "8A",
+     "guess": "DURGA"
     },
     {
-     "word": "8A",
-     "guess": "ACTOR"
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
     },
     {
      "word": "4D",
-     "guess": "URGES"
+     "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 1
+   "words_solved": 3
   },
   {
    "persona": "entertainment_fan",
@@ -162,12 +166,12 @@
      "guess": "TAMIL"
     },
     {
-     "word": "3D",
-     "guess": "AAUNGA"
-    },
-    {
      "word": "8A",
      "guess": "DURGA"
+    },
+    {
+     "word": "3D",
+     "guess": "AAUNGA"
     },
     {
      "word": "1A",
@@ -201,16 +205,12 @@
      "guess": "TAMIL"
     },
     {
-     "word": "3D",
-     "guess": "ALBUMS"
+     "word": "8A",
+     "guess": "DURGA"
     },
     {
      "word": "5A",
      "guess": "HAFTAR"
-    },
-    {
-     "word": "8A",
-     "guess": "DURGA"
     },
     {
      "word": "1A",
@@ -218,6 +218,10 @@
     },
     {
      "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     },
     {
