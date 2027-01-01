@@ -18,12 +18,15 @@ is run over every puzzle before it is written out.
 
 **A clue is a sentence from that day's story with the answer blanked out.** Not
 a written clue: the source sentence, the answer removed and a blank left where it
-was, cut to one clause, with the headline's title case dropped except on names.
-Every clue carries its blank. When the answer sits past the point where the clue
-would be cut, the creator keeps the sentence whole rather than drop the blank, so
-a few clues are longer than a tight cut would make them. That is the honest
-description, and it is why clues sometimes read like a line from a newspaper
-rather than a riddle.
+was, then trimmed to a share of the sentence that the creator's own setting
+decides, stopping at a comma or a joining word near that point. Headline Title
+Case is flattened to sentence case: acronyms and the words the story capitalises
+elsewhere keep their capitals, and a name that only ever appears in a headline
+can come out lowercase. Every clue carries its blank. When the answer sits past
+the point where the clue would be cut, the creator keeps the sentence whole
+rather than drop the blank, so a few clues are longer than a tight cut would make
+them. That is the honest description, and it is why clues sometimes read like a
+line from a newspaper rather than a riddle.
 
 **No model.** Every decision is ordinary Python: word extraction, a board filler
 that backtracks until the crossing letters agree, and a scoring function for the
