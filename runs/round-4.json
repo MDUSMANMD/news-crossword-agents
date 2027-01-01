@@ -47,7 +47,7 @@
    "row": 3,
    "col": 1,
    "answer": "SINGH",
-   "clue": "Tennis: They had dreams to pursue' Yuvraj ___ mourns six young",
+   "clue": "Tennis: They had dreams to pursue' Yuvraj ___ mourns six",
    "topic": "sports",
    "source": {
     "title": "'They had dreams to pursue': Yuvraj Singh mourns six young cricketers killed in Andhra road accident",
@@ -75,7 +75,7 @@
    "row": 4,
    "col": 7,
    "answer": "JUNIOR",
-   "clue": "Football: LIVESTREAMs FREE Canada vs Norway U",
+   "clue": "Football: LIVESTREAMs FREE Canada vs Norway U World ___ Hockey Championship Coverage",
    "topic": "sports",
    "source": {
     "title": "~![LIVESTREAMs]!FREE!] Canada vs Norway U20: World Junior Hockey Championship Coverage",
@@ -89,7 +89,7 @@
    "row": 5,
    "col": 4,
    "answer": "SEXUAL",
-   "clue": "Football: Controversy Hits England Cricket Well-Known Figure Could Face",
+   "clue": "Football: Controversy Hits England Cricket Well-Known Figure Could Face Charges Of ___ Assault Spiking Report",
    "topic": "sports",
    "source": {
     "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
@@ -178,10 +178,6 @@
      "guess": "SINGH"
     },
     {
-     "word": "5D",
-     "guess": "HOCKEY"
-    },
-    {
      "word": "6A",
      "guess": "SEXUAL"
     },
@@ -199,6 +195,10 @@
     },
     {
      "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     }
    ],
@@ -221,10 +221,6 @@
      "guess": "SINGH"
     },
     {
-     "word": "5D",
-     "guess": "HOCKEY"
-    },
-    {
      "word": "6A",
      "guess": "SEXUAL"
     },
@@ -234,6 +230,10 @@
     },
     {
      "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     },
     {
