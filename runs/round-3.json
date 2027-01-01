@@ -2,98 +2,98 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-28",
  "grid": [
-  "#######K#",
-  "####MUSIC",
-  "#####N#N#",
-  "#####I#G#",
-  "MUSCAT##I",
-  "###L#E##R",
-  "###ANDHRA",
-  "###S####N",
-  "#KOHLI###"
+  "##A#####P",
+  "ANWAR###R",
+  "##A#####E",
+  "##M#B#D#M",
+  "##ISRAELI",
+  "####E#M#E",
+  "###KAPOOR",
+  "####K#N##",
+  "#GRASS###"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 8,
-   "answer": "KING",
-   "clue": "Film: ___ extends Shah Rukh Khan's Million overseas streak to Films with nearly Million opening weekend",
-   "topic": "entertainment",
+   "col": 3,
+   "answer": "AWAMI",
+   "clue": "Current affairs: At least seven people are killed and over others are injured mostly by gunfire in clashes between ___ League supporters Bangladesh Nationalist Party BNP",
+   "topic": "current_affairs",
    "source": {
-    "title": "King Box Office Day 5: SRK's Film Records Lowest Single-Day Collection; Can It Bounce Back?",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTDFRUXIwMVZZdWJXbUhEZFFKV2JWMXJFVDhWdzFFWGVnTGJ6SG9ZZ3pLTHJPV2YteWRuXzBtMGtsWHMwbXZCdmlaQVpJTHJzbzRZLU5VVmhEY3EtcFV2ZHhhU0wxNEVQbkc1QkszZTdtN3BYUGJqWU5VZUpXaU1jUkxUcEVHX2FrTXZqUWczRmFCRlNsREkzSVUtZkZSM2FIYmVlMUpTR3BjcUxyNVUtNENlUXNEX19EMXBuaE9Ud1lQbVZOOW1pS3BjdHkzeU1HSFpwRklGbHVCa1ZQRWtFU0pXbjVYNU5NOUtz0gHwAUFVX3lxTFBUb2RUSHV5MEVGWnF6UzlNVHBLYWNrdXVwSGlnaGx1TUg0dEt3bmR2d2pySVhPN3NtVDBuOEo2bk4wcWg1UWtCVUZjRldYR2l0aHZ6NWdnMHFOSUZtc2V0MjE0dTQ4SENvZFA2QkdleEZzczJacm8yMGRWc0pDWUJLMDc4QndBeURoUjBTLUR3QUZZelpFTkR1UHk4YlNabXlWYzRjalVLdjJJc1UtZ1VTSlpXc1hNb1k2NlZ3QkREcE9mWU15bTZkTk1EcEg1dVFDVHJOc2lmTnlEd2gwWnY0U3Rqb1RpVExUejJSb0h6TQ?oc=5",
+    "title": "\"Bullets cannot silence a political movement\": Hasina's son Sajeeb Wazed alleges crackdown on Awami League activists",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUnRBOVpiV3FnX2VaOXhmQ0txanNXVS1sSTZGd1ViX1plMjhfYXUyT2NMT2FORFBlZ2dTR2JfelJLMjJNc2hSdzRabFVnRVYzQi0zZ2cxU1VaVk4wVndMSFY3dXh6TG5lUkJGNVp4ekRnazFYdWRacWk2TV8wYkJuLWhidkd0VGdZWlZjWVc0bkM3Vm14MmRWZWk1czNBT0VYTVI5OHB6dy1Hd0UtVG9EbEdlaDlHamlRQUNnRnpXRTkyaDhzLWJ1ZTNOV3RGMXo2MnB4NTNPNGEwSDhiYWtzVjVvQk5mX2RoX2h2b1dCOXExX0VWcmNWbWJ3?oc=5",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "2A",
-   "direction": "across",
-   "row": 2,
-   "col": 5,
-   "answer": "MUSIC",
-   "clue": "Album: ___ free tier has you covered",
-   "topic": "entertainment",
-   "source": {
-    "title": "Punches, Shoves And Perfect Music Sync: Parents' Fight At Delhi School Sports Day Goes Viral",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUwxVjdOellNYmh6MGVxWHU0MmhPeGVoSkJYTEx1QkpDZUcxSm1RMHhRUzJlOURLX2k0UzQxb1kzYVhqc0RJZUlqWndTREdla0l5ZHhERl9zLWl0WVJRUklBTThiSFhmZzVrOFNBZTB1SVdGYnVCLUJfeFVicXhhMHJBVUdBWHVPY0MtYXhmd3BjOUdnZ3E3SFIwNERtcVNnTWtwdXRfcFJQOGZ3eE43dmxMTHZqMDg5ejhOX3NOSWdTN2FzcDZ6Y2dCYVBDdTDSAdcBQVVfeXFMUGp2TnBMMm5LZmdZUjZCUlZqMll6amN5ZXBSZTdLd0lPRXJLTnExRmtFY0p5S1dtVkFocjRoSWRvSUxjNDVOUzVldHlQNTFwZmRsN0p1eUxGRnlLTlFzSzlnN0NvOVprcG1tX05HdFp5STlpUktaQW1IZ2dLaXhIbTJIRVpiMnpObElOc3BRYk1LLWJoLXk4R0I5WllwN2VrQmoxQTFVY0RRVE45M0ZkdzZOSlhXNVBLYUl0eDhlVjY1cXY2NjR0MmZFNm5iS0t0OFpWbENFN0k?oc=5",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "3D",
+   "id": "2D",
    "direction": "down",
-   "row": 2,
-   "col": 6,
-   "answer": "UNITED",
-   "clue": "Sport: A point for Palace as Arsenal plod on Rashford\u2019s rocket lifts ___ Football Weekly video",
+   "row": 1,
+   "col": 9,
+   "answer": "PREMIER",
+   "clue": "Sport: ___ League half-term report How have teams fared so far",
    "topic": "sports",
    "source": {
-    "title": "A point for Palace as Arsenal plod on, Rashford\u2019s rocket lifts United | Football Weekly \u2013 video",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc3lDVTEwUjV4TFU3Vy1xS2NvcU5wSVhyUlJ4R0tKcWxTMFB6anhtcmtNZHBJT29TclczSHQ5YU8tN0xqQTluZVJpTHdrNS13ZFpZdWVoWFJEbFd6cXkySUM0S21xMUtTRjAxZTJJbmV4QjlrcnRnbHl5dVVReXowVXZPdVNRMVF1cFFjYnh0R0g3SExHUG1jeU9SdThEY0hvdlNWckhic2NybmRXQlY1VWxBY2xjcTZHQUtoQWotS3pGdmdUUjluR0F1cUJKYVZjYUJzX1pjdGNZUHkx?oc=5",
+    "title": "Transfer window: How loans became big business for Premier League clubs",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11YzB4QnVsTnRERmJPNjNFWFdvOTJVajlKY3NDWXJEWU16VW82UU5wcDZydF8xV2NvZzczSjZiczU1UEJhZ2hfbUo1aWg5NlFvTnljLUR3Y2otS3luekkxbkxlbGt1Y0lU?oc=5",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "4A",
+   "id": "3A",
    "direction": "across",
-   "row": 5,
+   "row": 2,
    "col": 1,
-   "answer": "MUSCAT",
-   "clue": "Music: Saudi Film Commission highlights National Film Archive in ___",
-   "topic": "entertainment",
+   "answer": "ANWAR",
+   "clue": "Current affairs: With the death of health worker ___ Abu Riyala the overall toll",
+   "topic": "current_affairs",
    "source": {
-    "title": "Saudi Film Commission highlights National Film Archive in Muscat",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOem5xbVd0NEdWOV9kOHR1SlZDUFZKc2pzdnoxMzJvdl9nYVJfOUI4c1BkaU54XzlDeGY3Ul8xWlhma3ZFTkZIMVlHbFlQOXdZSHh2Z1k1cTJseHU4TUI5WnNIbGRNamhHZ19sbmF4M1dMeWNhbWFyYjRERzdmSzVhOTFfalVRb2NJREFZcXNOQnVyZ0FpeHVGN1N0cUpiTjNPV2k0TnVHSGdkNUU?oc=5",
+    "title": "Malaysia\u2019s king moves to end political crisis, orders status quo after audience with Anwar",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmhKdnpCcUZWSU5EZlc5UVNCVDQ4TVFLdUNpRjY2NTMzeWo1bEVtRS1TZjVhV0ZhWkVueGUydGt1NFBqcFpQX1JVZDBhTEpNdVFyWFpRNmt4dTd4eWZnQk53c0gyZUZ4ejZsSnUwRXpadFFHM0VhaVM3RXBnd1hDSUFGN29hQzc1c0l2a2tKUkJuX0dJWlY3V2sycF9yd3FRdmhjY2t1V1JPWF9hNEZtd0U4MDFlWTVXdVdqTVpvZTEzaVJINGNUUl9n?oc=5",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "BREAKS",
+   "clue": "Sport: Which college football playoff teams get the biggest NIL tax ___",
+   "topic": "sports",
+   "source": {
+    "title": "Which College Football Playoff Teams Get The Biggest NIL Tax Breaks?",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3k2UDlaVWFOUkFNZUpVUnZwRXNmRkpabWFJMWtSakJqdDBDbVdqMXNpazFId3JLa0pPR0IzOXc4TzV3dENmWWVMQmdmNUVET0lCMmY2QWJ0QUNXeVlSQWdDbGdYNUdwaEx1S0RWbXVHUUd6enFGRVhGbnZnbzRfMVl6ajc5WTNSeGhyNjA0RkhEc0RIdFRFcDJrMFhUNEd6TTgwZWVheU5jT3FzeVVvZi02YVJqZDZ5aGxrWQ?oc=5",
     "published_date": "2026-12-28"
    }
   },
   {
    "id": "5D",
    "direction": "down",
-   "row": 5,
-   "col": 4,
-   "answer": "CLASH",
-   "clue": "Hockey: Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player of All Time Ahead of Riyadh ___",
-   "topic": "sports",
+   "row": 4,
+   "col": 7,
+   "answer": "DEMON",
+   "clue": "Entertainment: minute movie in days' ___ Slayer makers took years to make",
+   "topic": "entertainment",
    "source": {
-    "title": "Alexander Zverev Calls Novak Djokovic the Greatest Tennis Player of All Time Ahead of Riyadh Clash",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWl6eGdINThoeVV2Q29zenhNakxvNXY3bVFUTnVnajlRTjN3TVFHY3QwcGloM2RQQXVxVHhIMExqdk1yVzNsdTRoT0xmTG9zOGt3MS1ON01PQ2NmRlp1N3dzMWp2QUdFanJDMjdpdFBjbGVwV2hfZG11M0VqNm9Xb3hqY0ZjYk5VZjZicDBLZ2JIbWpISkw0ZFdGOE9VWDRReFNDV3M0Z1dhVVlpcS11UG0yQzFjbGRXSEloclNFV2hqT1NVQ0R0bmtfc0pZcWdHS1duUw?oc=5",
+    "title": "'103-minute movie in 5 days': Demon Slayer makers took 3.5 years to make the first film, now just one crea",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVGRRVUkyQmR3MTdMbzhHaXNpRXZEdzJSY3JhejRubHdJUE9LdGpHVWZ1Y0tBZk84WWxQNXphaWE3U05WUlhfWG01aXotemhJTkxMY2xIZ3hySDVsOEFpUXFDekd5Wl9fQW1aTHdYNThKVU9CZ0Q1TU4xeXh6dVV5OURfNHc1em1vZ083VGdtSDhPQUk1TWJQaXdtc2JWQldyS1BUVUY4a2RCMXB5eHVjY3VISHJMR0gtOHg2bjNtazM3NDlfNmFKVERpdXQ4YjVyRm1QRFZOSlJyNmRiT3RIYV9DaUNfMU81NjdDMVp4VVpkd1dGNTZFWGlfU0NieGF0ZXlUVFFXaFNqN1F1UE16blFSOEY0cldfWUJxUm13YjdhVHJHNzdEdERBTHVKTmszRk9tatIBugJBVV95cUxQcWpDS0pGc2ZHRFNOZ2Z3eVZ2OUJuZ095cTNPczVtTnAxOFJmQU1PcnAxYmxFTHI4OFo4RnhCZ3pvY3luU3pwSldHMWR3UElSRkVINzJhd1pqaVB3T1JRNUxlSnF4SjV3WDRhSlpGUjVGXy11YkRXX2lLZGdtb1hjei1sdGlLdkxRZllnZlB2WnRsZ2NXc2xfQWM2REFBbWdLRzF4N2hVT2stbUV3M2V4UHFBdXFWNVBCdUtXUGY2OUNYNFAwdE12M0hqakhSbEdNWWhvQVhQdV9sY2FpVHBvRFc5TnlCUFVZTmJUNTJ5NG5KMktvcTNSbTBjVjhrNDZFTHU2OVl0ODZaVjhmbzFGZkdrc0h0ZmM1RE1aNnloT1pmVWt4cDB4STJRVVI5UjBERDBXanZHY1VtUQ?oc=5",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "6D",
-   "direction": "down",
+   "id": "6A",
+   "direction": "across",
    "row": 5,
-   "col": 9,
-   "answer": "IRAN",
-   "clue": "Tech: How reshaped US politics Maduro's capture a tariff showdown war with ___ and a blue midterm wave",
+   "col": 3,
+   "answer": "ISRAELI",
+   "clue": "Current affairs: The Gaza Health Ministry reports that the total death toll of people killed in ___ military operations",
    "topic": "current_affairs",
    "source": {
-    "title": "How 2026 reshaped US politics: Maduro's capture, a tariff showdown, war with Iran and a blue midterm wave",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOXBZeklmTVhiaDB6M1hSUGc3R2tUeDNKSlpBYVJBdGpCaTVHOGZBYS1CUTBhYVVYVEdPMjNXR3o5cjBNN0JXallLaDNpckp1ak13R3Q1aERKeV83QjltVXlLNUZBeXRZQWJZNkxhT3N6aGdWendWVWYzN2FGdEhjNV9DR1Jkd0JGeTFPTFNqVmE5WnF2RXV1T3dJNjdWN2tiTURmZ01KRVRyMHJzOTktRGJIX3duV05uc0wwUk5TZVc5ZVJKUTFFUlc5SnUzdG9Fd3dEZQ?oc=5",
+    "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0laVGJyWUFYbmVCcGVrN05NYWUyQ1ZfZGpqcXM2WHE0N0ZPMGJxOE83eVhjVG1hYkZxLWVTT0RIVjRqdHNaXzB3R0FOU0hNd2tEVzZvb2VKbTYxRzEtNXhaRVBFNklWTzVUN000aVlQYjZBSGVSajJXTEd2VVlJSmtXbE1XU2dHNlpNSWRZc1JDRjcwcENQUmNLTHFYMXFCeTl5QjIxdGplb0NoNm91X245clJ2VkNa0gG-AUFVX3lxTE95TFhLSVBtUzhGQ2FiM09lQzBhNUg3dVRmVGdaS2RENjhqU3pVRFBHc1g0LUZvZGVxeWg0UWhmMklDVUgxYVFDVUozaFZQcVM5a0RYd2p3NjVVNHJUZzdDQnZkU0w4bXpQaE9JeWFpNU1VMkE0TzV6dTNEblRlcEYzMTBzRERpaVZnNUtYLTc2MHhBcU9NLUxZTHZlX2ZZYmFHNC0yQzRZNHpHWF9UVTFXY1JvMGxLWHFCdk95TkE?oc=5",
     "published_date": "2026-12-28"
    }
   },
@@ -102,12 +102,12 @@
    "direction": "across",
    "row": 7,
    "col": 4,
-   "answer": "ANDHRA",
-   "clue": "Cricket: Six cricketers returning home with trophy die in ___ road accident",
-   "topic": "sports",
+   "answer": "KAPOOR",
+   "clue": "Entertainment: Ramayana confirms Japan release in Ranbir ___ film targets to become",
+   "topic": "entertainment",
    "source": {
-    "title": "Six cricketers returning home with trophy die in Andhra road accident",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUk1eGJPLUM0ek92Ykx0Tm54LTVnS3g4OFpoSlFETF9Db254Uk5USmtMTVU2WUdybWRlZkZoUlFIM09fV3lzdk9RNTFsSEZDQll5VXNrYzZxR2hWZjd4NHJ4ZmpsQ3d1dEZscFYwOVpoTUtDODh3QndfeGZFYUp2TjQ0WUxYY0ZxRkxTdENzODNVdTdUU1Z2dTcyb1FqVnlOd0VvYkFhdDVYb0t5WWF6Y1dnaWs?oc=5",
+    "title": "Ramayana confirms Japan release in 2027: Ranbir Kapoor's film targets to become second Indian film to hit \u20b92000 cr mark",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNS3F0SGJtRWxqYzhVaS0xM2Mwcl9kQndTNmdGa0d1V2J4R3I2TmpydXhRVndiblQ4dXZ5aks2MWJXbzdXSFc3a1lIVDVfUF9LS1hjcjc5MlRRYlMzbnVVTUFqYjh1V05DOE1LaWJULVVUVS0tYUpOdDVPdUR5MXl5ZE5XbTBfSkdTaEtzdFV4YnlUWkxBY0tnaXoyVnZMYjBSY1kwTFMxTWNFbTYyc3Z5aUQxMlZLekNETjZ1MWZ1VkZKZ1BZNy1PN3Y4NF9KMWhBUTB2M1ItYXNybmxnTjkwblFWclB2MmJfeUpwYmRucjh1bExXNzNTVVNkYVhfUjA1Qnh2WmZ30gGLAkFVX3lxTFAzOWY3RjJRbzdGT0p1bUowQThkalRzVE13NnRZRGRpcWZVZm11SUpVeDRWd3hFb1lmOXQ3dlRscHlzenN4S1Bra2drVVV3aEd0cTVBUEJ6dG56M0RVOVdja1pMYkdNVzlXUl9uN0FNckJOUGtzZUxxdE1LR1ptcEh2a1UzNlNtU1ZHOTlNeGoxT1ZDTVdsbUVOUDhlVGJsOHZiV2tETlQ1dUg0ZDYxV3dZUmkxdklhckVXM3RfTEE2YTVXN2VoaG1idW5kVVpnaS1JWTdPUnppelpMWnRCSkFiMXBtbnZDMTVIelU1Y0F3dzBoVy13d1RDTEFmaDVVaDZsNDhaaG91eFNJOA?oc=5",
     "published_date": "2026-12-28"
    }
   },
@@ -116,12 +116,12 @@
    "direction": "across",
    "row": 9,
    "col": 2,
-   "answer": "KOHLI",
-   "clue": "Olympics: Tilak Varma becomes youngest Indian to score runs in T I cricket joins Virat ___ in elite club",
+   "answer": "GRASS",
+   "clue": "Sport: India to host international tennis events in first quarter of AITA to revive National ___ Court Championships",
    "topic": "sports",
    "source": {
-    "title": "Tilak Varma becomes youngest Indian to score 2000 runs in T20I cricket; joins Virat Kohli in elite club",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcm1RVm15MS16Znlid1BxYVQxY3FfWVh0cEpqVjFhNUtxN01jeXEyRGJyVW1VbGxUSzVTOHl6NlRPanJqbVlPN0E4N0dkNldtZ0VQNC15ZTdtVS1zZ2o5NElVNEZDNktaR1dyZmtlLXRFWWlzTDE0enZYZFJ4OFN1cQ?oc=5",
+    "title": "India to host 18 international tennis events in first quarter of 2027; AITA to revive National Grass Court Championships",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGZsbXlJME9rd2lDbXZhQkxROXEzWTBlaHB3eXNsS1dNbkVHNjRLdGtfN19TRTEzN2RyYXo1T2hYTk4yQWZSQ3hTbkNRX2x3VlFFSk1UNTRrQUJwX1hTUEwxLWhlcFZocldLcVlqenQxWUZPWm1FMllYb0hzZzQxV2xHSW9oOVJGNnI4aXRycWY2blc4QVVvN0J0VkdZd09pZDV0X2taN3RpRmtVeDl3ZnJqd2Q1OGxiM0dETC1CUW96TUhWcUI2U2JLMm3SAdMBQVVfeXFMT3U1UXZFSGRiLWVGd2h1c1JveHVHeXNsT09od1hzeWJYY2F4NDVRUnFXZTRuM1Bnc2ctSjRVeGR5TU9lMGJscDRsa0ZWT1NPemQ4SzdMVTQyRU5WMFJrYmNhZHhXN09MaWpPNmRHSDRiR3V4bDFtUUpoaFNhX0RpcGFZaW1qWTI2UzZvOWVud3JtcjUxZnVhdk9CNGs3d3k2NExTbHd6dXE1NkppQVNYUWh6dlFaNEhBSU1oOXRUMHoyOUljTVFIWUZ3clpORHZQb09nOA?oc=5",
     "published_date": "2026-12-28"
    }
   }
@@ -131,74 +131,74 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "UNITED"
+     "word": "6A",
+     "guess": "ISRAELI"
     },
     {
-     "word": "6D",
-     "guess": "IRAN"
+     "word": "2D",
+     "guess": "PREMIER"
     },
     {
-     "word": "7A",
-     "guess": "ANDHRA"
-    },
-    {
-     "word": "1D",
-     "guess": "KING"
-    },
-    {
-     "word": "2A",
-     "guess": "MUSIC"
-    },
-    {
-     "word": "5D",
-     "guess": "CLASH"
+     "word": "4D",
+     "guess": "BREAKS"
     },
     {
      "word": "8A",
-     "guess": "KOHLI"
+     "guess": "GRASS"
     },
     {
-     "word": "4A",
+     "word": "7A",
+     "guess": "KAPOOR"
+    },
+    {
+     "word": "1D",
+     "guess": "AWAMI"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 7
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "UNITED"
+     "word": "5D",
+     "guess": "DEMON"
     },
     {
-     "word": "4A",
-     "guess": "MUSCAT"
+     "word": "6A",
+     "guess": "ISRAELI"
     },
     {
-     "word": "6D",
-     "guess": "IRAN"
-    },
-    {
-     "word": "1D",
-     "guess": "KING"
-    },
-    {
-     "word": "2A",
-     "guess": "MUSIC"
+     "word": "2D",
+     "guess": "PREMIER"
     },
     {
      "word": "8A",
-     "guess": "KOHLI"
-    },
-    {
-     "word": "5D",
-     "guess": ""
+     "guess": "GRASS"
     },
     {
      "word": "7A",
+     "guess": "KAPOOR"
+    },
+    {
+     "word": "1D",
+     "guess": "AWAMI"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
      "guess": ""
     }
    ],
@@ -209,45 +209,45 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "UNITED"
-    },
-    {
-     "word": "6D",
-     "guess": "IRAN"
+     "word": "6A",
+     "guess": "ISRAELI"
     },
     {
      "word": "1D",
-     "guess": "KING"
+     "guess": "AWAMI"
     },
     {
-     "word": "2A",
-     "guess": "MUSIC"
+     "word": "2D",
+     "guess": "PREMIER"
     },
     {
      "word": "8A",
-     "guess": "KOHLI"
+     "guess": "GRASS"
     },
     {
-     "word": "4A",
+     "word": "7A",
+     "guess": "KAPOOR"
+    },
+    {
+     "word": "3A",
+     "guess": "ANWAR"
+    },
+    {
+     "word": "4D",
      "guess": ""
     },
     {
      "word": "5D",
      "guess": ""
-    },
-    {
-     "word": "7A",
-     "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 6
   }
  ],
  "expected": {
-  "sports": 7.0,
-  "entertainment": 5.0,
-  "current_affairs": 4.0
+  "sports": 6.0,
+  "entertainment": 6.0,
+  "current_affairs": 6.0
  }
 }
