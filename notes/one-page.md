@@ -10,10 +10,22 @@ publisher allows. Every answer in a puzzle carries the headline and URL it came
 from, and the day's pull is cached under `data/news/<date>.json` so a run
 repeats without the network.
 
-**No model.** Every decision is ordinary Python: word extraction, a board
-filler that backtracks until the crossing letters agree, and a scoring function
-for the player. Nothing needs a key, an account or a network call beyond the
-news itself, and the same input always produces the same puzzle.
+**What a puzzle is, since the brief fixes it.** A 9x9 grid, exactly eight words,
+all eight connected, every maximal run of letters listed as a word, and every
+answer and every clue taken from that day's news. The creator builds only from
+that day's pull, and the repo ships the assignment's own `check_puzzle.py`, which
+is run over every puzzle before it is written out.
+
+**A clue is a sentence from that day's story with the answer blanked out.** Not
+a written clue: the source sentence, the answer removed and a blank left where it
+was, cut to one clause, with the headline's title case dropped except on names.
+That is the honest description, and it is why clues sometimes read like a line
+from a newspaper rather than a riddle.
+
+**No model.** Every decision is ordinary Python: word extraction, a board filler
+that backtracks until the crossing letters agree, and a scoring function for the
+player. Nothing needs a key, an account or a network call beyond the news itself,
+and given the same dates the same puzzle comes out.
 
 **The creator carries a belief about its reader.** A persona reads its own
 section in full and only remembers a name from the other sections if it appeared
@@ -23,9 +35,11 @@ would be choosing blind: whether a sports fan knows a name is not a property of
 the name.
 
 **The player is not given the answers, and not even the answers' topics.** It
-gets the board, the clue, the word length and the letters already filled in. After
-each guess it learns only right or wrong. Its knowledge comes from the day's news
-it was allowed to read.
+gets the board, the clue, the word length and the letters already filled in.
+After each guess it learns only right or wrong. Its knowledge comes from the
+day's news it was allowed to read. The three personas have the miss limits the
+brief asks for: three misses for the sports reader, four for entertainment, six
+for current affairs.
 
 **A page a person can actually play.** `docs/` is a static page served by GitHub
 Pages: pick your sections, answer a five-clue test that sets your level
@@ -34,8 +48,7 @@ Achievements, a progress bar and an adaptive step up or down are rules written i
 `docs/app.js`, not a model. The page records time per clue, wrong letters, hints,
 checks, clues abandoned and completion into a profile kept in `localStorage`
 (schema `news-crossword.player/1`), downloadable as JSON and readable by any
-other game on the same origin, so the same player record can drive another
-game's difficulty.
+other game on the same origin.
 
 ## What I rejected
 
@@ -56,33 +69,37 @@ version is more useful than a log that only contains good days.
 
 ## What the creator learned
 
-The first version solved 1, 3 and 4 of 8: it preferred rare, article-only words
-and kept little of the source sentence in the clue. The play results said the personas were
-solving far fewer than it predicted, so it raised how often a name has to appear
-in headlines before a skimming reader keeps it, aimed the next puzzle higher, and
-kept more of the source sentence in each clue. By round 2 the same three personas
-solved 7, 5 and 6 of 8.
+The first puzzle solved 1, 3 and 4 of 8, and the personas solved 2.7 fewer words
+than the creator had predicted. The log records the three things it changed on
+that evidence: it raised how often a name has to appear in headlines before a
+skimming reader is expected to keep it, from 2.0 to 2.25; it aimed the next
+puzzle half a word higher; and it moved its word choice toward words that were in
+headlines, with the headline weight going from 0.25 to 0.35.
 
-What it learned is narrow and specific: **a name has to be repeated across the
-day's headlines to be fair to a reader who only skims your section**, and a clue
-has to keep most of its sentence or the reader cannot find the story at all. Both
-are in the log as numbers, not as prose.
+Round 2 then gave 7, 5 and 6. The sports reader overshot, so the creator
+tightened its headline preference slightly (0.35 to 0.33). Rounds 3 and 4 landed
+inside the band and it changed nothing at all. Round 5 the current-affairs reader
+got 4, so it eased again (0.33 back to 0.35).
+
+Worth saying plainly on the call: the knob for how much of the story a clue keeps
+never moved. It sat at 0.58 for sport and 0.62 for the other two sections in
+every one of the five rounds. What the loop actually learned was **which words to
+choose and how high to aim**, not how to write a clue.
 
 ## Did it improve
 
-Yes. Rounds went 1/3/4, 7/5/6, 6/6/5, 6/5/5, 5/6/4. The first version was too
-hard and the loop pulled it into the band within one round. Round 2 overshoots
+Yes. Rounds went 1/3/4, 7/5/6, 6/6/5, 6/5/5, 5/6/4, and `improvement_log.md` is
+the artifact with the settings before and after every round. Round 2 overshoots
 once (the sports reader gets 7 of 8, one over the band); round 5 misses once (the
 current-affairs reader gets 4). Every other reading sits at 5 or 6.
 
-The first attempt at this stalled, and the reason is worth stating. With one
-search per topic the thinnest day gave 52 sports headlines against 100 on the
-best day, and on that day the creator could not find enough names that appear in
-several headlines to build a fair puzzle: rounds 4 and 5 fell to 2/3/3. Widening
-the search (ten queries per topic instead of one) took every day to about 100
-headlines per topic and the last three rounds sat at the target. The ceiling was
-the news supply, not the update rule, and the fix was more sources rather than an
-easier puzzle.
+An earlier build of this stalled, and it is worth knowing why, because it is not
+the build in this repo. In that one, with a single search per topic, the thinnest
+day gave 52 sports headlines against 100 on the best day, and the creator could
+not find enough names that repeat across headlines to build a fair puzzle: rounds
+4 and 5 of that build fell to 2/3/3. Widening the search to ten queries per topic
+took every day to about 100 headlines per topic. The ceiling was the news supply,
+not the update rule, and the fix was more sources rather than an easier puzzle.
 
 ## Where my player is unlike a real person
 
@@ -104,3 +121,6 @@ the word or it does not.
 
 Those four gaps are why it needs 6-7 words it knows to solve 5-6, where a person
 would solve 5-6 from 6 words they half know.
+
+The three submitted puzzles are built from three days the creator never trained
+on, and the day before submission is one of them.
