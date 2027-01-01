@@ -33,7 +33,7 @@
    "row": 2,
    "col": 4,
    "answer": "CHINA",
-   "clue": "Album: New Dune film to be released",
+   "clue": "Album: New Dune film to be released in ___ despite cancellation of premiere",
    "topic": "entertainment",
    "source": {
     "title": "New Dune film to be released in China despite cancellation of premiere",
@@ -47,7 +47,7 @@
    "row": 3,
    "col": 6,
    "answer": "TATIANA",
-   "clue": "Tennis: Yuzuru Hanyu Mao Asada Alexei Yagudin",
+   "clue": "Tennis: Yuzuru Hanyu Mao Asada Alexei Yagudin and other Olympic medallists pay tribute to late coach ___ Tarasova",
    "topic": "sports",
    "source": {
     "title": "Yuzuru Hanyu, Mao Asada, Alexei Yagudin and other Olympic medallists pay tribute to late coach Tatiana Tarasova",
@@ -61,7 +61,7 @@
    "row": 3,
    "col": 9,
    "answer": "LARRY",
-   "clue": "Album: Year in Music Strolling into",
+   "clue": "Album: Year in Music Strolling into with ___ June\u2019s A Morning Walk\u2019",
    "topic": "entertainment",
    "source": {
     "title": "Year in Music: Strolling into 2027 with Larry June\u2019s \u2018A Morning Walk\u2019",
@@ -136,7 +136,7 @@
     },
     {
      "word": "3D",
-     "guess": "OLYMPIC"
+     "guess": "TATIANA"
     },
     {
      "word": "5A",
@@ -164,7 +164,7 @@
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
@@ -172,10 +172,6 @@
     {
      "word": "2D",
      "guess": "CHINA"
-    },
-    {
-     "word": "3D",
-     "guess": "OLYMPIC"
     },
     {
      "word": "4D",
@@ -198,6 +194,10 @@
      "guess": "JIOSTAR"
     },
     {
+     "word": "3D",
+     "guess": ""
+    },
+    {
      "word": "5D",
      "guess": ""
     }
@@ -211,10 +211,6 @@
     {
      "word": "2D",
      "guess": "CHINA"
-    },
-    {
-     "word": "3D",
-     "guess": "OLYMPIC"
     },
     {
      "word": "5A",
@@ -231,6 +227,10 @@
     {
      "word": "7A",
      "guess": "CRICKET"
+    },
+    {
+     "word": "3D",
+     "guess": ""
     },
     {
      "word": "4D",
