@@ -31,10 +31,6 @@
      "word": "2D"
     },
     {
-     "guess": "TRUMP",
-     "word": "5D"
-    },
-    {
      "guess": "BJP",
      "word": "1A"
     },
@@ -47,12 +43,16 @@
      "word": "8A"
     },
     {
-     "guess": "",
-     "word": "4D"
+     "guess": "TRUMP",
+     "word": "5D"
     },
     {
      "guess": "",
      "word": "6A"
+    },
+    {
+     "guess": "",
+     "word": "4D"
     },
     {
      "guess": "",
@@ -68,10 +68,6 @@
     {
      "guess": "PREMIER",
      "word": "2D"
-    },
-    {
-     "guess": "TRUMP",
-     "word": "5D"
     },
     {
      "guess": "BJP",
@@ -94,6 +90,10 @@
      "word": "8A"
     },
     {
+     "guess": "TRUMP",
+     "word": "5D"
+    },
+    {
      "guess": "",
      "word": "6A"
     }
@@ -109,10 +109,6 @@
      "word": "2D"
     },
     {
-     "guess": "TRUMP",
-     "word": "5D"
-    },
-    {
      "guess": "BJP",
      "word": "1A"
     },
@@ -123,6 +119,10 @@
     {
      "guess": "NEGI",
      "word": "8A"
+    },
+    {
+     "guess": "TRUMP",
+     "word": "5D"
     },
     {
      "guess": "",
@@ -188,7 +188,7 @@
   },
   {
    "answer": "HINDI",
-   "clue": "Film: Readers Write In My",
+   "clue": "Film: Readers Write In My Favourite ___ films of",
    "col": 6,
    "direction": "down",
    "id": "4D",
@@ -202,7 +202,7 @@
   },
   {
    "answer": "TRUMP",
-   "clue": "World: How much worse can it get",
+   "clue": "World: How much worse can it get for ___ in politics weekly america",
    "col": 8,
    "direction": "down",
    "id": "5D",
@@ -216,7 +216,7 @@
   },
   {
    "answer": "JOE",
-   "clue": "Cricket: No Indians included as Cricket Australia picks best Test",
+   "clue": "Cricket: No Indians included as Cricket Australia picks best Test XI of ft ___ Root Temba Bavuma",
    "col": 2,
    "direction": "across",
    "id": "6A",
