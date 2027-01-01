@@ -121,14 +121,33 @@ BLANK = "___"
 ACRONYM = re.compile(r"^[A-Z0-9]{2,6}$")
 
 
+SMALL_WORDS = {"a", "an", "the", "and", "or", "of", "in", "on", "for", "to", "with",
+               "from", "at", "as", "but", "is", "are", "was", "were", "it", "its",
+               "this", "that", "be", "by", "how", "what", "why", "when", "who", "will"}
+
+
+def _is_title_case(tokens):
+    """A headline capitalises its ordinary words too, so capital letters in it say
+    nothing about which words are names."""
+    words = [t for t in tokens if any(ch.isalpha() for ch in t)]
+    if len(words) < 4:
+        return False
+    ordinary = [t for t in words if t.lower().strip(".,;:'\"()") not in SMALL_WORDS]
+    if not ordinary:
+        return False
+    return sum(1 for t in ordinary if t[:1].isupper()) / len(ordinary) >= 0.8
+
+
 def _proper_tokens(story):
-    """Names, places and titles: a word the story capitalises mid-sentence, or one
-    it capitalises in more than one place. A word capitalised once, in a headline,
-    is the headline's title case, not a name."""
+    """Names, places and titles: a word a sentence capitalises mid-sentence, or one
+    such a sentence capitalises in more than one place. Title-case sentences are
+    skipped, because their capitals are the headline's, not the word's."""
     proper = set()
     seen = {}
     for sentence in text.sentences(story):
         toks = text.tokens(sentence)
+        if _is_title_case(toks):
+            continue
         lower = sum(1 for t in toks if t[:1].islower())
         for pos, token in enumerate(toks):
             if not token[:1].isupper():
@@ -157,20 +176,18 @@ def _sentence_case(phrase, proper):
     return " ".join(out)
 
 
+SECTION_LABEL = {"sports": "Sport", "entertainment": "Entertainment",
+                 "current_affairs": "Current affairs"}
+
+
 def _pick_hint(word, rec, rng):
-    """The category word in front of a clue: prefer one the story itself uses,
-    and never one that gives the answer away."""
-    options = [h for h in text.CATEGORY_HINT.get(rec["topic"], ["News"])
-               if word.lower() not in h.lower() and h.lower() not in word.lower()]
-    if not options:
+    """The label in front of a clue is the story's own section and nothing else."""
+    label = SECTION_LABEL.get(rec.get("topic"), "")
+    if not label:
         return ""
-    story = " ".join([rec.get("sentence", "")]
-                     + [c["text"] for c in rec.get("sentences", [])[:3]]
-                     + [(rec.get("source") or {}).get("title", "")]).lower()
-    fitting = [h for h in options if h.lower() in story]
-    if not fitting:
+    if word.lower() in label.lower() or label.lower() in word.lower():
         return ""
-    return rng.choice(fitting)
+    return label
 
 
 def _clue_from_sentence(word, sentence, keep, strict=False):
@@ -471,7 +488,7 @@ class Creator:
             answer = assign[slot["id"]]
             rec = pool[answer]
             keep = self.state["clue_keep"].get(rec["topic"], 0.55)
-            hint = rng.choice(text.CATEGORY_HINT.get(rec["topic"], ["News"]))
+            hint = SECTION_LABEL.get(rec["topic"], "")
             clue = make_clue(answer, rec, keep, hint, rng)
             if not clue:
                 return None, 1e9, "could not write a clean clue"
