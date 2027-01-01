@@ -1,8 +1,8 @@
 name: Daily puzzle
 
 on:
-  schedule:
-    - cron: "30 0 * * *"   # 06:00 IST, after the papers have published
+  # The 06:00 IST schedule is turned off for the submission so that nothing can
+  # commit after the frozen commit. Run the job by hand from the Actions tab.
   workflow_dispatch:
 
 permissions:
