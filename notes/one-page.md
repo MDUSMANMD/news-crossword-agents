@@ -21,9 +21,10 @@ is run over every puzzle before it is written out.
 a written clue: the source sentence, the answer removed and a blank left where it
 was, then trimmed to a share of the sentence that the creator's own setting
 decides, stopping at a comma or a joining word near that point. Headline Title
-Case is flattened to sentence case: acronyms and the words the story capitalises
-elsewhere keep their capitals, and a name that only ever appears in a headline
-can come out lowercase. Every clue carries its blank. When the answer sits past
+Case is mostly flattened to sentence case, not all of it: acronyms and the words
+the story capitalises elsewhere keep their capitals, a name that only ever
+appears in a headline can come out lowercase, and some clues keep the headline's
+Title Case where the story has no other sentence to judge a word by. Every clue carries its blank. When the answer sits past
 the point where the clue would be cut, the creator keeps the sentence whole
 rather than drop the blank, so a few clues are longer than a tight cut would make
 them. That is the honest description, and it is why clues sometimes read like a
@@ -97,9 +98,9 @@ reversed after round 2, and nothing after that. That is the whole mechanism, and
 
 Yes, and then it held. Rounds went 4/4/5, 6/5/6, 6/6/6, 6/5/5, 6/5/5, and
 `improvement_log.md` is the artifact with the settings before and after every
-round. Round 1 is under the band on all three readers. From round 2 every
-reading sits at 5 or 6: twelve of the fifteen readings in the log. No round
-overshoots, and no reader misses after the first.
+round. In round 1 two readers are under the band and the third lands at 5. From
+round 2 every reading sits at 5 or 6: thirteen of the fifteen readings in the
+log. No round overshoots, and no reader misses after the first.
 
 An earlier build of this stalled, and it is worth knowing why, because it is not
 the build in this repo. In that one, with a single search per topic, the thinnest
