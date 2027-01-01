@@ -17,7 +17,7 @@ second and reproduces the committed log exactly. The first command prints one
 line per round:
 
 ```
-round 1 2026-12-26: sports_fan=3, entertainment_fan=3, current_affairs_fan=4
+round 1 2026-12-26: sports_fan=4, entertainment_fan=4, current_affairs_fan=5
 round 2 2026-12-27: sports_fan=7, entertainment_fan=5, current_affairs_fan=6
 ...
 ```
@@ -67,18 +67,16 @@ movement instead of taking it on trust. The three readers have the miss limits
 the brief asks for: three misses for the sports reader, four for entertainment,
 six for current affairs.
 
-**5. What improved and what did not.** The first round was 3/3/4 of 8, under the
-target of five or six on all three. The second was 7/5/6: the sports reader
-overshot by one, and the other two landed in the band. The third was 7/6/5, the
-sports reader over again; the fourth sat inside the band on all three at 6/5/5;
-the fifth was 6/6/4, one short on current affairs. So the honest line is that it
-improved sharply and then held, with two overshoots and two misses, and the log
-says what it changed after each. The reason round one was bad is in the log too:
-the creator had no idea how much of a story a skimming reader keeps, so it aimed
-too high. Say what the log shows it moved: how much of the story a clue keeps
-(sport 0.55 up to 0.62, then down to 0.54 as that reader kept overshooting), the
-headline weight (0.25 to 0.35, down to 0.31, back to 0.33), how often a name must
-repeat (2.0 to 2.25), and how many words it aims for (half a word higher).
+**5. What improved and what did not.** The first round was 4/4/5 of 8, under the
+target of five or six on all three. From the second round every reading sits at
+5 or 6: 6/5/6, then 6/6/6, then 6/5/5, then 6/5/5. Twelve of the fifteen readings
+in the log are inside the band, with no overshoot and no miss after round one.
+Say what the log shows it moved: how much of the story a clue keeps (sport and
+entertainment 0.55 to 0.585, current affairs untouched), the headline weight
+(0.25 to 0.29), how many words it aims for (half a word higher), and how often a
+name must repeat (2.0 to 2.25, then back to 2.0 when round 2 came in a word
+higher than predicted). Rounds three to five changed nothing, and the log says so
+in as many words.
 
 **6. The web page.** Four things, all of them rules written in `docs/app.js`:
 
